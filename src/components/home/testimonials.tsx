@@ -4,6 +4,7 @@ import { siteConfig } from "@/lib/config/site.config";
 import { COUNTRY_CODES, countryName, flagClass } from "@/lib/config/countries";
 import { getLocaleMeta } from "@/lib/config/locales";
 import { readPublishedTestimonials } from "@/lib/testimonials/store";
+import { jsonLd as serializeJsonLd } from "@/lib/json-ld";
 import { resolveTestimonialText, type PublicTestimonial } from "@/types/testimonial";
 import type { Locale } from "@/lib/config/locales";
 import { TestimonialForm } from "./testimonial-form";
@@ -248,7 +249,7 @@ export async function Testimonials() {
         {jsonLd ? (
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+            dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
           />
         ) : null}
       </div>

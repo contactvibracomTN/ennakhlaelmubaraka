@@ -7,6 +7,7 @@ import { giftCategories, pick, staticProductRepository } from "@/lib/data";
 import { isGiftProduct } from "@/types/product";
 import type { Locale } from "@/lib/config/locales";
 import { buildPageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, jsonLd as serializeJsonLd } from "@/lib/json-ld";
 import { ProductGallery } from "@/components/product/product-gallery";
 import { ProductCard } from "@/components/product/product-card";
 import { BulkOrderCta } from "@/components/product/bulk-order-cta";
@@ -57,6 +58,7 @@ export default async function GiftDetailPage({
   const tg = await getTranslations("gifts");
   const tw = await getTranslations("whatsapp");
   const tc = await getTranslations("common");
+  const tn = await getTranslations("nav");
   const localeTyped = locale as Locale;
 
   const product = await staticProductRepository.getProductBySlug(slug);
@@ -260,7 +262,19 @@ export default async function GiftDetailPage({
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(
+            breadcrumbJsonLd([
+              { name: tn("home"), path: `/${locale}` },
+              { name: tn("gifts"), path: `/${locale}/gifts` },
+              { name, path: `/${locale}/gifts/${slug}` },
+            ]),
+          ),
+        }}
       />
     </>
   );

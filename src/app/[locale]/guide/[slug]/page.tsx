@@ -8,6 +8,7 @@ import { pick, staticGuideRepository, staticProductRepository } from "@/lib/data
 import { buildWhatsAppUrl, hasSiteUrl, siteConfig } from "@/lib/config/site.config";
 import { WhatsAppLogo } from "@/components/icons/whatsapp-logo";
 import { buildPageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, jsonLd as serializeJsonLd } from "@/lib/json-ld";
 import type { GuideTexture } from "@/types/guide";
 import type { Locale } from "@/lib/config/locales";
 
@@ -52,6 +53,7 @@ export default async function GuideVarietyPage({
 
   const t = await getTranslations("guide");
   const tp = await getTranslations("product");
+  const tn = await getTranslations("nav");
   const localeTyped = locale as Locale;
 
   const varieties = await staticGuideRepository.getVarieties();
@@ -366,7 +368,22 @@ export default async function GuideVarietyPage({
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(
+            breadcrumbJsonLd([
+              { name: tn("home"), path: `/${locale}` },
+              { name: tn("guide"), path: `/${locale}/guide` },
+              {
+                name: pick(variety.title, localeTyped),
+                path: `/${locale}/guide/${slug}`,
+              },
+            ]),
+          ),
+        }}
       />
     </>
   );

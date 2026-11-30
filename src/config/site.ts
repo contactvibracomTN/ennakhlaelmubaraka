@@ -18,8 +18,10 @@ export const siteConfig = {
     nameEn: "Al Nakhlah Al Mubarakah — Premium Dates",
     shortAr: "النخلة المباركة",
     shortEn: "Al Nakhlah Al Mubarakah",
-    taglineAr: "دقّة المدينة، مذاقٌ لا يُنسى",
-    taglineEn: "Madinah's dates, an unforgettable taste",
+    // Human-validated signature; the old marketing taglines were never
+    // confirmed and must not be reintroduced in copy or share images.
+    taglineAr: "طعم الكرم من قلب المدينة المنوّرة",
+    taglineEn: "",
   },
 
   /** WhatsApp number — E.164 without "+" and without spaces. */
