@@ -60,7 +60,7 @@
       }
     },
     "price": {
-      "amount": 0,
+      "amount": 45,
       "currency": "SAR"
     },
     "availability": "in-stock",
@@ -69,14 +69,14 @@
     "category": "medina",
     "varietySlug": "ajwa",
     "origin": {
-      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
-      "en": "Offered in our shop at the central dates market in Madinah",
-      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
-      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
-      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
-      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
-      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
-      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
+      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
+      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
+      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
+      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
+      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
+      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
+      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
+      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
     },
     "unit": "kg",
     "weightOptions": [
@@ -116,7 +116,7 @@
           "id": "Standar"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 45,
           "currency": "SAR"
         },
         "tier": "premium",
@@ -137,7 +137,7 @@
           "id": "Pusat"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 35,
           "currency": "SAR"
         },
         "tier": "medium",
@@ -158,7 +158,7 @@
           "id": "Yang kecil"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 25,
           "currency": "SAR"
         },
         "tier": "economic",
@@ -231,7 +231,7 @@
       }
     },
     "price": {
-      "amount": 0,
+      "amount": 35,
       "currency": "SAR"
     },
     "availability": "in-stock",
@@ -240,14 +240,14 @@
     "category": "medina",
     "varietySlug": "safawi",
     "origin": {
-      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
-      "en": "Offered in our shop at the central dates market in Madinah",
-      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
-      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
-      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
-      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
-      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
-      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
+      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
+      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
+      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
+      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
+      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
+      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
+      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
+      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -255,12 +255,17 @@
       {
         "id": "g-1",
         "label": {
-          "ar": "السعر عند الطلب",
-          "en": "Price on request",
-          "fr": "Prix sur demande"
+          "ar": "فاخرة",
+          "en": "Premium",
+          "fr": "Premium",
+          "tr": "Premium",
+          "ur": "پریمیم",
+          "ms": "Premium",
+          "bn": "প্রিমিয়াম",
+          "id": "Premium"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 35,
           "currency": "SAR"
         },
         "tier": "premium"
@@ -268,12 +273,17 @@
       {
         "id": "g-2",
         "label": {
-          "ar": "السعر عند الطلب",
-          "en": "Price on request",
-          "fr": "Prix sur demande"
+          "ar": "الوسطى",
+          "en": "Medium",
+          "fr": "Moyenne",
+          "tr": "Orta",
+          "ur": "درمیانی",
+          "ms": "Sederhana",
+          "bn": "মাঝারি",
+          "id": "Sedang"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 25,
           "currency": "SAR"
         },
         "tier": "medium"
@@ -281,17 +291,17 @@
       {
         "id": "g-1794056814360",
         "label": {
-          "ar": "",
-          "en": "",
-          "fr": "",
-          "tr": "",
-          "ur": "",
-          "ms": "",
-          "bn": "",
-          "id": ""
+          "ar": "الصغيرة",
+          "en": "Economic",
+          "fr": "Économique",
+          "tr": "Ekonomik",
+          "ur": "اقتصادی",
+          "ms": "Ekonomi",
+          "bn": "অর্থনৈতিক",
+          "id": "Ekonomis"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 20,
           "currency": "SAR"
         },
         "tier": "economic",
@@ -361,7 +371,7 @@
       }
     },
     "price": {
-      "amount": 0,
+      "amount": 17,
       "currency": "SAR"
     },
     "availability": "in-stock",
@@ -370,14 +380,14 @@
     "category": "kingdom",
     "varietySlug": "sukkari",
     "origin": {
-      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
-      "en": "Offered in our shop at the central dates market in Madinah",
-      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
-      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
-      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
-      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
-      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
-      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
+      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
+      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
+      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
+      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
+      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
+      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
+      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
+      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
     },
     "unit": "kg",
     "weightOptions": [
@@ -412,7 +422,7 @@
           "fr": "Sukkari Mufattal"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 17,
           "currency": "SAR"
         },
         "tier": "medium",
@@ -447,7 +457,7 @@
           "fr": "Sukkari Rutab"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 50,
           "currency": "SAR"
         },
         "tier": "premium"
@@ -527,7 +537,7 @@
       }
     },
     "price": {
-      "amount": 0,
+      "amount": 40,
       "currency": "SAR"
     },
     "compareAtPrice": {
@@ -540,14 +550,14 @@
     "category": "kingdom",
     "varietySlug": "sagai",
     "origin": {
-      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
-      "en": "Offered in our shop at the central dates market in Madinah",
-      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
-      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
-      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
-      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
-      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
-      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
+      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
+      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
+      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
+      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
+      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
+      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
+      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
+      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -555,12 +565,17 @@
       {
         "id": "g-40",
         "label": {
-          "ar": "السعر عند الطلب",
-          "en": "Price on request",
-          "fr": "Prix sur demande"
+          "ar": "فاخرة",
+          "en": "Premium",
+          "fr": "Premium",
+          "tr": "Premium",
+          "ur": "پریمیم",
+          "ms": "Premium",
+          "bn": "প্রিমিয়াম",
+          "id": "Premium"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 40,
           "currency": "SAR"
         },
         "tier": "premium"
@@ -568,12 +583,17 @@
       {
         "id": "g-30",
         "label": {
-          "ar": "السعر عند الطلب",
-          "en": "Price on request",
-          "fr": "Prix sur demande"
+          "ar": "الوسطى",
+          "en": "Medium",
+          "fr": "Moyenne",
+          "tr": "Orta",
+          "ur": "درمیانی",
+          "ms": "Sederhana",
+          "bn": "মাঝারি",
+          "id": "Sedang"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 30,
           "currency": "SAR"
         },
         "tier": "medium"
@@ -632,7 +652,7 @@
       }
     },
     "price": {
-      "amount": 0,
+      "amount": 45,
       "currency": "SAR"
     },
     "availability": "in-stock",
@@ -641,14 +661,14 @@
     "category": "medina",
     "varietySlug": "anbara",
     "origin": {
-      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
-      "en": "Offered in our shop at the central dates market in Madinah",
-      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
-      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
-      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
-      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
-      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
-      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
+      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
+      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
+      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
+      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
+      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
+      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
+      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
+      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -656,12 +676,17 @@
       {
         "id": "g-35",
         "label": {
-          "ar": "السعر عند الطلب",
-          "en": "Price on request",
-          "fr": "Prix sur demande"
+          "ar": "فاخرة",
+          "en": "Premium",
+          "fr": "Premium",
+          "tr": "Premium",
+          "ur": "پریمیم",
+          "ms": "Premium",
+          "bn": "প্রিমিয়াম",
+          "id": "Premium"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 45,
           "currency": "SAR"
         },
         "tier": "premium"
@@ -669,17 +694,17 @@
       {
         "id": "g-1794052269591",
         "label": {
-          "ar": "",
-          "en": "",
-          "fr": "",
-          "tr": "",
-          "ur": "",
-          "ms": "",
-          "bn": "",
-          "id": ""
+          "ar": "الوسطى",
+          "en": "Medium",
+          "fr": "Moyenne",
+          "tr": "Orta",
+          "ur": "درمیانی",
+          "ms": "Sederhana",
+          "bn": "মাঝারি",
+          "id": "Sedang"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 40,
           "currency": "SAR"
         },
         "tier": "medium",
@@ -688,17 +713,17 @@
       {
         "id": "g-1794052335303",
         "label": {
-          "ar": "",
-          "en": "",
-          "fr": "",
-          "tr": "",
-          "ur": "",
-          "ms": "",
-          "bn": "",
-          "id": ""
+          "ar": "الصغيرة",
+          "en": "Economic",
+          "fr": "Économique",
+          "tr": "Ekonomik",
+          "ur": "اقتصادی",
+          "ms": "Ekonomi",
+          "bn": "অর্থনৈতিক",
+          "id": "Ekonomis"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 30,
           "currency": "SAR"
         },
         "tier": "economic",
@@ -779,7 +804,7 @@
       }
     },
     "price": {
-      "amount": 0,
+      "amount": 45,
       "currency": "SAR"
     },
     "compareAtPrice": {
@@ -792,14 +817,14 @@
     "category": "kingdom",
     "varietySlug": "medjool",
     "origin": {
-      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
-      "en": "Offered in our shop at the central dates market in Madinah",
-      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
-      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
-      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
-      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
-      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
-      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
+      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
+      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
+      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
+      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
+      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
+      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
+      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
+      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -807,12 +832,17 @@
       {
         "id": "g-45",
         "label": {
-          "ar": "السعر عند الطلب",
-          "en": "Price on request",
-          "fr": "Prix sur demande"
+          "ar": "فاخرة",
+          "en": "Premium",
+          "fr": "Premium",
+          "tr": "Premium",
+          "ur": "پریمیم",
+          "ms": "Premium",
+          "bn": "প্রিমিয়াম",
+          "id": "Premium"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 45,
           "currency": "SAR"
         },
         "tier": "premium"
@@ -820,12 +850,17 @@
       {
         "id": "g-35",
         "label": {
-          "ar": "السعر عند الطلب",
-          "en": "Price on request",
-          "fr": "Prix sur demande"
+          "ar": "الوسطى",
+          "en": "Medium",
+          "fr": "Moyenne",
+          "tr": "Orta",
+          "ur": "درمیانی",
+          "ms": "Sederhana",
+          "bn": "মাঝারি",
+          "id": "Sedang"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 35,
           "currency": "SAR"
         },
         "tier": "medium"
@@ -833,17 +868,17 @@
       {
         "id": "g-1794056458840",
         "label": {
-          "ar": "",
-          "en": "",
-          "fr": "",
-          "tr": "",
-          "ur": "",
-          "ms": "",
-          "bn": "",
-          "id": ""
+          "ar": "الصغيرة",
+          "en": "Economic",
+          "fr": "Économique",
+          "tr": "Ekonomik",
+          "ur": "اقتصادی",
+          "ms": "Ekonomi",
+          "bn": "অর্থনৈতিক",
+          "id": "Ekonomis"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 25,
           "currency": "SAR"
         },
         "tier": "economic",
@@ -893,21 +928,21 @@
       "/images/dates/mabroom__3.jpg"
     ],
     "price": {
-      "amount": 0,
+      "amount": 35,
       "currency": "SAR"
     },
     "availability": "in-stock",
     "contentStatus": "published",
     "category": "kingdom",
     "origin": {
-      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
-      "en": "Offered in our shop at the central dates market in Madinah",
-      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
-      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
-      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
-      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
-      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
-      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
+      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
+      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
+      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
+      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
+      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
+      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
+      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
+      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -915,12 +950,17 @@
       {
         "id": "g-35",
         "label": {
-          "ar": "السعر عند الطلب",
-          "en": "Price on request",
-          "fr": "Prix sur demande"
+          "ar": "فاخرة",
+          "en": "Premium",
+          "fr": "Premium",
+          "tr": "Premium",
+          "ur": "پریمیم",
+          "ms": "Premium",
+          "bn": "প্রিমিয়াম",
+          "id": "Premium"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 35,
           "currency": "SAR"
         },
         "tier": "premium"
@@ -928,12 +968,17 @@
       {
         "id": "g-30",
         "label": {
-          "ar": "السعر عند الطلب",
-          "en": "Price on request",
-          "fr": "Prix sur demande"
+          "ar": "الوسطى",
+          "en": "Medium",
+          "fr": "Moyenne",
+          "tr": "Orta",
+          "ur": "درمیانی",
+          "ms": "Sederhana",
+          "bn": "মাঝারি",
+          "id": "Sedang"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 30,
           "currency": "SAR"
         },
         "tier": "medium"
@@ -1004,7 +1049,7 @@
       "/images/dates/ajwa-aaliya__4.jpg"
     ],
     "price": {
-      "amount": 0,
+      "amount": 50,
       "currency": "SAR"
     },
     "availability": "in-stock",
@@ -1012,14 +1057,14 @@
     "category": "medina",
     "varietySlug": "ajwa",
     "origin": {
-      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
-      "en": "Offered in our shop at the central dates market in Madinah",
-      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
-      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
-      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
-      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
-      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
-      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
+      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
+      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
+      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
+      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
+      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
+      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
+      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
+      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -1037,7 +1082,7 @@
           "id": "Standar"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 50,
           "currency": "SAR"
         },
         "tier": "premium",
@@ -1056,7 +1101,7 @@
           "id": "Sedang"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 35,
           "currency": "SAR"
         },
         "tier": "medium",
@@ -1075,7 +1120,7 @@
           "id": "Kecil"
         },
         "pricePerKg": {
-          "amount": 0,
+          "amount": 25,
           "currency": "SAR"
         },
         "tier": "economic",

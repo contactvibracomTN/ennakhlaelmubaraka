@@ -221,7 +221,7 @@
     "decrease": "Kurangi jumlah",
     "remove": "Hapus dari keranjang",
     "freeShipping": "Gratis di Madinah (faktur di atas SAR 200)",
-    "shippingToConfirm": "Dikonfirmasi dalam percakapan"
+    "shippingToConfirm": "15 SAR di Madinah; mulai 40 SAR di luar"
   },
   "checkout": {
     "title": "Selesaikan pesanan",
@@ -258,7 +258,7 @@
     "bankPending": "Data rekening sedang dikonfirmasi — kami akan mengirim detail transfer melalui WhatsApp.",
     "shipping": "Pengiriman",
     "freeShipping": "Gratis di Madinah (faktur di atas SAR 200)",
-    "shippingToConfirm": "Dikonfirmasi dalam percakapan"
+    "shippingToConfirm": "15 SAR di Madinah; mulai 40 SAR di luar"
   },
   "contact": {
     "title": "Hubungi Kami",
@@ -296,7 +296,7 @@
     "items": [
       {
         "q": "Anda akan mengirimkan ke mana?",
-        "a": "Pengiriman di dalam Madinah gratis untuk pesanan di atas 200 SAR; untuk pesanan di bawah itu, biaya disepakati melalui obrolan. Untuk pesanan di luar Madinah, kami mengatur pengiriman dengan Anda melalui WhatsApp sesuai tujuan. Detail dan waktu dibahas melalui obrolan."
+        "a": "Pengiriman di dalam Madinah gratis untuk pesanan di atas 200 SAR; untuk pesanan 200 SAR atau kurang, biayanya 15 SAR. Di luar Madinah, biaya mulai dari 40 SAR tergantung tujuan, dan kami mengatur pengiriman dengan Anda via WhatsApp. Waktu disepakati dalam percakapan."
       },
       {
         "q": "Bagaimana cara memesan melalui WhatsApp?",

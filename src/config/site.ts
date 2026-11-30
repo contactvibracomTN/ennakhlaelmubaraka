@@ -102,13 +102,24 @@ export const businessFacts = {
     value: null as string | null,
   },
 
-  /** Delivery within Madinah: threshold validated by the owner (PO 2026-09/10). */
+  /** Delivery: threshold, Madinah fee and Kingdom floor confirmed by the owner (2026-11-30). */
   delivery: {
     confirmed: true,
     madinahFreeThresholdSar: 200,
-    /** No verified fee below the threshold: quoted in conversation only. */
-    feeConfirmed: false,
-    outsideMadinahConfirmed: false,
+    /** Fee for a Madinah delivery below the free threshold. */
+    madinahBelowThresholdFeeSar: 15,
+    /** Floor for deliveries outside Madinah — not a fixed quote. */
+    outsideMadinahFromSar: 40,
+    feeConfirmed: true,
+    outsideMadinahConfirmed: true,
+  },
+
+  /** Origin confirmed at farm level; no specific farm or certification is claimed. */
+  origin: {
+    confirmed: true,
+    statementAr: "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
+    statementEn: "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
+    statementFr: "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
   },
 
   /** Public reviews: no verified Google Business profile link yet. */
@@ -123,9 +134,24 @@ export const businessFacts = {
     happyClients: null as number | null,
   },
 
-  /** Price ranges quoted in copy: not confirmed, so copy must not print them. */
+  /**
+   * Per-kg price ranges read from the live product sheets on 2026-11-30 and
+   * confirmed by the owner. Unit: SAR/kg. Exact grade prices live in
+   * `src/lib/data/content/dates.json`; this map is the documented source.
+   */
   priceRanges: {
-    ajwaPerKgSar: null as { min: number; max: number } | null,
+    source: "https://ennakhlaelmubaraka.com/en/dates",
+    verifiedAt: "2026-11-30",
+    bySlug: {
+      ajwa: { min: 25, max: 45 },
+      "ajwa-aaliya": { min: 25, max: 50 },
+      safawi: { min: 20, max: 35 },
+      sukkari: { min: 17, max: 50 },
+      sagai: { min: 30, max: 40 },
+      anbara: { min: 30, max: 45 },
+      medjool: { min: 25, max: 45 },
+      mabroom: { min: 30, max: 35 },
+    },
   },
 } as const;
 

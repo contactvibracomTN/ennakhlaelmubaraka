@@ -221,7 +221,7 @@
     "decrease": "Kurangkan kuantiti",
     "remove": "Keluarkan dari troli",
     "freeShipping": "Percuma di Madinah (invois melebihi SAR 200)",
-    "shippingToConfirm": "Sahkan dalam perbualan"
+    "shippingToConfirm": "15 SAR di Madinah; dari 40 SAR di luar"
   },
   "checkout": {
     "title": "Selesaikan pesanan",
@@ -258,7 +258,7 @@
     "bankPending": "Butiran akaun sedang disahkan — kami akan menghantar butiran pemindahan melalui WhatsApp.",
     "shipping": "Penghantaran",
     "freeShipping": "Percuma di Madinah (invois melebihi SAR 200)",
-    "shippingToConfirm": "Sahkan dalam perbualan"
+    "shippingToConfirm": "15 SAR di Madinah; dari 40 SAR di luar"
   },
   "contact": {
     "title": "Hubungi Kami",
@@ -296,7 +296,7 @@
     "items": [
       {
         "q": "Ke mana anda membuat penghantaran?",
-        "a": "Penghantaran di Medina percuma untuk pesanan melebihi 200 SAR; untuk pesanan di bawah itu, bayaran dipersetujui dalam sembang. Untuk pesanan di luar Medina, kami mengatur penghantaran dengan anda melalui WhatsApp bergantung pada destinasi. Butiran dan masa dibincangkan dalam sembang."
+        "a": "Penghantaran dalam Madinah percuma untuk pesanan melebihi 200 SAR; untuk pesanan 200 SAR atau kurang, fi ialah 15 SAR. Di luar Madinah, fi bermula dari 40 SAR bergantung pada destinasi, dan kami mengatur penghantaran dengan anda melalui WhatsApp. Masa dipersetujui dalam perbualan."
       },
       {
         "q": "Bagaimana saya boleh membuat pesanan melalui WhatsApp?",

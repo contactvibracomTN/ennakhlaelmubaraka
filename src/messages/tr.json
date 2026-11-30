@@ -221,7 +221,7 @@
     "decrease": "Miktarı azalt",
     "remove": "Sepetten çıkar",
     "freeShipping": "Medine içinde ücretsiz (200 SAR üzeri faturalar)",
-    "shippingToConfirm": "Sohbette onaylanır"
+    "shippingToConfirm": "Medine'de 15 SAR; diğer yerlerde 40 SAR'dan başlayan"
   },
   "checkout": {
     "title": "Siparişi tamamla",
@@ -258,7 +258,7 @@
     "bankPending": "Hesap bilgileri doğrulanıyor — havale detaylarını WhatsApp üzerinden size göndereceğiz.",
     "shipping": "Kargo",
     "freeShipping": "Medine içinde ücretsiz (200 SAR üzeri faturalar)",
-    "shippingToConfirm": "Sohbette onaylanır"
+    "shippingToConfirm": "Medine'de 15 SAR; diğer yerlerde 40 SAR'dan başlayan"
   },
   "contact": {
     "title": "Bize Ulaşın",
@@ -296,7 +296,7 @@
     "items": [
       {
         "q": "Teslimat adresiniz neresi?",
-        "a": "Medine içi teslimat, 200 SAR üzeri siparişlerde ücretsizdir; bu tutarın altındaki siparişler için ücret sohbet üzerinden kararlaştırılır. Medine dışı siparişler için varış noktasına bağlı olarak WhatsApp üzerinden sizinle teslimatı ayarlarız. Detaylar ve teslimat saatleri sohbet üzerinden görüşülür."
+        "a": "Medine içinde 200 SAR üzeri siparişlerde teslimat ücretsizdir; 200 SAR ve altı siparişlerde ücret 15 SAR'dır. Medine dışında ücretler destinasyona göre 40 SAR'dan başlar ve teslimatı WhatsApp üzerinden sizinle düzenleriz. Zamanlar sohbette kararlaştırılır."
       },
       {
         "q": "WhatsApp üzerinden nasıl sipariş verebilirim?",

@@ -22,7 +22,8 @@ import type { Locale } from "@/lib/config/locales";
  *
  * Commercial rules (PO 2026-10): NO discount at launch; the only active offer
  * is free delivery within Madinah for invoices above 200 SAR — otherwise the
- * fee (≈20 SAR in Madinah) is "confirmed in the conversation".
+ * fee is 15 SAR in Madinah and starts at 40 SAR outside it, as confirmed by
+ * the owner; outside Madinah the figure is a floor, not a fixed quote.
  */
 export function CartView({ products }: { products: Product[] }) {
   const t = useTranslations("cart");

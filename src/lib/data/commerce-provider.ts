@@ -7,6 +7,7 @@ import { bankTransferOrderLines } from "@/lib/config/bank";
 import { formatMoney, formatOptionalMoney, knownAmount } from "@/types/money";
 import {
   FREE_DELIVERY_MADINAH_MIN_INVOICE_SAR,
+  businessFacts,
 } from "@/config/site";
 import { isDateProduct } from "@/types/product";
 import { pick } from "@/lib/data/localize";
@@ -31,6 +32,8 @@ type OrderLabels = {
   deliveryFee: string;
   freeDelivery: string;
   shippingToConfirm: string;
+  madinahFee: string;
+  outsideFee: string;
   discount: string;
   total: string;
   customer: string;
@@ -54,6 +57,8 @@ const LABELS: Record<Locale, OrderLabels> = {
     deliveryFee: "الشحن",
     freeDelivery: "مجاني داخل المدينة المنورة (للفواتير أكثر من {threshold} ريال)",
     shippingToConfirm: "يُؤكَّد في المحادثة",
+    madinahFee: "{fee} ريال داخل المدينة المنورة (للفواتير التي لا تتجاوز {threshold} ريال)",
+    outsideFee: "من {fee} ريال خارج المدينة المنورة حسب الجهة",
     discount: "الخصم",
     total: "الإجمالي",
     customer: "الاسم",
@@ -75,6 +80,8 @@ const LABELS: Record<Locale, OrderLabels> = {
     deliveryFee: "Shipping",
     freeDelivery: "Free within Madinah (invoices above SAR {threshold})",
     shippingToConfirm: "To be confirmed in conversation",
+    madinahFee: "{fee} SAR within Madinah (orders of SAR {threshold} or less)",
+    outsideFee: "From {fee} SAR outside Madinah, depending on destination",
     discount: "Discount",
     total: "Total",
     customer: "Name",
@@ -96,6 +103,8 @@ const LABELS: Record<Locale, OrderLabels> = {
     deliveryFee: "Livraison",
     freeDelivery: "Gratuite à Médine (factures supérieures à {threshold} SAR)",
     shippingToConfirm: "À confirmer dans la conversation",
+    madinahFee: "{fee} SAR à Médine (commandes de {threshold} SAR ou moins)",
+    outsideFee: "À partir de {fee} SAR hors Médine, selon la destination",
     discount: "Remise",
     total: "Total",
     customer: "Nom",
@@ -117,6 +126,8 @@ const LABELS: Record<Locale, OrderLabels> = {
     deliveryFee: "Kargo",
     freeDelivery: "Medine içinde ücretsiz ({threshold} SAR üzeri faturalar)",
     shippingToConfirm: "Sohbette onaylanacak",
+    madinahFee: "Medine içinde {fee} SAR ({threshold} SAR ve altı siparişler)",
+    outsideFee: "Medine dışında destinasyona göre {fee} SAR'dan başlayan",
     discount: "İndirim",
     total: "Toplam",
     customer: "Ad",
@@ -138,6 +149,8 @@ const LABELS: Record<Locale, OrderLabels> = {
     deliveryFee: "شپنگ",
     freeDelivery: "مدینہ میں مفت ({threshold} ریال سے زیادہ کی انوائس)",
     shippingToConfirm: "بات چیت میں تصدیق کی جائے گی",
+    madinahFee: "مدینہ کے اندر {fee} ریال ({threshold} ریال یا اس سے کم انوائس)",
+    outsideFee: "مدینہ سے باہر منزل کے مطابق {fee} ریال سے",
     discount: "رعایت",
     total: "کل",
     customer: "نام",
@@ -159,6 +172,8 @@ const LABELS: Record<Locale, OrderLabels> = {
     deliveryFee: "Pengiriman",
     freeDelivery: "Gratis di Madinah (faktur di atas SAR {threshold})",
     shippingToConfirm: "Dikonfirmasi dalam percakapan",
+    madinahFee: "{fee} SAR di Madinah (faktur {threshold} SAR atau kurang)",
+    outsideFee: "Mulai {fee} SAR di luar Madinah, tergantung tujuan",
     discount: "Diskon",
     total: "Total",
     customer: "Nama",
@@ -180,6 +195,8 @@ const LABELS: Record<Locale, OrderLabels> = {
     deliveryFee: "ডেলিভারি",
     freeDelivery: "মদিনায় বিনামূল্যে ({threshold} SAR-এর বেশি ইনভয়েস)",
     shippingToConfirm: "কথোপকথনে নিশ্চিত করতে হবে",
+    madinahFee: "মদিনায় {fee} SAR ({threshold} SAR বা তার কম ইনভয়েস)",
+    outsideFee: "মদিনার বাইরে গন্তব্যের উপর নির্ভর করে {fee} SAR থেকে",
     discount: "ছাড়",
     total: "মোট",
     customer: "নাম",
@@ -201,6 +218,8 @@ const LABELS: Record<Locale, OrderLabels> = {
     deliveryFee: "Penghantaran",
     freeDelivery: "Percuma di Madinah (invois melebihi SAR {threshold})",
     shippingToConfirm: "Akan disahkan dalam perbualan",
+    madinahFee: "{fee} SAR dalam Madinah (invois {threshold} SAR atau kurang)",
+    outsideFee: "Dari {fee} SAR di luar Madinah, bergantung pada destinasi",
     discount: "Diskaun",
     total: "Jumlah",
     customer: "Nama",
@@ -216,19 +235,40 @@ const LABELS: Record<Locale, OrderLabels> = {
   },
 };
 
+/** True when the customer's city designates Madinah / المدينة المنورة. */
+function isMadinahCity(city?: string): boolean {
+  if (!city) return false;
+  return /المدينة|المدينه|medina|madinah/i.test(city.trim());
+}
+
 /**
  * Delivery wording is built from the single source of truth in `src/config/site.ts`
- * so a threshold change never leaves a stale number in a WhatsApp message.
+ * so a threshold or fee change never leaves a stale number in a WhatsApp message.
+ * Outside Madinah the confirmed figure is a floor, never a fixed quote.
  */
-function deliveryCopy(locale: Locale) {
+function deliveryCopy(locale: Locale, city?: string) {
   const l = LABELS[locale];
   const threshold = new Intl.NumberFormat(locale).format(
     FREE_DELIVERY_MADINAH_MIN_INVOICE_SAR,
   );
-  /* Le tarif hors seuil n'est pas confirmé : aucun montant n'est imprimé ici. */
+  const madinahFee = new Intl.NumberFormat(locale).format(
+    businessFacts.delivery.madinahBelowThresholdFeeSar,
+  );
+  const outsideFee = new Intl.NumberFormat(locale).format(
+    businessFacts.delivery.outsideMadinahFromSar,
+  );
+
+  const shippingToConfirm = !city
+    ? l.shippingToConfirm
+    : isMadinahCity(city)
+      ? l.madinahFee
+          .replace("{fee}", madinahFee)
+          .replace("{threshold}", threshold)
+      : l.outsideFee.replace("{fee}", outsideFee);
+
   return {
     freeDelivery: l.freeDelivery.replace("{threshold}", threshold),
-    shippingToConfirm: l.shippingToConfirm,
+    shippingToConfirm,
   };
 }
 
@@ -308,7 +348,7 @@ export class MockCommerceProvider implements CommerceProvider {
     const { orderId, items, customer, delivery, payment, totals, locale } =
       draft;
     const l = LABELS[locale];
-    const deliveryText = deliveryCopy(locale);
+    const deliveryText = deliveryCopy(locale, customer.city);
     const products = await this.getProducts();
     const byId = new Map(products.map((p) => [p.id, p]));
 

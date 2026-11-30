@@ -221,7 +221,7 @@
     "decrease": "Decrease quantity",
     "remove": "Remove from cart",
     "freeShipping": "Free within Madinah (invoices above SAR 200)",
-    "shippingToConfirm": "To be confirmed in conversation"
+    "shippingToConfirm": "15 SAR in Madinah; from 40 SAR elsewhere"
   },
   "checkout": {
     "title": "Checkout",
@@ -258,7 +258,7 @@
     "bankPending": "The account details are being confirmed — we will send you the transfer details on WhatsApp.",
     "shipping": "Shipping",
     "freeShipping": "Free within Madinah (invoices above SAR 200)",
-    "shippingToConfirm": "To be confirmed in conversation"
+    "shippingToConfirm": "15 SAR in Madinah; from 40 SAR elsewhere"
   },
   "contact": {
     "title": "Contact us",
@@ -296,7 +296,7 @@
     "items": [
       {
         "q": "Where are you delivering to?",
-        "a": "Delivery within Madinah is free for orders over 200 SAR; for orders below that, the fee is agreed in conversation. For orders outside Madinah, we arrange delivery with you via WhatsApp depending on the destination. Details and times are discussed in conversation."
+        "a": "Delivery within Madinah is free for orders over 200 SAR; for orders of 200 SAR or less, the fee is 15 SAR. Outside Madinah, fees start from 40 SAR depending on the destination, and we arrange delivery with you on WhatsApp. Timings are agreed in conversation."
       },
       {
         "q": "How do I order via WhatsApp?",

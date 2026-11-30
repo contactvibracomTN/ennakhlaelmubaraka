@@ -221,7 +221,7 @@
     "decrease": "Diminuer la quantité",
     "remove": "Retirer du panier",
     "freeShipping": "Gratuite à Médine (commandes supérieures à 200 SAR)",
-    "shippingToConfirm": "À confirmer dans la conversation"
+    "shippingToConfirm": "15 SAR à Médine ; dès 40 SAR ailleurs"
   },
   "checkout": {
     "title": "Finaliser la commande",
@@ -258,7 +258,7 @@
     "bankPending": "Les coordonnées du compte sont en cours de confirmation — nous vous enverrons les détails du virement sur WhatsApp.",
     "shipping": "Livraison",
     "freeShipping": "Gratuite à Médine (commandes supérieures à 200 SAR)",
-    "shippingToConfirm": "À confirmer dans la conversation"
+    "shippingToConfirm": "15 SAR à Médine ; dès 40 SAR ailleurs"
   },
   "contact": {
     "title": "Contactez-nous",
@@ -296,7 +296,7 @@
     "items": [
       {
         "q": "Où effectuez-vous vos livraisons ?",
-        "a": "La livraison est gratuite à Médine pour toute commande supérieure à 200 SAR. Pour les commandes inférieures à ce montant, les frais sont convenus par message. Pour les commandes hors de Médine, nous organisons la livraison avec vous via WhatsApp selon la destination. Les détails et les horaires sont discutés par message."
+        "a": "La livraison est gratuite à Médine pour toute commande supérieure à 200 SAR. En dessous ou à égalité, les frais sont de 15 SAR. Hors Médine, les frais commencent à 40 SAR selon la destination ; nous organisons la livraison avec vous sur WhatsApp. Les horaires sont convenus par message."
       },
       {
         "q": "Comment commander via WhatsApp ?",
