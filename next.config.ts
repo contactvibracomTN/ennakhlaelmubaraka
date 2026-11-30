@@ -81,6 +81,14 @@ const nextConfig: NextConfig = {
         destination: "/:locale/dates/ajwa",
         permanent: true,
       },
+      // The share image moved under the locale segment so it inherits the
+      // layout's metadataBase (production domain instead of localhost). The
+      // previous asset URL keeps resolving via a permanent redirect.
+      {
+        source: "/opengraph-image",
+        destination: "/ar/opengraph-image",
+        permanent: true,
+      },
     ];
   },
 };
