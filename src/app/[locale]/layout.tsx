@@ -18,6 +18,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { AnnouncementMarquee } from "@/components/layout/announcement-marquee";
 import { ConsentBanner } from "@/components/layout/consent-banner";
+import { WhatsAppAttribution } from "@/components/layout/whatsapp-attribution";
 import { WhatsAppFloat } from "@/components/layout/whatsapp-float";
 import { CartProvider } from "@/context/cart-context";
 import { CartDrawer } from "@/components/cart/cart-drawer";
@@ -168,6 +169,7 @@ export default async function LocaleLayout({
             <Footer />
             <WhatsAppFloat />
             <ConsentBanner />
+            <WhatsAppAttribution />
             <CartDrawer />
           </CartProvider>
         </NextIntlClientProvider>

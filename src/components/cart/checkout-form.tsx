@@ -10,6 +10,10 @@ import type { DeliveryMode, OrderDraft, PaymentMethod } from "@/types/checkout";
 import { formatOptionalMoney, knownAmount } from "@/types/money";
 import { dateLineUnitPrice } from "@/lib/data/weight-price";
 import { isFreeDeliveryEligible } from "@/lib/config/promos";
+import {
+  consentedWhatsAppSource,
+  withWhatsAppAttribution,
+} from "@/lib/attribution";
 import type { Locale } from "@/lib/config/locales";
 
 /** Client-ref for idempotency — kept out of the render path. */
@@ -170,7 +174,14 @@ export function CheckoutForm({
         return;
       }
 
-      window.open(result.whatsappUrl, "_blank", "noopener,noreferrer");
+      window.open(
+        withWhatsAppAttribution(
+          result.whatsappUrl,
+          consentedWhatsAppSource(),
+        ),
+        "_blank",
+        "noopener,noreferrer",
+      );
       clear();
       setSuccess(true);
       setSending(false);

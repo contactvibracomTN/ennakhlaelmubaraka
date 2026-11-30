@@ -4,6 +4,7 @@ import { useState } from "react";
 import { MessageCircle, Send } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { buildWhatsAppUrl } from "@/lib/config/site.config";
+import { consentedWhatsAppSource } from "@/lib/attribution";
 import type { Locale } from "@/lib/config/locales";
 
 /** Contact form — opens WhatsApp with the visitor's message pre-filled. */
@@ -26,7 +27,7 @@ export function ContactForm() {
       .filter(Boolean)
       .join("\n");
     window.open(
-      buildWhatsAppUrl(body, locale),
+      buildWhatsAppUrl(body, locale, consentedWhatsAppSource()),
       "_blank",
       "noopener,noreferrer",
     );

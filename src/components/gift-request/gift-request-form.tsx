@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { buildWhatsAppUrl } from "@/lib/config/site.config";
+import { consentedWhatsAppSource } from "@/lib/attribution";
 import { WhatsAppLogo } from "@/components/icons/whatsapp-logo";
 import type { Locale } from "@/lib/config/locales";
 
@@ -75,7 +76,11 @@ export function GiftRequestForm() {
         keepalive: true,
       }).catch(() => {});
     } catch {}
-    window.open(buildWhatsAppUrl(message, locale), "_blank", "noopener,noreferrer");
+    window.open(
+      buildWhatsAppUrl(message, locale, consentedWhatsAppSource()),
+      "_blank",
+      "noopener,noreferrer",
+    );
   };
 
   const inputClass = "w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-sm text-foreground outline-none transition focus:border-gold-deep focus:ring-2 focus:ring-gold/30";

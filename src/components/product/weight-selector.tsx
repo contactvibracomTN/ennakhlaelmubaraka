@@ -7,6 +7,7 @@ import { WhatsAppLogo } from "@/components/icons/whatsapp-logo";
 import { formatMoney, formatOptionalMoney, knownAmount } from "@/types/money";
 import { pick } from "@/lib/data";
 import { buildWhatsAppUrl } from "@/lib/config/site.config";
+import { useConsentedWhatsAppSource } from "@/lib/use-whatsapp-source";
 import { useCart } from "@/context/cart-context";
 import {
   STANDARD_WEIGHT_KGS,
@@ -54,6 +55,7 @@ export function WeightSelector({
   const tw = useTranslations("whatsapp");
   const { addItem, openCart } = useCart();
   const locale = useLocale() as Locale;
+  const whatsappSource = useConsentedWhatsAppSource();
 
   const grades = product.grades ?? [];
   const [internalGradeId, setInternalGradeId] = useState<string | undefined>(
@@ -117,6 +119,7 @@ export function WeightSelector({
             option: optionText,
           }),
           locale,
+          whatsappSource,
         )
       : "#";
 

@@ -6,36 +6,13 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { siteConfig } from "@/lib/config/site.config";
 import { OPEN_CONSENT_EVENT } from "@/components/layout/consent-settings";
-
-const STORAGE_KEY = "nakhla.consent.v1";
-const CONSENT_CHANGE_EVENT = "nakhla:consent-change";
-type Choice = "accepted" | "rejected";
-
-function readChoice(): Choice | null {
-  try {
-    const value = window.localStorage.getItem(STORAGE_KEY);
-    return value === "accepted" || value === "rejected" ? value : null;
-  } catch {
-    return null;
-  }
-}
-
-function subscribe(callback: () => void) {
-  window.addEventListener("storage", callback);
-  window.addEventListener(CONSENT_CHANGE_EVENT, callback);
-  return () => {
-    window.removeEventListener("storage", callback);
-    window.removeEventListener(CONSENT_CHANGE_EVENT, callback);
-  };
-}
-
-function getSnapshot(): Choice | null {
-  return readChoice();
-}
-
-function getServerSnapshot(): Choice | null {
-  return null;
-}
+import {
+  getConsentSnapshot,
+  getServerConsentSnapshot,
+  persistConsent,
+  subscribeConsent,
+  type ConsentChoice as Choice,
+} from "@/lib/consent";
 
 function denyAnalytics() {
   const win = window as Window & { dataLayer?: unknown[] };
@@ -81,7 +58,11 @@ window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`}
  */
 export function ConsentBanner() {
   const t = useTranslations("consent");
-  const choice = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+  const choice = useSyncExternalStore(
+    subscribeConsent,
+    getConsentSnapshot,
+    getServerConsentSnapshot,
+  );
   const [reopened, setReopened] = useState(false);
 
   useEffect(() => {
@@ -92,12 +73,7 @@ export function ConsentBanner() {
 
   const decide = (value: Choice) => {
     if (value === "rejected") denyAnalytics();
-    try {
-      window.localStorage.setItem(STORAGE_KEY, value);
-    } catch {
-      // A private browser may block storage; the choice still applies in memory.
-    }
-    window.dispatchEvent(new Event(CONSENT_CHANGE_EVENT));
+    persistConsent(value);
     setReopened(false);
   };
 

@@ -166,8 +166,11 @@ export const hasSiteUrl = siteConfig.siteUrl.length > 0;
 export function buildWhatsAppUrl(
   message: string,
   locale: Locale = "ar",
+  /** Optional channel marker, only passed by consent-aware client callers. */
+  source?: string,
 ): string {
   const params = new URLSearchParams({ text: message });
+  if (source) params.set("src", source);
   const lang = locale === "en" ? "?lang=en&" : "?";
   return `${WHATSAPP_BASE_URL}${lang}${params.toString()}`;
 }
