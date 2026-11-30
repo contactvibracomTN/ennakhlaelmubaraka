@@ -269,7 +269,7 @@
     "address": "Alamat",
     "atTheStore": "Di kedai",
     "hours": "Waktu operasi",
-    "hoursNote": "Waktu operasi akan diterbitkan selepas pengesahan.",
+    "hoursNote": "Isnin–Ahad, 06.30–23.59.",
     "followUs": "Ikuti kami",
     "formTitle": "Hantar mesej",
     "formName": "Nama anda",
@@ -551,7 +551,10 @@
     "verified": "Pelanggan disahkan",
     "publishedOn": "Diterbitkan pada {date}",
     "starLabel": "{value} daripada 5",
-    "publishConsent": "Saya bersetuju nama, pekerjaan dan negara saya diterbitkan bersama ulasan saya."
+    "publishConsent": "Saya bersetuju nama, pekerjaan dan negara saya diterbitkan bersama ulasan saya.",
+    "googleTitle": "Ulasan Google",
+    "googleSummary": "{rating} daripada 5 · {count} ulasan",
+    "googleLink": "Lihat ulasan di Google"
   },
   "consent": {
     "title": "Keutamaan privasi anda",

@@ -269,7 +269,7 @@
     "address": "Address",
     "atTheStore": "At the store",
     "hours": "Opening hours",
-    "hoursNote": "Opening hours will be published once verified.",
+    "hoursNote": "Monday to Sunday, 6:30 AM to 11:59 PM.",
     "followUs": "Follow us",
     "formTitle": "Send a message",
     "formName": "Your name",
@@ -551,7 +551,10 @@
     "verified": "Verified customer",
     "publishedOn": "Published on {date}",
     "starLabel": "{value} out of 5",
-    "publishConsent": "I agree to my name, job and country being published with my review."
+    "publishConsent": "I agree to my name, job and country being published with my review.",
+    "googleTitle": "Google reviews",
+    "googleSummary": "{rating} out of 5 · {count} reviews",
+    "googleLink": "Read reviews on Google"
   },
   "consent": {
     "title": "Your privacy preferences",

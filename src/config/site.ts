@@ -37,7 +37,7 @@ export const siteConfig = {
     mapLabelAr: "المتجر رقم 49 — سوق التمور المركزي",
     mapLabelEn: "Shop No. 49 — Central Dates Market",
     mapsUrl:
-      "https://www.google.com/maps/place/%D8%A7%D9%84%D9%86%D8%AE%D9%84%D8%A9+%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D8%A9%E2%80%AD/@24.4621403,39.5837771,17z/data=!3m1!4b1!4m6!3m5!1s0x15bdbf005bd1b483:0x3c31db3f9c91aeb7!8m2!3d24.4621403!4d39.5837771!16s%2Fg%2F11x8k104lw?hl=ar&entry=ttu",
+      "https://maps.app.goo.gl/xfynDv9CtCbm6fHz9",
   },
 
   socials: {
@@ -96,10 +96,13 @@ export const siteConfig = {
  * Display code MUST use `confirmed`/`null` to render an honest placeholder.
  */
 export const businessFacts = {
-  /** Store opening hours — never published until the owner confirms them. */
+  /**
+   * Store opening hours read from the verified Google Maps listing and
+   * confirmed by the owner on 2026-11-30.
+   */
   hours: {
-    confirmed: false,
-    value: null as string | null,
+    confirmed: true,
+    value: "6:30 ص – 11:59 م، يوميًا" as string | null,
   },
 
   /** Delivery: threshold, Madinah fee and Kingdom floor confirmed by the owner (2026-11-30). */
@@ -122,10 +125,18 @@ export const businessFacts = {
     statementFr: "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
   },
 
-  /** Public reviews: no verified Google Business profile link yet. */
+  /**
+   * Google Business listing verified through the owner-provided Maps link.
+   * The local `testimonials.json` remains empty; these figures are the public
+   * Google rating, not invented site testimonials.
+   */
   reviews: {
-    googleUrl: null as string | null,
-    confirmed: false,
+    googleUrl: "https://maps.app.goo.gl/xfynDv9CtCbm6fHz9" as string | null,
+    confirmed: true,
+    rating: 5 as number | null,
+    count: 261 as number | null,
+    source: "https://maps.app.goo.gl/xfynDv9CtCbm6fHz9",
+    verifiedAt: "2026-11-30",
   },
 
   /** Marketing numbers: absent from verified sources — keep them hidden. */

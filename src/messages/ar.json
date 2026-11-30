@@ -269,7 +269,7 @@
     "address": "العنوان",
     "atTheStore": "في المتجر",
     "hours": "ساعات العمل",
-    "hoursNote": "أوقات العمل تُعرض لاحقًا بعد التحقق منها.",
+    "hoursNote": "من الاثنين إلى الأحد، 6:30 صباحًا إلى 11:59 مساءً.",
     "followUs": "تابعونا",
     "formTitle": "أرسل رسالة",
     "formName": "اسمك",
@@ -551,7 +551,10 @@
     "verified": "عميل موثّق",
     "publishedOn": "نُشر في {date}",
     "starLabel": "{value} من 5",
-    "publishConsent": "أوافق على نشر اسمي ومهنتي ودولتي مع تقييمي."
+    "publishConsent": "أوافق على نشر اسمي ومهنتي ودولتي مع تقييمي.",
+    "googleTitle": "تقييمات Google",
+    "googleSummary": "{rating} من 5 · {count} تقييم",
+    "googleLink": "عرض التقييمات على Google"
   },
   "consent": {
     "title": "تفضيلات الخصوصية",

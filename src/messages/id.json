@@ -269,7 +269,7 @@
     "address": "Alamat",
     "atTheStore": "Di toko",
     "hours": "Jam buka",
-    "hoursNote": "Jam buka akan dipublikasikan setelah diverifikasi.",
+    "hoursNote": "Senin–Minggu, 06.30–23.59.",
     "followUs": "Ikuti kami",
     "formTitle": "Kirim pesan",
     "formName": "Nama Anda",
@@ -551,7 +551,10 @@
     "verified": "Pelanggan terverifikasi",
     "publishedOn": "Diterbitkan pada {date}",
     "starLabel": "{value} dari 5",
-    "publishConsent": "Saya setuju nama, pekerjaan, dan negara saya diterbitkan bersama ulasan saya."
+    "publishConsent": "Saya setuju nama, pekerjaan, dan negara saya diterbitkan bersama ulasan saya.",
+    "googleTitle": "Ulasan Google",
+    "googleSummary": "{rating} dari 5 · {count} ulasan",
+    "googleLink": "Lihat ulasan di Google"
   },
   "consent": {
     "title": "Preferensi privasi Anda",

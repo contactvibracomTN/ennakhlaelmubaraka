@@ -1,6 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Quote, Star } from "lucide-react";
 import { siteConfig } from "@/lib/config/site.config";
+import { businessFacts } from "@/config/site";
 import { COUNTRY_CODES, countryName, flagClass } from "@/lib/config/countries";
 import { getLocaleMeta } from "@/lib/config/locales";
 import { readPublishedTestimonials } from "@/lib/testimonials/store";
@@ -113,8 +114,28 @@ export async function Testimonials() {
     isoDate: (item.publishedAt ?? item.createdAt).slice(0, 10),
   }));
 
+  const google = businessFacts.reviews;
+  const googleConfirmed =
+    google.confirmed &&
+    Boolean(google.googleUrl) &&
+    google.rating !== null &&
+    google.count !== null;
+
+  // Google's rating is the public aggregate. Local testimonials are only
+  // added as individual Review nodes once the owner publishes them.
+  const ratingValue = googleConfirmed
+    ? (google.rating as number)
+    : published.length > 0
+      ? Number(average.toFixed(1))
+      : null;
+  const reviewCount = googleConfirmed
+    ? (google.count as number)
+    : published.length > 0
+      ? published.length
+      : null;
+
   const jsonLd =
-    published.length > 0
+    ratingValue !== null && reviewCount !== null
       ? {
           "@context": "https://schema.org",
           "@type": "Store",
@@ -127,23 +148,27 @@ export async function Testimonials() {
           },
           aggregateRating: {
             "@type": "AggregateRating",
-            ratingValue: Number(average.toFixed(1)),
-            reviewCount: published.length,
+            ratingValue,
+            reviewCount,
             bestRating: 5,
             worstRating: 1,
           },
-          review: cards.slice(0, 10).map((item) => ({
-            "@type": "Review",
-            author: { "@type": "Person", name: item.name },
-            reviewRating: {
-              "@type": "Rating",
-              ratingValue: item.rating,
-              bestRating: 5,
-              worstRating: 1,
-            },
-            reviewBody: item.text,
-            datePublished: item.isoDate,
-          })),
+          ...(published.length > 0
+            ? {
+                review: cards.slice(0, 10).map((item) => ({
+                  "@type": "Review",
+                  author: { "@type": "Person", name: item.name },
+                  reviewRating: {
+                    "@type": "Rating",
+                    ratingValue: item.rating,
+                    bestRating: 5,
+                    worstRating: 1,
+                  },
+                  reviewBody: item.text,
+                  datePublished: item.isoDate,
+                })),
+              }
+            : {}),
         }
       : null;
 
@@ -172,6 +197,33 @@ export async function Testimonials() {
           <div aria-hidden="true" className="rule-gold mx-auto mt-4 w-24" />
           <p className="mx-auto mt-4 max-w-2xl text-muted">{t("subtitle")}</p>
         </div>
+
+        {googleConfirmed ? (
+          <div className="mx-auto mt-8 flex max-w-xl flex-col items-center gap-2 rounded-2xl border border-line bg-white px-6 py-5 text-center">
+            <Stars
+              value={Math.round(google.rating as number)}
+              label={t("starLabel", { value: (google.rating as number).toFixed(1) })}
+            />
+            <p className="text-sm text-muted">
+              <span className="font-bold text-forest">{t("googleTitle")}</span>
+              <span aria-hidden="true" className="mx-1.5">
+                ·
+              </span>
+              {t("googleSummary", {
+                rating: (google.rating as number).toFixed(1),
+                count: new Intl.NumberFormat(bcp47).format(google.count as number),
+              })}
+            </p>
+            <a
+              href={google.googleUrl as string}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs font-semibold text-forest underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            >
+              {t("googleLink")} ↗
+            </a>
+          </div>
+        ) : null}
 
         {cards.length > 0 ? (
           <>

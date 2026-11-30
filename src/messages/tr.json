@@ -269,7 +269,7 @@
     "address": "Adres",
     "atTheStore": "Mağazada",
     "hours": "Çalışma saatleri",
-    "hoursNote": "Çalışma saatleri doğrulandıktan sonra yayınlanacaktır.",
+    "hoursNote": "Pazartesi–Pazar, 06:30–23:59.",
     "followUs": "Bizi takip edin",
     "formTitle": "Mesaj gönder",
     "formName": "Adınız",
@@ -551,7 +551,10 @@
     "verified": "Doğrulanmış müşteri",
     "publishedOn": "{date} tarihinde yayınlandı",
     "starLabel": "5 üzerinden {value}",
-    "publishConsent": "Yorumumla birlikte adımın, mesleğimin ve ülkemin yayımlanmasını kabul ediyorum."
+    "publishConsent": "Yorumumla birlikte adımın, mesleğimin ve ülkemin yayımlanmasını kabul ediyorum.",
+    "googleTitle": "Google yorumları",
+    "googleSummary": "5 üzerinden {rating} · {count} yorum",
+    "googleLink": "Google'da yorumları gör"
   },
   "consent": {
     "title": "Gizlilik tercihleriniz",

@@ -269,7 +269,7 @@
     "address": "Adresse",
     "atTheStore": "En magasin",
     "hours": "Horaires d'ouverture",
-    "hoursNote": "Les horaires d'ouverture seront publiés après vérification.",
+    "hoursNote": "Du lundi au dimanche, de 06 h 30 à 23 h 59.",
     "followUs": "Suivez-nous",
     "formTitle": "Envoyer un message",
     "formName": "Votre nom",
@@ -551,7 +551,10 @@
     "verified": "Client vérifié",
     "publishedOn": "Publié le {date}",
     "starLabel": "{value} sur 5",
-    "publishConsent": "J’autorise la publication de mon nom, de ma fonction et de mon pays avec mon avis."
+    "publishConsent": "J’autorise la publication de mon nom, de ma fonction et de mon pays avec mon avis.",
+    "googleTitle": "Avis Google",
+    "googleSummary": "{rating}/5 · {count} avis",
+    "googleLink": "Voir les avis sur Google"
   },
   "consent": {
     "title": "Vos préférences de confidentialité",
