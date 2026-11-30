@@ -899,7 +899,6 @@
     }
   },
   {
-    "kind": "date",
     "id": "date-mabroom",
     "slug": "mabroom",
     "name": {
@@ -927,12 +926,45 @@
       "/images/dates/mabroom__2.jpg",
       "/images/dates/mabroom__3.jpg"
     ],
+    "imageAlts": {
+      "/images/dates/mabroom.jpg": {
+        "ar": "المبروم — عرض المنتج",
+        "en": "Mabroom dates — Product view",
+        "fr": "Dattes Mabroom — Vue du produit",
+        "tr": "Mabroom hurmaları — Ürün görünümü",
+        "ur": "مبروم کھجوریں — پروڈکٹ کی تصویر",
+        "ms": "Tarikh Mabroom — Paparan produk",
+        "bn": "মাবরুম খেজুর — পণ্যের দৃশ্য",
+        "id": "Kurma Mabroom — Tampilan produk"
+      },
+      "/images/dates/mabroom__2.jpg": {
+        "ar": "المبروم — عرض المنتج",
+        "en": "Mabroom dates — Product view",
+        "fr": "Dattes Mabroom — Vue du produit",
+        "tr": "Mabroom hurmaları — Ürün görünümü",
+        "ur": "مبروم کھجوریں — پروڈکٹ کی تصویر",
+        "ms": "Tarikh Mabroom — Paparan produk",
+        "bn": "মাবরুম খেজুর — পণ্যের দৃশ্য",
+        "id": "Kurma Mabroom — Tampilan produk"
+      },
+      "/images/dates/mabroom__3.jpg": {
+        "ar": "المبروم — عرض المنتج",
+        "en": "Mabroom dates — Product view",
+        "fr": "Dattes Mabroom — Vue du produit",
+        "tr": "Mabroom hurmaları — Ürün görünümü",
+        "ur": "مبروم کھجوریں — پروڈکٹ کی تصویر",
+        "ms": "Tarikh Mabroom — Paparan produk",
+        "bn": "মাবরুম খেজুর — পণ্যের দৃশ্য",
+        "id": "Kurma Mabroom — Tampilan produk"
+      }
+    },
     "price": {
       "amount": 35,
       "currency": "SAR"
     },
     "availability": "in-stock",
     "contentStatus": "published",
+    "kind": "date",
     "category": "kingdom",
     "origin": {
       "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
@@ -985,39 +1017,7 @@
       }
     ],
     "defaultGradeId": "g-35",
-    "texture": "semi-soft",
-    "imageAlts": {
-      "/images/dates/mabroom.jpg": {
-        "ar": "المبروم — عرض المنتج",
-        "en": "Mabroom dates — Product view",
-        "fr": "Dattes Mabroom — Vue du produit",
-        "tr": "Mabroom hurmaları — Ürün görünümü",
-        "ur": "مبروم کھجوریں — پروڈکٹ کی تصویر",
-        "ms": "Tarikh Mabroom — Paparan produk",
-        "bn": "মাবরুম খেজুর — পণ্যের দৃশ্য",
-        "id": "Kurma Mabroom — Tampilan produk"
-      },
-      "/images/dates/mabroom__2.jpg": {
-        "ar": "المبروم — عرض المنتج",
-        "en": "Mabroom dates — Product view",
-        "fr": "Dattes Mabroom — Vue du produit",
-        "tr": "Mabroom hurmaları — Ürün görünümü",
-        "ur": "مبروم کھجوریں — پروڈکٹ کی تصویر",
-        "ms": "Tarikh Mabroom — Paparan produk",
-        "bn": "মাবরুম খেজুর — পণ্যের দৃশ্য",
-        "id": "Kurma Mabroom — Tampilan produk"
-      },
-      "/images/dates/mabroom__3.jpg": {
-        "ar": "المبروم — عرض المنتج",
-        "en": "Mabroom dates — Product view",
-        "fr": "Dattes Mabroom — Vue du produit",
-        "tr": "Mabroom hurmaları — Ürün görünümü",
-        "ur": "مبروم کھجوریں — پروڈکٹ کی تصویر",
-        "ms": "Tarikh Mabroom — Paparan produk",
-        "bn": "মাবরুম খেজুর — পণ্যের দৃশ্য",
-        "id": "Kurma Mabroom — Tampilan produk"
-      }
-    }
+    "texture": "semi-soft"
   },
   {
     "kind": "date",

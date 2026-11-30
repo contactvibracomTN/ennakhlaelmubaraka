@@ -92,6 +92,16 @@
     "contentStatus": "draft",
     "kind": "gift",
     "category": "nuts",
+    "sizeLabel": {
+      "ar": "1 كيلوغرام",
+      "en": "1 kilogram",
+      "fr": " 1 kilogramme",
+      "tr": "1 kilogram",
+      "ur": "1 کلوگرام",
+      "ms": "1 kilogram",
+      "bn": "১ কিলোগ্রাম",
+      "id": "1 kilogram"
+    },
     "isConceptual": true
   },
   {
@@ -394,7 +404,18 @@
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": [],
+    "contents": [
+      {
+        "ar": "زيت زيتون عظوي بكر ممتاز عصرة أولى على البارد",
+        "en": "Organic extra virgin olive oil, first cold-pressed.",
+        "fr": "Huile d’olive biologique extra vierge, première pression à froid.",
+        "tr": "Organik natürel sızma zeytinyağı, ilk soğuk sıkım.",
+        "ur": "نامیاتی خالص اعلیٰ معیار کا زیتون کا تیل، پہلی بار ٹھنڈے طریقے سے نکالا گیا۔",
+        "ms": "Minyak zaitun organik extra virgin, perahan sejuk pertama.",
+        "bn": "জৈব এক্সট্রা ভার্জিন অলিভ অয়েল, প্রথমবার ঠান্ডা পদ্ধতিতে নিষ্কাশিত।",
+        "id": "Minyak zaitun organik extra virgin, hasil perasan dingin pertama."
+      }
+    ],
     "sizeLabel": {
       "ar": "المقاس والسعر عند الطلب",
       "en": "Size and price on request",
@@ -564,7 +585,18 @@
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": [],
+    "contents": [
+      {
+        "ar": "شكولاتة بالحليب محشوة ببسكو كريم مع عجينة الكنافة",
+        "en": "Milk chocolate filled with Bisco cream and kunafa dough.",
+        "fr": "Chocolat au lait fourré à la crème Bisco et aux cheveux d'ange (pâte à kunafa).",
+        "tr": "Bisco kreması ve kadayıf hamuru dolgulu sütlü çikolata.",
+        "ur": "بِسکو کریم اور کنافة کے آٹے سے بھری ہوئی دودھ کی چاکلیٹ۔",
+        "ms": "Coklat susu berinti krim Bisco dan doh kunafa.",
+        "bn": "বিস্কো ক্রিম ও কুনাফা ময়দার পুরভরা মিল্ক চকলেট।",
+        "id": "Cokelat susu dengan isian krim Bisco dan adonan kunafa."
+      }
+    ],
     "sizeLabel": {
       "ar": "المقاس والسعر عند الطلب",
       "en": "Size and price on request",
@@ -621,7 +653,18 @@
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": [],
+    "contents": [
+      {
+        "ar": "شعير مطحون بنخالته",
+        "en": "Ground barley with its bran.",
+        "fr": "Orge moulue avec son son.",
+        "tr": "Kepeğiyle birlikte öğütülmüş arpa.",
+        "ur": "چوکر سمیت پسا ہوا جو۔",
+        "ms": "Barli yang dikisar bersama dedaknya.",
+        "bn": "ভুসিসহ গুঁড়ো করা যব।",
+        "id": "Jelai yang digiling bersama kulit arinya."
+      }
+    ],
     "sizeLabel": {
       "ar": "المقاس والسعر عند الطلب",
       "en": "Size and price on request",
@@ -782,7 +825,18 @@
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": []
+    "contents": [
+      {
+        "ar": "مصنوع بعجوة المدينة المنورة",
+        "en": "Made with Al-Madinah dates (Ajwa).",
+        "fr": "Fabriqué à base de dattes Ajwa de Médine.",
+        "tr": "Medine Acve hurması ile üretilmiştir.",
+        "ur": "مدینہ منورہ کی عجوہ کھجور سے تیار کردہ۔",
+        "ms": "Diperbuat daripada kurma Ajwa Madinah.",
+        "bn": "মদিনার আজওয়া খেজুর দিয়ে তৈরি।",
+        "id": "Dibuat dari kurma Ajwa Madinah."
+      }
+    ]
   },
   {
     "id": "gift-mww5nhiq",
@@ -829,7 +883,18 @@
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": []
+    "contents": [
+      {
+        "ar": "مصنوع بعجوة المدينة المنورة",
+        "en": "Made with Al-Madinah dates (Ajwa).",
+        "fr": "Fabriqué à base de dattes Ajwa de Médine.",
+        "tr": "Medine Acve hurması ile üretilmiştir.",
+        "ur": "مدینہ منورہ کی عجوہ کھجور سے تیار کردہ۔",
+        "ms": "Diperbuat daripada kurma Ajwa Madinah.",
+        "bn": "মদিনার আজওয়া খেজুর দিয়ে তৈরি।",
+        "id": "Dibuat dari kurma Ajwa Madinah."
+      }
+    ]
   },
   {
     "id": "gift-mww5tev8",
@@ -866,7 +931,28 @@
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": []
+    "contents": [
+      {
+        "ar": "مصنوع بعجوة المدينة المنورة",
+        "en": "Made with Al-Madinah dates (Ajwa).",
+        "fr": "Fabriqué à base de dattes Ajwa de Médine.",
+        "tr": "Medine Acve hurması ile üretilmiştir.",
+        "ur": "مدینہ منورہ کی عجوہ کھجور سے تیار کردہ۔",
+        "ms": "Diperbuat daripada kurma Ajwa Madinah.",
+        "bn": "মদিনার আজওয়া খেজুর দিয়ে তৈরি।",
+        "id": "Dibuat dari kurma Ajwa Madinah."
+      }
+    ],
+    "sizeLabel": {
+      "ar": "400 غرام",
+      "en": "400 Grams",
+      "fr": "400 Grammes",
+      "tr": "400 Gram",
+      "ur": "400 گرام",
+      "ms": " 400 Gram",
+      "bn": " ৪০০ গ্রাম",
+      "id": "400 Gram"
+    }
   },
   {
     "id": "gift-mww6205n",
@@ -903,7 +989,28 @@
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": []
+    "contents": [
+      {
+        "ar": "قهوة سعودية بالهيل والزعفران سريعة التحضير",
+        "en": "Instant Saudi coffee with cardamom and saffron",
+        "fr": "Café saoudien instantané à la cardamome et au safran",
+        "tr": "Kakule ve safranlı hazır Suudi kahvesi",
+        "ur": "الائچی اور زعفران والی فوری سعودی کافی",
+        "ms": "Kopi Saudi segera dengan buah pelaga dan safron",
+        "bn": "এলাচ ও জাফরানযুক্ত তাৎক্ষণিক সৌদি কফি",
+        "id": "Kopi Arab Saudi instan dengan kapulaga dan saffron"
+      }
+    ],
+    "sizeLabel": {
+      "ar": "500 / 250 غرام",
+      "en": "500 / 250 Grams",
+      "fr": "500 / 250 Grammes",
+      "tr": " 500 / 250 Gram",
+      "ur": "500 / 250 گرام",
+      "ms": "500 / 250 Gram",
+      "bn": " ৫০০ / ২৫০ গ্রাম",
+      "id": "500 / 250 Gram"
+    }
   },
   {
     "id": "gift-mww6my3l",
@@ -941,7 +1048,28 @@
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": []
+    "contents": [
+      {
+        "ar": "زيت زيتون بكر ممتاز، معصور على البارد، يتميز بنكهته الطبيعية الأصيلة وجودته العالية",
+        "en": "Extra virgin olive oil, cold-pressed, distinguished by its authentic natural flavor and high quality.",
+        "fr": "Huile d’olive extra vierge, pressée à froid, reconnue pour sa saveur naturelle authentique et sa grande qualité.",
+        "tr": "Soğuk sıkım natürel sızma zeytinyağı, kendine özgü doğal aroması ve yüksek kalitesiyle öne çıkar.",
+        "ur": "خالص اعلیٰ معیار کا زیتون کا تیل، جو ٹھنڈے طریقے سے نکالا گیا ہے اور اپنے قدرتی ذائقے اور اعلیٰ معیار کی وجہ سے ممتاز ہے۔",
+        "ms": "Minyak zaitun extra virgin yang diperah sejuk, terkenal dengan rasa semula jadi yang asli dan kualiti yang tinggi.",
+        "bn": "ঠান্ডা পদ্ধতিতে নিষ্কাশিত এক্সট্রা ভার্জিন অলিভ অয়েল, যা এর খাঁটি প্রাকৃতিক স্বাদ ও উচ্চমানের জন্য বিশেষভাবে পরিচিত।",
+        "id": "Minyak zaitun extra virgin yang diperas dingin, memiliki cita rasa alami yang autentik dan kualitas tinggi."
+      }
+    ],
+    "sizeLabel": {
+      "ar": " 3 / 1 لتر",
+      "en": "3 / 1 Litres",
+      "fr": "3 / 1 Litres",
+      "tr": " 3 / 1 Litre",
+      "ur": "3 / 1 لیٹر",
+      "ms": "3 / 1 Liter",
+      "bn": "৩ / ১ লিটার",
+      "id": "3 / 1 Liter"
+    }
   },
   {
     "id": "gift-mww76rwd",
@@ -966,6 +1094,16 @@
       "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
       "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
+    "description": {
+      "ar": "استمتعوا بمذاق تمر الصقعي الفاخر، الذي يجمع بين حلاوة التمر الطبيعية وقرمشة السمسم وغنى اللوز، مع لمسة من العسل تضيف مذاقًا شهيًا ومميزًا. مزيج رائع يجمع بين النكهات المتناغمة والجودة، ليمنحكم تجربة لذيذة في كل قضمة، مثالي للضيافة ومشاركة أجمل اللحظات مع الأحباب.",
+      "en": "Enjoy the exquisite taste of Sukkari dates, combining the natural sweetness of dates with the crunchiness of sesame seeds and the richness of almonds, enhanced by a touch of honey that adds a delicious and distinctive flavour. A wonderful blend of harmonious flavours and quality, offering you a delightful experience with every bite. Perfect for hospitality and sharing beautiful moments with your loved ones.",
+      "fr": "Savourez le goût raffiné des dattes Sukkari, qui associent la douceur naturelle des dattes au croquant des graines de sésame et à la richesse des amandes, avec une touche de miel qui apporte une saveur délicieuse et unique. Un mélange exquis de saveurs harmonieuses et de qualité, pour vous offrir une expérience gourmande à chaque bouchée. Idéal pour recevoir vos invités et partager de beaux moments avec vos proches.",
+      "tr": "Sukkari hurmasının eşsiz lezzetinin tadını çıkarın! Hurmanın doğal tatlılığı, susamın çıtırlığı ve bademin zengin aroması, lezzetli ve özel bir tat katan bal dokunuşuyla bir araya geliyor. Her lokmada keyifli bir deneyim sunan bu özel karışım, misafirlerinize ikram etmek ve sevdiklerinizle güzel anlar paylaşmak için idealdir.",
+      "ur": "لذیذ سکری کھجوروں کے شاندار ذائقے سے لطف اندوز ہوں، جو کھجور کی قدرتی مٹھاس، تل کی خستگی اور بادام کی بھرپور خوشبو کو شہد کی ہلکی سی مٹھاس کے ساتھ یکجا کرتی ہیں۔ ذائقوں کا یہ بہترین امتزاج ہر نوالے میں ایک مزیدار تجربہ فراہم کرتا ہے۔ مہمان نوازی اور اپنے پیاروں کے ساتھ خوشگوار لمحات بانٹنے کے لیے بہترین انتخاب۔",
+      "ms": "Nikmati keenakan kurma Sukkari yang istimewa, menggabungkan kemanisan semula jadi kurma, kerangupan biji bijan dan keenakan badam, dengan sentuhan madu yang menambahkan rasa yang lazat dan unik. Gabungan rasa yang harmoni dan berkualiti ini memberikan pengalaman istimewa dalam setiap gigitan. Sesuai untuk hidangan tetamu dan berkongsi detik indah bersama insan tersayang.",
+      "bn": "উপভোগ করুন সুস্বাদু সুক্কারি খেজুরের অনন্য স্বাদ, যেখানে খেজুরের প্রাকৃতিক মিষ্টতা, তিলের মুচমুচে ভাব এবং কাঠবাদামের সমৃদ্ধ স্বাদের সঙ্গে মধুর হালকা ছোঁয়া মিলেছে। স্বাদের এই চমৎকার সমন্বয় প্রতিটি কামড়ে এনে দেয় আনন্দদায়ক অভিজ্ঞতা। অতিথি আপ্যায়ন এবং প্রিয়জনদের সঙ্গে সুন্দর মুহূর্ত ভাগ করে নেওয়ার জন্য আদর্শ।",
+      "id": "Nikmati kelezatan kurma Sukkari yang istimewa, memadukan manis alami kurma, renyahnya biji wijen, dan gurihnya kacang almond, dengan sentuhan madu yang menambah cita rasa lezat dan khas. Perpaduan rasa yang harmonis dan berkualitas ini menghadirkan pengalaman nikmat di setiap gigitan. Cocok untuk menjamu tamu dan berbagi momen indah bersama orang-orang tercinta.\n\n\n"
+    },
     "images": [
       "/media/uploads/1795615670867--200-.jpg",
       "/media/uploads/1795615678989--800-.jpg",
@@ -979,7 +1117,17 @@
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": []
+    "contents": [],
+    "sizeLabel": {
+      "ar": "200 / 400 / 800 غرام",
+      "en": "200 / 400 / 800 Grams",
+      "fr": "200 / 400 / 800 Grammes",
+      "tr": "200 / 400 / 800 Gram",
+      "ur": "200 / 400 / 800 گرام",
+      "ms": "200 / 400 / 800 Gram",
+      "bn": "২০০ / ৪০০ / ৮০০ গ্রাম",
+      "id": "200 / 400 / 800 Gram"
+    }
   },
   {
     "id": "gift-mww7g4nq",
@@ -1003,6 +1151,16 @@
       "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
       "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
       "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
+    },
+    "description": {
+      "ar": "اكتشفوا روعة تمر الصقعي باللوز، حيث تلتقي حلاوة التمر الطبيعية مع غنى اللوز في مزيج شهي يجمع بين المذاق الأصيل والجودة المميزة. يتميز بنكهته اللذيذة وقوامه الرائع، ليكون الخيار المثالي لتقديمه مع القهوة العربية وإثراء موائد الضيافة. شاركوا أحلى اللحظات مع الأهل والأحباب واستمتعوا بحلاوة لا تُقاوم في كل حبة.",
+      "en": "Discover the wonderful taste of Sukkari dates with almonds, where the natural sweetness of dates meets the rich flavour of almonds in a delicious blend of authentic taste and exceptional quality. They stand out with their delightful flavour and wonderful texture, making them the perfect choice to serve with Arabic coffee and enhance your hospitality table. Share beautiful moments with family and loved ones and enjoy irresistible sweetness in every piece.",
+      "fr": "Découvrez la délicieuse saveur des dattes Sukkari aux amandes, où la douceur naturelle des dattes rencontre la richesse des amandes dans un mélange gourmand alliant authenticité et qualité exceptionnelle. Elles se distinguent par leur goût savoureux et leur texture agréable, ce qui en fait le choix idéal pour accompagner le café arabe et sublimer vos tables de réception. Partagez de beaux moments en famille et entre proches et savourez une douceur irrésistible dans chaque pièce.",
+      "tr": "Bademli Sukkari hurmasının eşsiz lezzetini keşfedin! Hurmanın doğal tatlılığı ile bademin zengin aroması, özgün lezzet ve kaliteli bir karışımda buluşuyor. Lezzetli tadı ve harika dokusuyla Arap kahvesinin yanında ikram etmek ve misafir sofralarınızı zenginleştirmek için mükemmel bir seçimdir. Aileniz ve sevdiklerinizle güzel anlar paylaşın, her parçada karşı konulmaz tatlılığın keyfini çıkarın.",
+      "ur": "بادام کے ساتھ سکری کھجوروں کے شاندار ذائقے کو دریافت کریں، جہاں کھجور کی قدرتی مٹھاس بادام کے بھرپور ذائقے سے مل کر ایک لذیذ امتزاج بناتی ہے۔ یہ اپنے مزیدار ذائقے اور بہترین ساخت کی وجہ سے نمایاں ہیں، اور عربی قہوے کے ساتھ پیش کرنے اور مہمان نوازی کی محفلوں کو خوبصورت بنانے کے لیے بہترین انتخاب ہیں۔ اپنے اہلِ خانہ اور پیاروں کے ساتھ خوبصورت لمحات بانٹیں اور ہر ٹکڑے میں ناقابلِ مزاحمت مٹھاس سے لطف اندوز ہوں۔",
+      "ms": "Temui keistimewaan kurma Sukkari dengan badam, gabungan kemanisan semula jadi kurma dan rasa badam yang kaya dalam satu hidangan lazat yang menggabungkan keaslian dan kualiti istimewa. Rasanya yang enak dan teksturnya yang menarik menjadikannya pilihan sempurna untuk dihidangkan bersama kopi Arab serta menyerikan hidangan tetamu. Nikmati detik indah bersama keluarga dan insan tersayang dengan kemanisan yang menggoda dalam setiap potongan.",
+      "bn": "বাদামযুক্ত সুক্কারি খেজুরের অসাধারণ স্বাদ আবিষ্কার করুন। খেজুরের প্রাকৃতিক মিষ্টতা ও বাদামের সমৃদ্ধ স্বাদ একসঙ্গে মিশে তৈরি করেছে এক অনন্য সুস্বাদু সংমিশ্রণ। এর চমৎকার স্বাদ ও মনোরম গঠন এটিকে আরবি কফির সঙ্গে পরিবেশন এবং অতিথি আপ্যায়নের জন্য আদর্শ করে তুলেছে। পরিবার ও প্রিয়জনদের সঙ্গে সুন্দর মুহূর্ত ভাগ করে নিন এবং প্রতিটি টুকরোতে উপভোগ করুন অতুলনীয় মিষ্টতা।",
+      "id": "Temukan keistimewaan kurma Sukkari dengan almond, perpaduan manis alami kurma dan cita rasa almond yang kaya dalam kombinasi lezat yang menggabungkan keaslian dan kualitas istimewa. Dengan rasa yang nikmat dan tekstur yang lembut, produk ini menjadi pilihan sempurna untuk disajikan bersama kopi Arab dan melengkapi hidangan saat menjamu tamu. Bagikan momen indah bersama keluarga dan orang-orang tercinta, serta nikmati manisnya yang menggoda di setiap potongan."
     },
     "images": [
       "/media/uploads/1795616147545--.jpg"
@@ -1039,6 +1197,16 @@
       "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
       "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
       "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
+    },
+    "description": {
+      "ar": "استمتعوا بالمذاق الشهي لتمر البرني المكبوس باللوز، حيث تجتمع حلاوة التمر الطبيعية مع القرمشة اللذيذة للوز في توليفة مميزة تجمع بين الأصالة والفخامة. يتميز بمذاقه الغني وقوامه الشهي، ليمنحكم تجربة استثنائية في كل قضمة. خيار مثالي لتقديمه مع القهوة العربية وإثراء موائد الضيافة ومشاركة أجمل اللحظات مع الأهل والأحباب.",
+      "en": "Enjoy the delicious taste of pressed Barni dates with almonds, where the natural sweetness of dates meets the delightful crunch of almonds in a special blend that combines authenticity and luxury. With their rich flavour and delicious texture, they offer an exceptional experience in every bite. Perfect for serving with Arabic coffee, enhancing your hospitality table, and sharing beautiful moments with family and loved ones.",
+      "fr": "Savourez le délicieux goût des dattes Barni pressées aux amandes, où la douceur naturelle des dattes rencontre le croquant savoureux des amandes dans un mélange raffiné alliant authenticité et élégance. Leur saveur riche et leur texture gourmande vous offrent une expérience exceptionnelle à chaque bouchée. Elles sont idéales pour accompagner le café arabe, embellir vos tables de réception et partager de beaux moments en famille et entre proches.",
+      "tr": "Bademli preslenmiş Barni hurmasının eşsiz lezzetinin tadını çıkarın! Hurmanın doğal tatlılığı, bademin nefis çıtırlığıyla buluşarak özgünlük ve zarafeti bir araya getiriyor. Zengin aroması ve lezzetli dokusuyla her lokmada özel bir deneyim sunar. Arap kahvesinin yanında ikram etmek, misafir sofralarınızı zenginleştirmek ve sevdiklerinizle güzel anlar paylaşmak için idealdir.",
+      "ur": "بادام کے ساتھ دبی ہوئی برنی کھجوروں کے مزیدار ذائقے سے لطف اندوز ہوں، جہاں کھجور کی قدرتی مٹھاس بادام کی لذیذ خستگی کے ساتھ مل کر ایک منفرد امتزاج بناتی ہے۔ ان کا بھرپور ذائقہ اور خوشگوار ساخت ہر نوالے میں ایک خاص تجربہ فراہم کرتی ہے۔ عربی قہوے کے ساتھ پیش کرنے، مہمان نوازی کی محفلوں کو سجانے اور اپنے پیاروں کے ساتھ خوبصورت لمحات بانٹنے کے لیے بہترین انتخاب۔",
+      "ms": "Nikmati keenakan kurma Barni yang dipadatkan bersama badam, gabungan kemanisan semula jadi kurma dengan kerangupan badam yang lazat dalam satu hidangan istimewa yang menggabungkan keaslian dan kemewahan. Rasanya yang kaya dan teksturnya yang menyelerakan memberikan pengalaman istimewa dalam setiap gigitan. Sesuai dihidangkan bersama kopi Arab, menyerikan hidangan tetamu dan berkongsi detik indah bersama keluarga serta insan tersayang.",
+      "bn": "বাদাম দিয়ে তৈরি চাপা বারনি খেজুরের সুস্বাদু স্বাদ উপভোগ করুন। খেজুরের প্রাকৃতিক মিষ্টতা ও বাদামের মুচমুচে স্বাদ একসঙ্গে মিশে তৈরি করেছে ঐতিহ্য ও আভিজাত্যের এক অনন্য সংমিশ্রণ। এর সমৃদ্ধ স্বাদ ও মনোরম গঠন প্রতিটি কামড়ে এনে দেয় বিশেষ অভিজ্ঞতা। আরবি কফির সঙ্গে পরিবেশন, অতিথি আপ্যায়ন এবং প্রিয়জনদের সঙ্গে সুন্দর মুহূর্ত ভাগ করে নেওয়ার জন্য আদর্শ।",
+      "id": "Nikmati kelezatan kurma Barni yang dipadatkan dengan almond, perpaduan manis alami kurma dan renyahnya almond dalam kombinasi istimewa yang memadukan keaslian dan kemewahan. Dengan cita rasa yang kaya dan tekstur yang menggugah selera, produk ini memberikan pengalaman istimewa di setiap gigitan. Sangat cocok disajikan bersama kopi Arab, melengkapi hidangan untuk menjamu tamu, serta berbagi momen indah bersama keluarga dan orang-orang tercinta."
     },
     "images": [
       "/media/uploads/1795616873366-whatsapp-image-2026-11-03-at-12.31.49-1-.jpeg"
@@ -1087,6 +1255,111 @@
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
+    "contents": [],
+    "sizeLabel": {
+      "ar": "500 غرام",
+      "en": "500 Grams",
+      "fr": "500 Grammes",
+      "tr": "500 Gram",
+      "ur": "500 گرام",
+      "ms": "500 Gram",
+      "bn": "৫০০ গ্রাম",
+      "id": "500 Gram"
+    }
+  },
+  {
+    "id": "gift-mwxnqc90",
+    "slug": "perle-au-chocolat",
+    "name": {
+      "ar": "شوكو بيرل",
+      "en": "Choco Pearl",
+      "fr": "Perle au Chocolat",
+      "tr": "Çikolata İnci",
+      "ur": "چاکلیٹ پرل",
+      "ms": "Mutiara Coklat",
+      "bn": "চকোলেট পার্ল",
+      "id": "Mutiara Cokelat"
+    },
+    "teaser": {
+      "ar": "قرمشة اللوز وسحر الشوكولاتة… متعة لا تُقاوم",
+      "en": "The Crunch of Almonds and the Magic of Chocolate… An Irresistible Delight.",
+      "fr": "Le croquant des amandes et la magie du chocolat… Un plaisir irrésistible.",
+      "tr": "Bademin Çıtırlığı ve Çikolatanın Büyüsü… Karşı Konulmaz Bir Lezzet.",
+      "ur": "بادام کی خستگی اور چاکلیٹ کا جادو… ایک ناقابلِ مزاحمت لطف۔",
+      "ms": "Kerangupan Badam dan Keistimewaan Coklat… Kenikmatan yang Menggoda.",
+      "bn": "কাঠবাদামের মুচমুচে স্বাদ ও চকোলেটের জাদু… এক অপ্রতিরোধ্য আনন্দ।",
+      "id": "Renyahnya Almond dan Keistimewaan Cokelat… Kenikmatan yang Menggoda."
+    },
+    "description": {
+      "ar": "اكتشفوا روعة شوكو بيرل، حبات شهية تجمع بين حلاوة التمر الطري المحشو باللوز المقرمش، والمغطى بطبقة غنية من الشوكولاتة اللذيذة. مزيج استثنائي يجمع بين نعومة التمر وقرمشة اللوز وحلاوة الشوكولاتة، ليمنحكم تجربة فاخرة ومميزة في كل قضمة. خيار مثالي للضيافة وتقديمه مع القهوة ومشاركة أجمل اللحظات مع الأهل والأحباب",
+      "en": "Discover the deliciousness of Choco Pearl, delightful bites combining the natural sweetness of soft dates stuffed with crunchy almonds and coated in a rich layer of delicious chocolate. An exceptional blend of soft dates, crunchy almonds, and sweet chocolate, offering you a luxurious and unique experience in every bite. Perfect for hospitality, serving with coffee, and sharing beautiful moments with family and loved ones.",
+      "fr": "Découvrez la gourmandise de Choco Pearl, de délicieuses bouchées associant la douceur des dattes moelleuses fourrées aux amandes croquantes, le tout enrobé d'une généreuse couche de chocolat savoureux. Un mélange exceptionnel qui allie le fondant des dattes, le croquant des amandes et la douceur du chocolat, pour vous offrir une expérience raffinée et unique à chaque bouchée. Idéal pour recevoir, accompagner votre café et partager de beaux moments en famille et entre proches.",
+      "tr": "Choco Pearl'ün eşsiz lezzetini keşfedin! Yumuşak hurmaların içindeki çıtır bademler, lezzetli ve zengin bir çikolata kaplamasıyla buluşuyor. Hurmanın yumuşaklığı, bademin çıtırlığı ve çikolatanın tatlılığı her lokmada benzersiz ve özel bir deneyim sunuyor. Misafirlerinize ikram etmek, kahvenin yanında sunmak ve sevdiklerinizle güzel anlar paylaşmak için mükemmeldir.",
+      "ur": "شکو پرل کے مزیدار ذائقے سے لطف اندوز ہوں، جس میں نرم کھجوروں کے اندر خستہ بادام بھرے گئے ہیں اور انہیں مزیدار چاکلیٹ کی بھرپور تہہ سے ڈھانپا گیا ہے۔ کھجور کی نرمی، بادام کی خستگی اور چاکلیٹ کی مٹھاس کا یہ شاندار امتزاج ہر نوالے میں ایک منفرد اور شاہانہ تجربہ فراہم کرتا ہے۔ مہمان نوازی، قہوے کے ساتھ پیش کرنے اور اپنے پیاروں کے ساتھ خوبصورت لمحات بانٹنے کے لیے بہترین انتخاب",
+      "ms": "Temui keenakan Choco Pearl, snek istimewa yang menggabungkan kemanisan kurma lembut berinti badam rangup, disaluti lapisan coklat yang kaya dan lazat. Gabungan istimewa kelembutan kurma, kerangupan badam dan kemanisan coklat memberikan pengalaman mewah dan unik dalam setiap gigitan. Sesuai untuk hidangan tetamu, dinikmati bersama kopi dan dikongsi bersama keluarga serta insan tersayang",
+      "bn": "চোকো পার্লের অসাধারণ স্বাদ আবিষ্কার করুন! নরম খেজুরের ভেতরে ভরা মুচমুচে কাঠবাদাম এবং বাইরে সুস্বাদু চকোলেটের সমৃদ্ধ আবরণ। খেজুরের কোমলতা, কাঠবাদামের মুচমুচে স্বাদ ও চকোলেটের মিষ্টতার অপূর্ব সমন্বয় প্রতিটি কামড়ে এনে দেয় এক বিলাসবহুল ও অনন্য অভিজ্ঞতা। অতিথি আপ্যায়ন, কফির সঙ্গে পরিবেশন এবং প্রিয়জনদের সঙ্গে সুন্দর মুহূর্ত ভাগ করে নেওয়ার জন্য আদর্শ।",
+      "id": "Temukan kelezatan Choco Pearl, camilan istimewa yang memadukan manisnya kurma lembut berisi kacang almond renyah, dibalut lapisan cokelat yang kaya dan lezat. Perpaduan sempurna antara kelembutan kurma, kerenyahan almond, dan manisnya cokelat menghadirkan pengalaman istimewa dan mewah di setiap gigitan. Cocok untuk menjamu tamu, dinikmati bersama kopi, serta berbagi momen indah bersama keluarga dan orang-orang tercinta."
+    },
+    "images": [
+      "/media/uploads/1795704607054--.jpg",
+      "/media/uploads/1795704613390--.webp",
+      "/media/uploads/1795704619758--.jpg"
+    ],
+    "price": {
+      "amount": 30,
+      "currency": "SAR"
+    },
+    "availability": "in-stock",
+    "contentStatus": "demo",
+    "kind": "gift",
+    "category": "sweets",
     "contents": []
+  },
+  {
+    "id": "gift-mwxr3b5a",
+    "slug": "gift-mwxr3b5a",
+    "name": {
+      "ar": "حيسة المدينة النبوية",
+      "en": "The neighborhood of Medina",
+      "fr": "Le quartier de Médine",
+      "tr": "Medina mahallesi",
+      "ur": "مدینہ کا محلہ",
+      "ms": "Kawasan kejiranan Madinah",
+      "bn": "মদিনা এলাকা",
+      "id": "Lingkungan Medina"
+    },
+    "teaser": {
+      "ar": "",
+      "en": "",
+      "fr": "",
+      "tr": "",
+      "ur": "",
+      "ms": "",
+      "bn": "",
+      "id": ""
+    },
+    "images": [
+      "/media/uploads/1795710000261-whatsapp-image-2026-11-03-at-12.32.00-1-.jpeg"
+    ],
+    "price": {
+      "amount": 10,
+      "currency": "SAR"
+    },
+    "availability": "in-stock",
+    "contentStatus": "demo",
+    "kind": "gift",
+    "category": "sweets",
+    "contents": [
+      {
+        "ar": "منتج تقليدي غني بالمكونات الطبيعية، يجمع بين الدخن والتمر والبر والسمن والهيل  واللوز، ليقدم مذاقاً أصيلاً يجسد تراث المدينة المنورة",
+        "en": "A traditional product rich in natural ingredients, combining millet, dates, wheat, ghee, cardamom, and almonds, to offer an authentic taste that embodies the heritage of Medina.",
+        "fr": "Un produit traditionnel riche en ingrédients naturels, associant millet, dattes, blé, ghee, cardamome et amandes, pour offrir un goût authentique qui incarne le patrimoine de Médine.",
+        "tr": "Geleneksel bir ürün olan bu ürün, darı, hurma, buğday, tereyağı, kakule ve badem gibi doğal malzemeleri bir araya getirerek Medine'nin mirasını yansıtan otantik bir lezzet sunuyor.",
+        "ur": "جوار، کھجور، گندم، گھی، الائچی اور بادام کو ملا کر قدرتی اجزاء سے بھرپور روایتی پروڈکٹ، ایک مستند ذائقہ پیش کرنے کے لیے جو مدینہ کے ورثے کو مجسم کرتی ہے۔",
+        "ms": "Produk tradisional yang kaya dengan bahan-bahan semula jadi, menggabungkan bijirin, kurma, gandum, ghee, kapulaga dan badam, untuk menawarkan rasa asli yang merangkumi warisan Madinah.",
+        "bn": "প্রাকৃতিক উপাদানে সমৃদ্ধ একটি ঐতিহ্যবাহী পণ্য, যা বাজরা, খেজুর, গম, ঘি, এলাচ এবং বাদামের সমন্বয়ে মদিনার ঐতিহ্যকে ধারণ করা এক খাঁটি স্বাদ প্রদান করে।",
+        "id": "Produk tradisional yang kaya akan bahan-bahan alami, menggabungkan millet, kurma, gandum, ghee, kapulaga, dan almond, untuk menawarkan cita rasa otentik yang mewujudkan warisan Madinah."
+      }
+    ]
   }
 ]

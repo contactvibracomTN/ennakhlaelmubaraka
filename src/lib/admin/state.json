@@ -680,10 +680,10 @@
         "machine": false
       },
       "id": {
-        "status": "machine",
-        "by": "traduction Google",
-        "at": "2026-11-17T09:47:45.648Z",
-        "machine": true
+        "status": "validated",
+        "by": "admin",
+        "at": "2026-11-27T15:59:38.837Z",
+        "machine": false
       },
       "en": {
         "status": "validated",
@@ -1577,6 +1577,139 @@
         "status": "validated",
         "by": "catalogue existant",
         "at": "2026-11-26T09:00:50.829Z"
+      }
+    },
+    "gift:perle-au-chocolat": {
+      "ar": {
+        "status": "validated",
+        "by": "rédaction (langue source)",
+        "at": "2026-11-26T14:50:31.991Z"
+      },
+      "en": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-26T14:50:31.991Z"
+      },
+      "fr": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-26T14:50:31.991Z"
+      },
+      "tr": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-26T14:50:31.991Z"
+      },
+      "ur": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-26T14:50:31.991Z"
+      },
+      "ms": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-26T14:50:31.991Z"
+      },
+      "bn": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-26T14:50:31.991Z"
+      },
+      "id": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-26T14:50:31.991Z"
+      }
+    },
+    "gift:gift-mwxr3b5a": {
+      "ar": {
+        "status": "validated",
+        "by": "rédaction (langue source)",
+        "at": "2026-11-26T16:18:25.309Z"
+      },
+      "en": {
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-11-27T08:43:35.625Z",
+        "machine": true
+      },
+      "fr": {
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-11-27T08:43:35.626Z",
+        "machine": true
+      },
+      "tr": {
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-11-27T08:43:35.626Z",
+        "machine": true
+      },
+      "ur": {
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-11-27T08:43:35.626Z",
+        "machine": true
+      },
+      "ms": {
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-11-27T08:43:35.627Z",
+        "machine": true
+      },
+      "bn": {
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-11-27T08:43:35.627Z",
+        "machine": true
+      },
+      "id": {
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-11-27T08:43:35.627Z",
+        "machine": true
+      }
+    },
+    "date:mabroom": {
+      "ar": {
+        "status": "validated",
+        "by": "rédaction (langue source)",
+        "at": "2026-11-27T14:50:17.894Z"
+      },
+      "en": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-27T14:50:17.894Z"
+      },
+      "fr": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-27T14:50:17.894Z"
+      },
+      "tr": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-27T14:50:17.894Z"
+      },
+      "ur": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-27T14:50:17.894Z"
+      },
+      "ms": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-27T14:50:17.894Z"
+      },
+      "bn": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-27T14:50:17.894Z"
+      },
+      "id": {
+        "status": "validated",
+        "by": "catalogue existant",
+        "at": "2026-11-27T14:50:17.894Z"
       }
     }
   }
