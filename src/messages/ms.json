@@ -2,7 +2,7 @@
   "metadata": {
     "titleTemplate": "%s | Al Nakhlah Al Mubarakah — Kurma premium dari Madinah",
     "defaultTitle": "Al Nakhlah Al Mubarakah — Kurma premium dari Madinah",
-    "description": "Kurma terbaik Madinah, pilihan premium dan kotak hadiah — dalam semangat layanan tetamu Arab Saudi."
+    "description": "Kurma dan hadiah dari kedai Al Nakhlah Al Mubarakah di Pasar Kurma Pusat Madinah — tanya varieti dan kuantiti melalui WhatsApp."
   },
   "common": {
     "brand": "Al Nakhlah Al Mubarakah",
@@ -46,7 +46,7 @@
     "eyebrow": "Kurma Madinah, rasa yang tidak dapat dilupakan",
     "titleLine1": "Kurma premium",
     "titleLine2": "dari jantung Madinah",
-    "subtitle": "Pilihan kurma terbaik dan kotak hadiah mewah dari Pasar Kurma Pusat Madinah.",
+    "subtitle": "Pilihan kurma dan kotak hadiah dari Pasar Kurma Pusat Madinah.",
     "heroImageAlt": "Pilihan kurma premium Al Nakhlah Al Mubarakah",
     "ctaOrderAjwaMedina": "Pesan Ajwa Madinah",
     "ctaOrderAjwaAaliya": "Pesan Ajwa Aaliya",
@@ -58,11 +58,11 @@
     "categoriesSubtitle": "Tiga koleksi yang menggabungkan keaslian dan kemewahan, untuk setiap majlis.",
     "reassuranceEyebrow": "Mengapa Al Nakhlah Al Mubarakah",
     "reassuranceTitle": "Kualiti yang setimpal dengan layanan tetamu Arab Saudi",
-    "reassuranceSubtitle": "Kami memilih varieti kami dengan teliti dan mengekalkan harga yang telus sehingga kelulusan.",
+    "reassuranceSubtitle": "Kami memilih varieti dengan teliti, menunjukkan harga apabila disahkan, dan anda boleh bertanya melalui WhatsApp.",
     "reassuranceItems": {
       "selection": {
         "title": "Varieti terpilih",
-        "text": "Dari Pasar Kurma Pusat Madinah, kami memilih varieti Arab Saudi terbaik."
+        "text": "Dari Pasar Kurma Pusat Madinah, kami menawarkan pelbagai varieti Arab Saudi."
       },
       "gifting": {
         "title": "Kotak yang menggembirakan untuk dihadiah",
@@ -74,17 +74,17 @@
       },
       "transparency": {
         "title": "Ketelusan penuh",
-        "text": "Harga kami ialah harga semasa kedai — setiap pesanan disahkan dengan anda dalam perbualan."
+        "text": "Kami menunjukkan harga yang tersedia setelah disahkan, dan setiap tempahan disahkan dengan anda dalam perbualan."
       }
     },
     "stats": {
       "years": {
-        "value": "+25",
-        "label": "tahun pengalaman"
+        "value": "—",
+        "label": "tahun pengalaman (tidak tersedia)"
       },
       "clients": {
-        "value": "+2000",
-        "label": "pelanggan berpuas hati"
+        "value": "—",
+        "label": "pelanggan berpuas hati (tidak tersedia)"
       },
       "varieties": {
         "value": "19",
@@ -97,15 +97,15 @@
     },
     "demoPricesCta": "Hubungi kami untuk pengesahan spesifikasi",
     "featuredEyebrow": "Pilihan kami",
-    "featuredTitle": "Terlaris",
-    "featuredSubtitle": "Pilihan kurma dan kotak hadiah kami yang paling mendapat permintaan.",
+    "featuredTitle": "Dar koleksi kami",
+    "featuredSubtitle": "Pilihan kurma dan hadiah yang kami pamerkan di kedai.",
     "viewAll": "Lihat semua",
     "explore": "Terokai",
     "countDates": "{count} varieti",
     "countGifts": "{count} produk",
     "aboutEyebrow": "Kisah kami",
     "aboutTitle": "Di jantung pasar kurma Madinah",
-    "aboutText": "Kedai kurma Madinah yang bergiat dalam perdagangan kurma premium sejak turun-temurun. Pilihan tangan, kualiti terjamin dan perkhidmatan jujur — kami memilih sendiri setiap varieti di Pasar Kurma Pusat.",
+    "aboutText": "Al Nakhlah Al Mubarakah ialah kedai kurma di Madinah. Kami menawarkan pelbagai varieti Arab Saudi, memilih dengan teliti apa yang dipamerkan, dan berkhidmat terus melalui WhatsApp.",
     "aboutCta": "Ketahui kisah kami",
     "sweetsTitle": "Manisan"
   },
@@ -204,7 +204,8 @@
     "ajwaFamilyTitle": "Ajwa",
     "bulkOrderText": "For large orders (over 1,000 SAR) or to request box diagnosis or institutional orders",
     "bulkOrderLink": "click here",
-    "priceOnRequest": "Harga atas permintaan"
+    "priceOnRequest": "Harga atas permintaan",
+    "preparation": "Dalam penyediaan"
   },
   "cart": {
     "title": "Troli anda",
@@ -220,7 +221,7 @@
     "decrease": "Kurangkan kuantiti",
     "remove": "Keluarkan dari troli",
     "freeShipping": "Percuma di Madinah (invois melebihi SAR 200)",
-    "shippingToConfirm": "Sahkan dalam perbualan (~SAR 20 di Madinah)"
+    "shippingToConfirm": "Sahkan dalam perbualan"
   },
   "checkout": {
     "title": "Selesaikan pesanan",
@@ -257,7 +258,7 @@
     "bankPending": "Butiran akaun sedang disahkan — kami akan menghantar butiran pemindahan melalui WhatsApp.",
     "shipping": "Penghantaran",
     "freeShipping": "Percuma di Madinah (invois melebihi SAR 200)",
-    "shippingToConfirm": "Sahkan dalam perbualan (~SAR 20 di Madinah)"
+    "shippingToConfirm": "Sahkan dalam perbualan"
   },
   "contact": {
     "title": "Hubungi Kami",
@@ -279,9 +280,9 @@
   "story": {
     "eyebrow": "Kisah kami",
     "title": "Dari pasar Madinah… ke meja anda",
-    "lead": "Al Nakhlah Al Mubarakah ialah kedai kurma premium milik keluarga di jantung Pasar Kurma Pusat Madinah.",
-    "body1": "Kami memilih sendiri setiap varieti daripada hasil terbaik dan memastikan ia sampai kepada anda segar serta dibungkus dengan teliti, dalam semangat layanan tetamu Arab Saudi.",
-    "body2": "Bagi kami, kurma adalah sebahagian daripada identiti dan sejarah — justeru di samping jualan, kami menyediakan panduan yang menerangkan asal, rasa dan penyimpanan setiap varieti, agar anda memilih dengan yakin dan berpengetahuan.",
+    "lead": "Al Nakhlah Al Mubarakah ialah kedai kurma di jantung Pasar Kurma Pusat Madinah.",
+    "body1": "Kami memilih dengan teliti varieti yang kami pamerkan dan mengesahkan setiap tempahan dengan anda sebelum disediakan.",
+    "body2": "Kami menyediakan panduan untuk membantu anda mengenali varieti dan cara penyimpanannya, agar anda boleh memilih dengan yakin.",
     "valuesTitle": "Nilai yang kami junjung",
     "cta": "Terokai koleksi kami",
     "visitUs": "Kunjungi kedai kami",
@@ -295,7 +296,7 @@
     "items": [
       {
         "q": "Ke mana anda membuat penghantaran?",
-        "a": "Penghantaran di Medina adalah percuma untuk pesanan melebihi 200 SAR; untuk pesanan di bawah itu, bayaran (kira-kira 20 SAR) akan dipersetujui dalam sembang. Untuk pesanan di luar Medina, kami akan mengatur penghantaran dengan anda melalui WhatsApp bergantung pada destinasi. Butiran dan masa akan dibincangkan dalam sembang."
+        "a": "Penghantaran di Medina percuma untuk pesanan melebihi 200 SAR; untuk pesanan di bawah itu, bayaran dipersetujui dalam sembang. Untuk pesanan di luar Medina, kami mengatur penghantaran dengan anda melalui WhatsApp bergantung pada destinasi. Butiran dan masa dibincangkan dalam sembang."
       },
       {
         "q": "Bagaimana saya boleh membuat pesanan melalui WhatsApp?",
@@ -303,7 +304,7 @@
       },
       {
         "q": "Adakah harga anda muktamad?",
-        "a": "Harga yang dipaparkan adalah harga kedai semasa setiap kilogram. Pesanan anda menjadi muktamad setelah disahkan melalui WhatsApp. Untuk harga yang tepat berdasarkan kuantiti, berat dan gred, sila bertanya melalui WhatsApp atau kunjungi kedai."
+        "a": "Harga ditunjukkan apabila telah disahkan; jika tidak, harga atas permintaan. Pesanan anda menjadi muktamad setelah disahkan melalui WhatsApp. Untuk harga yang tepat berdasarkan kuantiti, berat dan gred, sila bertanya melalui WhatsApp atau kunjungi kedai."
       },
       {
         "q": "Adakah anda menawarkan perkhidmatan pembalut hadiah?",
@@ -363,7 +364,7 @@
     "twitterHandle": "",
     "siteName": "Al Nakhlah Al Mubarakah — Kurma premium dari Madinah",
     "openGraphTitle": "Al Nakhlah Al Mubarakah — Kurma premium dari Madinah",
-    "openGraphDescription": "Kurma terbaik Madinah dan kotak hadiah mewah — tempah terus melalui WhatsApp."
+    "openGraphDescription": "Kurma Madinah dan kotak hadiah — tempah terus melalui WhatsApp."
   },
   "announcement": {
     "label": "Pengumuman tawaran penghantaran",
@@ -372,13 +373,13 @@
   "ajwa": {
     "eyebrow": "Bintang Koleksi",
     "title": "Ajwa Madinah",
-    "lead": "Kurma yang disebut khas oleh Nabi ﷺ: ditanam di kebun Quba di pintu Madinah, satu-satunya yang diriwayatkan memiliki kelebihan perlindungan. Buah hitam kecil; isi pekat yang meleleh dan kekayaan antioksidan yang luar biasa.",
+    "lead": "Ajwa Madinah ialah varieti yang kami tawarkan di kedai nombor 49, Pasar Kurma Pusat Madinah. Tanya jumlah dan harga melalui WhatsApp sebelum memesan.",
     "bullets": [
-      "Buah hitam kecil dengan kilau sutera dan kulit licin.",
-      "Isi pekat, kurang serat, meleleh di mulut.",
-      "Kekayaan polifenol yang luar biasa — sesuai untuk iftar dan jamuan."
+      "Ditawarkan dari kedai kami di Pasar Kurma Pusat.",
+      "Jumlah dan harga diterangkan dalam perbualan WhatsApp.",
+      "Tempahan disahkan dengan anda sebelum disediakan."
     ],
-    "priceLabel": "SAR 15–45/kg — disahkan dalam perbualan",
+    "priceLabel": "Harga atas permintaan",
     "ctaBuy": "Tempah Ajwa Madinah",
     "readArticles": "Lagi di blog"
   },
@@ -425,7 +426,7 @@
     "sections": [
       {
         "heading": "Pesanan",
-        "body": "Harga yang dipaparkan dalam katalog adalah harga semasa. Tiada pesanan muktamad sehingga disahkan dengan anda dalam perbualan (WhatsApp)."
+        "body": "Katalog menunjukkan harga yang telah disahkan; bagi produk lain, harga atas permintaan. Tiada pesanan muktamad sehingga disahkan dengan anda dalam perbualan (WhatsApp)."
       },
       {
         "heading": "Pembayaran",
@@ -504,7 +505,7 @@
   "testimonials": {
     "eyebrow": "Ulasan pelanggan",
     "title": "Apa kata pelanggan kami",
-    "subtitle": "Pengalaman sebenar di kedai kami di Madinah dan daripada pelanggan yang membeli dalam talian.",
+    "subtitle": "Kongsi pengalaman anda dengan kami; selepas semakan, kami mungkin mempamerkannya di laman web.",
     "average": "Purata penilaian",
     "countLabel": "{count, plural, one {# ulasan} other {# ulasan}}",
     "emptyTitle": "Jadilah yang pertama berkongsi pengalaman anda",

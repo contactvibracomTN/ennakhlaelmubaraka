@@ -2,7 +2,7 @@
   "metadata": {
     "titleTemplate": "%s | Al Nakhlah Al Mubarakah",
     "defaultTitle": "Al Nakhlah Al Mubarakah — Premium Dates",
-    "description": "Finest Madinah dates, premium selections and gifts — with the spirit of Saudi hospitality."
+    "description": "Dates and gifts from Al Nakhlah Al Mubarakah at Madinah's Central Dates Market — ask us on WhatsApp about varieties and quantities."
   },
   "common": {
     "brand": "Al Nakhlah Al Mubarakah",
@@ -46,7 +46,7 @@
     "eyebrow": "Madinah's dates, an unforgettable taste",
     "titleLine1": "Premium dates",
     "titleLine2": "from the heart of Madinah",
-    "subtitle": "A curated selection of the finest dates and luxury gifts from the Central Dates Market in Madinah.",
+    "subtitle": "A selection of dates and gifts from the Central Dates Market in Madinah.",
     "heroImageAlt": "A selection of premium dates from Al Nakhlah Al Mubarakah",
     "ctaOrderAjwaMedina": "Order Ajwa Medina",
     "ctaOrderAjwaAaliya": "Order Ajwa Aaliya",
@@ -58,11 +58,11 @@
     "categoriesSubtitle": "Three collections blending authenticity and luxury, fit for every occasion.",
     "reassuranceEyebrow": "Why Al Nakhlah Al Mubarakah",
     "reassuranceTitle": "Quality worthy of Saudi hospitality",
-    "reassuranceSubtitle": "We select our varieties with care and keep pricing transparent until final approval.",
+    "reassuranceSubtitle": "We select varieties with care, show prices when confirmed, and you can inquire on WhatsApp.",
     "reassuranceItems": {
       "selection": {
         "title": "Curated varieties",
-        "text": "From Madinah's Central Dates Market, we select the finest Saudi varieties."
+        "text": "From Madinah's Central Dates Market, we offer a selection of Saudi varieties."
       },
       "gifting": {
         "title": "Gifts your guests will love",
@@ -74,17 +74,17 @@
       },
       "transparency": {
         "title": "Full transparency",
-        "text": "Our prices are the current shop prices — every order is confirmed with you in conversation."
+        "text": "We show available prices once confirmed, and every order is confirmed with you in conversation."
       }
     },
     "stats": {
       "years": {
-        "value": "+25",
-        "label": "years of experience"
+        "value": "—",
+        "label": "years of experience (unavailable)"
       },
       "clients": {
-        "value": "+2000",
-        "label": "happy clients"
+        "value": "—",
+        "label": "happy clients (unavailable)"
       },
       "varieties": {
         "value": "19",
@@ -97,15 +97,15 @@
     },
     "demoPricesCta": "Contact us to confirm specifications",
     "featuredEyebrow": "Our picks",
-    "featuredTitle": "Best sellers",
-    "featuredSubtitle": "A selection of our most requested dates and gifts.",
+    "featuredTitle": "From our collection",
+    "featuredSubtitle": "A selection of the dates and gifts we display in the shop.",
     "viewAll": "View all",
     "explore": "Explore",
     "countDates": "{count} varieties",
     "countGifts": "{count} products",
     "aboutEyebrow": "Our story",
     "aboutTitle": "From the heart of Madinah's date market",
-    "aboutText": "A Madinah date boutique trading premium dates for generations. Hand-selected, quality-guaranteed and served with honest care — we choose every variety ourselves at the Central Dates Market.",
+    "aboutText": "Al Nakhlah Al Mubarakah is a date boutique in Madinah. We offer a range of Saudi varieties, choose what we display with care, and serve you directly on WhatsApp.",
     "aboutCta": "Read our story",
     "sweetsTitle": "Sweets"
   },
@@ -204,7 +204,8 @@
     "ajwaFamilyTitle": "Ajwa",
     "bulkOrderText": "For large orders (over 1,000 SAR) or to request box diagnosis or institutional orders",
     "bulkOrderLink": "click here",
-    "priceOnRequest": "Price on request"
+    "priceOnRequest": "Price on request",
+    "preparation": "In preparation"
   },
   "cart": {
     "title": "Shopping cart",
@@ -220,7 +221,7 @@
     "decrease": "Decrease quantity",
     "remove": "Remove from cart",
     "freeShipping": "Free within Madinah (invoices above SAR 200)",
-    "shippingToConfirm": "To be confirmed (~SAR 20 within Madinah)"
+    "shippingToConfirm": "To be confirmed in conversation"
   },
   "checkout": {
     "title": "Checkout",
@@ -257,7 +258,7 @@
     "bankPending": "The account details are being confirmed — we will send you the transfer details on WhatsApp.",
     "shipping": "Shipping",
     "freeShipping": "Free within Madinah (invoices above SAR 200)",
-    "shippingToConfirm": "To be confirmed (~SAR 20 within Madinah)"
+    "shippingToConfirm": "To be confirmed in conversation"
   },
   "contact": {
     "title": "Contact us",
@@ -279,9 +280,9 @@
   "story": {
     "eyebrow": "Our story",
     "title": "From Madinah's market… to your home",
-    "lead": "Al Nakhlah Al Mubarakah is a family-run boutique for premium dates at the heart of Madinah's Central Dates Market.",
-    "body1": "We hand-select every variety from the finest harvests and make sure it reaches you fresh and carefully packaged, with the spirit of Saudi hospitality.",
-    "body2": "For us, dates are part of identity and story — so beyond selling, we maintain a guide explaining every variety's origins, taste and storage, so you can choose with confidence and thought.",
+    "lead": "Al Nakhlah Al Mubarakah is a date boutique at the heart of Madinah's Central Dates Market.",
+    "body1": "We choose the varieties we display with care and confirm every order with you in conversation before preparation.",
+    "body2": "We provide a guide to help you learn about the varieties and how to store them, so you can choose with confidence.",
     "valuesTitle": "Values we hold dear",
     "cta": "Explore our collections",
     "visitUs": "Visit our store",
@@ -295,7 +296,7 @@
     "items": [
       {
         "q": "Where are you delivering to?",
-        "a": "Delivery within Medina is free for orders over 200 SAR; for orders below that, a fee (approximately 20 SAR) will be agreed upon in a chat. For orders outside Medina, we will arrange delivery with you via WhatsApp depending on the destination. Details and times will be discussed in a chat."
+        "a": "Delivery within Madinah is free for orders over 200 SAR; for orders below that, the fee is agreed in conversation. For orders outside Madinah, we arrange delivery with you via WhatsApp depending on the destination. Details and times are discussed in conversation."
       },
       {
         "q": "How do I order via WhatsApp?",
@@ -303,7 +304,7 @@
       },
       {
         "q": "Are your prices final?",
-        "a": "The prices shown are the current store prices per kilogram. Your order becomes final once confirmed via WhatsApp. For the exact price based on quantity, weight, and grade, please inquire via WhatsApp or visit the store."
+        "a": "We show a price when it is confirmed; otherwise it is price on request. Your order becomes final once confirmed via WhatsApp. For the exact price based on quantity, weight, and grade, please inquire via WhatsApp or visit the store."
       },
       {
         "q": "Do you offer gift wrapping?",
@@ -363,7 +364,7 @@
     "twitterHandle": "",
     "siteName": "Al Nakhlah Al Mubarakah — Premium Dates",
     "openGraphTitle": "Al Nakhlah Al Mubarakah — Premium Madinah Dates",
-    "openGraphDescription": "A selection of the finest Madinah dates and luxury gifts, order directly on WhatsApp."
+    "openGraphDescription": "A selection of Madinah dates and gifts, order directly on WhatsApp."
   },
   "announcement": {
     "label": "Delivery offers announcement",
@@ -372,13 +373,13 @@
   "ajwa": {
     "eyebrow": "Our flagship date",
     "title": "Ajwa Medina",
-    "lead": "The date the Prophet ﷺ singled out by name: grown in the gardens of Quba at the gates of Madinah, the only one that prophetic tradition credits with protective virtues. A small black berry with dense, melting flesh and exceptional antioxidant richness.",
+    "lead": "Ajwa Medina is a variety we offer at Shop No. 49 in Madinah's Central Dates Market. Ask us on WhatsApp about the quantity and price before ordering.",
     "bullets": [
-      "A small black berry with a silky sheen and a smooth skin.",
-      "Dense, low-fibre flesh that melts in the mouth.",
-      "Exceptional polyphenol richness — ideal for iftar and hospitality."
+      "Offered from our shop in the Central Dates Market.",
+      "Quantity and price are explained in a WhatsApp conversation.",
+      "Your order is confirmed with you in the conversation before preparation."
     ],
-    "priceLabel": "SAR 15–45/kg — confirmed in the conversation",
+    "priceLabel": "Price on request",
     "ctaBuy": "Order Ajwa Medina",
     "readArticles": "More on the blog"
   },
@@ -425,7 +426,7 @@
     "sections": [
       {
         "heading": "Orders",
-        "body": "The prices shown on the catalogue are the current ones. No order is final until we confirm it with you in conversation (WhatsApp)."
+        "body": "We show a price when it is confirmed; otherwise the price is on request. No order is final until we confirm it with you in conversation (WhatsApp)."
       },
       {
         "heading": "Payment",
@@ -504,7 +505,7 @@
   "testimonials": {
     "eyebrow": "Customer reviews",
     "title": "What our customers say",
-    "subtitle": "Real experiences from our shop in Madinah and from customers ordering online.",
+    "subtitle": "Share your experience with us; after review, we may publish it on the site.",
     "average": "Average rating",
     "countLabel": "{count, plural, one {# review} other {# reviews}}",
     "emptyTitle": "Be the first to share your experience",
