@@ -117,14 +117,6 @@ export const businessFacts = {
     outsideMadinahConfirmed: true,
   },
 
-  /** Origin confirmed at farm level; no specific farm or certification is claimed. */
-  origin: {
-    confirmed: true,
-    statementAr: "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
-    statementEn: "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
-    statementFr: "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
-  },
-
   /**
    * Google Business listing verified through the owner-provided Maps link.
    * The local `testimonials.json` remains empty; these figures are the public

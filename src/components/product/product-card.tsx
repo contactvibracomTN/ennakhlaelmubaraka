@@ -161,14 +161,19 @@ export async function ProductCard({
         </div>
         {dateData && grades.length > 0 ? (
           <div className="mt-2 flex flex-wrap gap-1.5">
-            {grades.map((grade) => (
-              <span
-                key={grade.id}
-                className="rounded-full bg-ivory-deep px-2 py-0.5 text-[0.6rem] font-medium text-muted"
-              >
-                {dateLineGradeLabel(dateData, grade.id, locale)}
-              </span>
-            ))}
+            {grades
+              .filter(
+                (grade) =>
+                  dateLineGradeLabel(dateData, grade.id, locale).length > 0,
+              )
+              .map((grade) => (
+                <span
+                  key={grade.id}
+                  className="rounded-full bg-ivory-deep px-2 py-0.5 text-[0.6rem] font-medium text-muted"
+                >
+                  {dateLineGradeLabel(dateData, grade.id, locale)}
+                </span>
+              ))}
           </div>
         ) : null}
       </div>

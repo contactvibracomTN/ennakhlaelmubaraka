@@ -69,14 +69,14 @@
     "category": "medina",
     "varietySlug": "ajwa",
     "origin": {
-      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
-      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
-      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
-      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
-      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
-      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
-      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
-      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
+      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
+      "en": "Offered in our shop at the central dates market in Madinah",
+      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
+      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
+      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
+      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
+      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
+      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
     },
     "unit": "kg",
     "weightOptions": [
@@ -106,7 +106,7 @@
       {
         "id": "g-fakhira",
         "label": {
-          "ar": "عادية",
+          "ar": "",
           "en": "Standard",
           "fr": "Standard",
           "tr": "Standart",
@@ -240,14 +240,14 @@
     "category": "medina",
     "varietySlug": "safawi",
     "origin": {
-      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
-      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
-      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
-      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
-      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
-      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
-      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
-      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
+      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
+      "en": "Offered in our shop at the central dates market in Madinah",
+      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
+      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
+      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
+      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
+      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
+      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -380,14 +380,14 @@
     "category": "kingdom",
     "varietySlug": "sukkari",
     "origin": {
-      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
-      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
-      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
-      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
-      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
-      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
-      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
-      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
+      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
+      "en": "Offered in our shop at the central dates market in Madinah",
+      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
+      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
+      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
+      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
+      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
+      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
     },
     "unit": "kg",
     "weightOptions": [
@@ -550,14 +550,14 @@
     "category": "kingdom",
     "varietySlug": "sagai",
     "origin": {
-      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
-      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
-      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
-      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
-      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
-      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
-      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
-      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
+      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
+      "en": "Offered in our shop at the central dates market in Madinah",
+      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
+      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
+      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
+      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
+      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
+      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -661,14 +661,14 @@
     "category": "medina",
     "varietySlug": "anbara",
     "origin": {
-      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
-      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
-      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
-      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
-      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
-      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
-      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
-      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
+      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
+      "en": "Offered in our shop at the central dates market in Madinah",
+      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
+      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
+      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
+      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
+      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
+      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -817,14 +817,14 @@
     "category": "kingdom",
     "varietySlug": "medjool",
     "origin": {
-      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
-      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
-      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
-      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
-      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
-      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
-      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
-      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
+      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
+      "en": "Offered in our shop at the central dates market in Madinah",
+      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
+      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
+      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
+      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
+      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
+      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -967,14 +967,14 @@
     "kind": "date",
     "category": "kingdom",
     "origin": {
-      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
-      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
-      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
-      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
-      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
-      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
-      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
-      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
+      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
+      "en": "Offered in our shop at the central dates market in Madinah",
+      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
+      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
+      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
+      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
+      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
+      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -1057,14 +1057,14 @@
     "category": "medina",
     "varietySlug": "ajwa",
     "origin": {
-      "ar": "من مزارع المدينة المنورة أو مناطق أخرى من المملكة العربية السعودية",
-      "en": "From farms in Madinah or elsewhere in the Kingdom of Saudi Arabia",
-      "fr": "De fermes de Médine ou d’autres régions du Royaume d’Arabie saoudite",
-      "tr": "Medine veya Suudi Arabistan Krallığı'nın diğer bölgelerindeki çiftliklerden",
-      "ur": "مدینہ یا سعودی عرب کے دوسرے علاقوں کے کھیتوں سے",
-      "ms": "Dari ladang di Madinah atau kawasan lain di Kerajaan Arab Saudi",
-      "bn": "মদিনা বা সৌদি আরব রাজ্যের অন্য অঞ্চলের খামার থেকে",
-      "id": "Dari peternakan di Madinah atau wilayah lain di Kerajaan Arab Saudi"
+      "ar": "يُعرض في متجرنا بسوق التمور المركزي بالمدينة المنوّرة",
+      "en": "Offered in our shop at the central dates market in Madinah",
+      "fr": "Proposé dans notre boutique du marché central des dattes de Médine",
+      "tr": "Medine merkezi hurma pazarındaki mağazamızda sunulur",
+      "ur": "مدینہ کے مرکزی کھجور بازار میں ہماری دکان پر پیش کیا جاتا ہے",
+      "ms": "Ditawarkan di kedai kami di pasar kurma pusat Madinah",
+      "bn": "মদিনার কেন্দ্রীয় খেজুর বাজারে আমাদের দোকানে পাওয়া যায়",
+      "id": "Ditawarkan di toko kami di pasar kurma pusat Madinah"
     },
     "unit": "kg",
     "weightOptions": [],
@@ -1072,7 +1072,7 @@
       {
         "id": "g-fakhira",
         "label": {
-          "ar": "عادية",
+          "ar": "",
           "en": "Standard",
           "fr": "Standard",
           "tr": "Standart",
