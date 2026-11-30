@@ -3,44 +3,44 @@
     "id": "misc-sweets",
     "slug": "belgian-pistachio-chocolate-20g",
     "name": {
-      "ar": "شوكولاتة بالفستق البلجيكية – BS – 20 جم",
-      "en": "Belgium Chocolate chocosticks - BS - Pistachio",
-      "fr": "Bâtonnets de chocolat belge – BS – Pistache",
-      "tr": "Belçika çikolatası çubukları - BS - Antep fıstıklı",
-      "ur": "بیلجیئم چاکلیٹ چوکو اسٹکس - بی ایس - پستہ",
-      "ms": "Stik Cokelat Belgia - BS - Pistachio",
-      "bn": "বেলজিয়ান চকলেট চকোস্টিকস - বিএস - পেস্তা",
-      "id": "Stik Cokelat Belgia - BS - Pistachio"
+      "ar": "شوكولاتة بالفستق",
+      "en": "Pistachio chocolate",
+      "fr": "Chocolat à la pistache",
+      "tr": "Fıstıklı çikolata",
+      "ur": "پستے والی چاکلیٹ",
+      "ms": "Coklat Pistachio",
+      "bn": "পেস্তা চকলেট",
+      "id": "Cokelat Pistachio"
     },
     "teaser": {
-      "ar": "متعة الشكلاطة البلجيكيّة الأصليّة ممزوجة بنكهة الفستق الرّائعة",
-      "en": "The delight of authentic Belgian chocolate blended with the exquisite flavor of pistachio",
-      "fr": "Le plaisir du véritable chocolat belge, allié à la saveur exquise de la pistache.",
-      "tr": "Hakiki Belçika çikolatasının hazzı, antep fıstığının enfes lezzetiyle buluşuyor",
-      "ur": "خالص بیلجیئن چاکلیٹ کی لذت، پستے کے عمدہ ذائقے کے ساتھ",
-      "ms": "كڬمبيراان چوكلت بيلڬيا يڠ اوتام دچمڤور دڠن راس ڤيسڠ يڠ اينده",
-      "bn": "খাঁটি বেলজিয়ান চকোলেটের আনন্দ আর পেস্তা বাদামের চমৎকার স্বাদের এক অপূর্ব সংমিশ্রণ।",
-      "id": "Kenikmatan cokelat Belgia autentik yang berpadu dengan cita rasa pistachio yang istimewa"
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "مزيج رائع و جدّ شهيّ مكوّن من الشكلاطة و الفستق من إنتاج بي-إس للشكولاطة.. خيار مميّز للضيافات الرّاقية و الجلسات و المناسبات العائليّة و التّجمّعات",
-      "bn": "চকোলেট ও ​​পেস্তা বাদামের এক চমৎকার এবং অত্যন্ত সুস্বাদু মিশ্রণ, যা তৈরি করেছে ‘বি.এস. চকোলেট’ (B.S. Chocolate)—এটি আভিজাত্যপূর্ণ আতিথেয়তা, সামাজিক অনুষ্ঠান, পারিবারিক আয়োজন কিংবা যেকোনো ঘরোয়া আড্ডার জন্য একটি দারুণ পছন্দ।",
-      "ur": "چاکلیٹ اور پستے کا ایک شاندار اور انتہائی لذیذ امتزاج، جسے ’بی ایس چاکلیٹ‘ (B.S. Chocolate) نے تیار کیا ہے۔ یہ نفیس مہمان نوازی، سماجی تقریبات، خاندانی مواقع اور میل ملاپ کے اجتماعات کے لیے ایک بہترین انتخاب ہے۔",
-      "tr": "B.S. Chocolate tarafından hazırlanan, çikolata ve Antep fıstığının harika ve gerçekten lezzetli bir karışımı; şık ikramlar, sosyal buluşmalar, aile toplantıları ve bir araya gelinen tüm özel anlar için mükemmel bir seçim.",
-      "ms": "ڬابوڠن چوكلت دان ڤيسڠ يڠ اينده دان بنر-بنر لاذات، دبوات اوليه B.S. چوكلت—ڤيليهن يڠ چمرلڠ اونتوق هوسڤيتليتي ايليڬن، ڤرهيمڤونن سوسيال، مجليس كلوارڬ، دان ڤرتموان.",
-      "id": "Perpaduan cokelat dan kacang pistasi yang luar biasa dan sungguh lezat, kreasi dari B.S. Chocolate—pilihan sempurna untuk menjamu tamu dengan elegan, acara sosial, momen keluarga, maupun berbagai kesempatan berkumpul lainnya.",
-      "en": "A wonderful and truly delicious blend of chocolate and pistachios, crafted by B.S. Chocolate—an excellent choice for elegant hospitality, social gatherings, family occasions, and get-togethers.",
-      "fr": "Une alliance merveilleuse et particulièrement savoureuse de chocolat et de pistache, signée B.S. Chocolate. Un choix raffiné pour vos réceptions, moments de convivialité, réunions de famille et autres rassemblements."
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander."
     },
     "images": [
       "/media/uploads/1795091901937-belgian-pistachio-chocolate-20g-08-08.png"
     ],
     "price": {
-      "amount": 40,
+      "amount": 0,
       "currency": "SAR"
     },
     "compareAtPrice": {
-      "amount": 45,
+      "amount": 0,
       "currency": "SAR"
     },
     "availability": "preorder",
@@ -48,14 +48,14 @@
     "kind": "gift",
     "category": "sweets",
     "sizeLabel": {
-      "ar": "20 جم",
-      "en": "20 g",
-      "fr": "20 g",
-      "tr": "20 g",
-      "ur": "20 گرام",
-      "ms": "20 g",
-      "bn": "২০ গ্রাম",
-      "id": "20 g"
+      "ar": "المقاس والسعر عند الطلب",
+      "en": "Size and price on request",
+      "fr": "Format et prix sur demande",
+      "tr": "Boyut ve fiyat talep üzerine",
+      "ur": "سائز اور قیمت درخواست پر",
+      "ms": "Saiz dan harga atas permintaan",
+      "bn": "আকার ও দাম অনুরোধে",
+      "id": "Ukuran dan harga sesuai permintaan"
     }
   },
   {
@@ -72,14 +72,14 @@
       "id": "Aneka Kacang"
     },
     "teaser": {
-      "ar": "بطاقة منتج قيد الإعداد — ستُضاف التفاصيل قريبًا.",
-      "en": "Product sheet in preparation — details coming soon.",
-      "fr": "Fiche produit en préparation — les détails arrivent bientôt.",
-      "tr": "Ürün sayfası hazırlanıyor — ayrıntılar yakında eklenecek.",
-      "ur": "مصنوعات کا صفحہ تیاری میں ہے — تفصیلات جلد شامل کی جائیں گی۔",
-      "ms": "Helaian produk sedang disediakan — butiran akan menyusul.",
-      "bn": "পণ্য পাতা প্রস্তুত হচ্ছে — বিবরণ শীঘ্রই যোগ করা হবে।",
-      "id": "Lembar produk sedang disiapkan — detail akan segera ditambahkan."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "images": [
       "/media/uploads/1795683638175-whatsapp-image-2026-11-14-at-8.52.30-pm.jpeg"
@@ -98,24 +98,24 @@
     "id": "misc-coffee",
     "slug": "coffee-selection",
     "name": {
-      "ar": "قهوة بيشة الذّهبيّة",
-      "en": "Selected Coffee",
-      "fr": "Café sélectionné",
-      "tr": "Seçkin Kahve",
-      "ur": "منتخب قہوہ",
-      "ms": "Kopi Pilihan",
-      "bn": "নির্বাচিত কফি",
-      "id": "Kopi Pilihan"
+      "ar": "قهوة",
+      "en": "Coffee",
+      "fr": "Café",
+      "tr": "Kahve",
+      "ur": "قہوہ",
+      "ms": "Kopi",
+      "bn": "কফি",
+      "id": "Kopi"
     },
     "teaser": {
-      "ar": "قهوة عربيّة رفيعة و أصيلة",
-      "en": "Product sheet in preparation — details coming soon.",
-      "fr": "Fiche produit en préparation — les détails arrivent bientôt.",
-      "tr": "Ürün sayfası hazırlanıyor — ayrıntılar yakında eklenecek.",
-      "ur": "مصنوعات کا صفحہ تیاری میں ہے — تفصیلات جلد شامل کی جائیں گی۔",
-      "ms": "Helaian produk sedang disediakan — butiran akan menyusul.",
-      "bn": "পণ্য পাতা প্রস্তুত হচ্ছে — বিবরণ শীঘ্রই যোগ করা হবে।",
-      "id": "Lembar produk sedang disiapkan — detail akan segera ditambahkan."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "images": [
       "/media/uploads/1795618568043--.webp"
@@ -144,24 +144,24 @@
       "id": "Minyak Habbatussauda"
     },
     "teaser": {
-      "ar": "زيت الحبة السوداء… نقاء الطبيعة بين يديكم",
-      "en": "Black Seed Oil… Nature’s Purity in Your Hands",
-      "fr": "Huile de nigelle… la pureté de la nature entre vos mains",
-      "tr": "\t\nÇörek Otu Yağı... Doğanın Saflığı Ellerinizde",
-      "ur": "\t\nکلونجی کا تیل... قدرت کی پاکیزگی آپ کے ہاتھوں میں",
-      "ms": "\t\nMinyak Habbatussauda... Kemurnian Alam di Tangan Anda",
-      "bn": "কালোজিরার তেল... প্রকৃতির বিশুদ্ধতা আপনার হাতে",
-      "id": "Minyak Jintan Hitam... Kemurnian Alam dalam Genggaman Anda"
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "اكتشفوا زيت الحبة السوداء  واستمتعوا بمنتج طبيعي مستخلص من حبوب الحبة السوداء، يتميز بلونه المميز ورائحته العطرية وطبيعته الغنية",
-      "en": "Discover Black Seed Oil and enjoy a natural product extracted from black seeds, distinguished by its unique color, aromatic scent, and rich natural properties.",
-      "fr": "Découvrez l'huile de nigelle et profitez d'un produit naturel extrait des graines de nigelle, qui se distingue par sa couleur particulière, son parfum aromatique et sa richesse naturelle.",
-      "tr": "Çörek otu tohumlarından elde edilen doğal bir ürün olan çörek otu yağını keşfedin. Kendine özgü rengi, aromatik kokusu ve doğal zenginliğiyle öne çıkar.",
-      "ur": "کلونجی کے بیجوں سے حاصل کردہ قدرتی تیل دریافت کریں، جو اپنے منفرد رنگ، خوشبودار مہک اور قدرتی خصوصیات کی وجہ سے ممتاز ہے۔",
-      "ms": "Temui Minyak Habbatus Sauda, produk semula jadi yang diekstrak daripada biji habbatus sauda, terkenal dengan warna yang tersendiri, aroma yang harum dan khasiat semula jadinya.",
-      "bn": "কালোজিরার বীজ থেকে নিষ্কাশিত একটি প্রাকৃতিক পণ্য কালোজিরার তেল আবিষ্কার করুন। এর রয়েছে স্বতন্ত্র রং, সুগন্ধি ঘ্রাণ এবং প্রাকৃতিক গুণাবলি।",
-      "id": "Temukan Minyak Habbatussauda, produk alami yang diekstrak dari biji jintan hitam, dengan warna khas, aroma harum, dan kekayaan alami yang istimewa."
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795614297568--.jpg",
@@ -178,25 +178,25 @@
     "category": "oils",
     "contents": [
       {
-        "ar": "10 ريال",
-        "en": "10 Saudi Riyals",
-        "fr": "À 10 riyals saoudiens",
-        "tr": "10 Suudi Riyali",
-        "ur": "10 سعودی ریال",
-        "ms": "10 Riyal Saudi",
-        "bn": "১০ সৌদি রিয়াল",
-        "id": "10 Riyal Saudi"
+        "ar": "السعر عند الطلب",
+        "en": "Price on request",
+        "fr": "Prix sur demande",
+        "tr": "Fiyat talep üzerine",
+        "ur": "قیمت درخواست پر",
+        "ms": "Harga atas permintaan",
+        "bn": "দাম অনুরোধে জানানো হবে",
+        "id": "Harga sesuai permintaan"
       }
     ],
     "sizeLabel": {
-      "ar": "125 ملليلتر",
-      "en": "125 milliliters",
-      "fr": "125 millilitres",
-      "tr": "125 Mililitre",
-      "ur": "125 ملی لیٹر",
-      "ms": "125 Mililiter",
-      "bn": "১২৫ মিলিলিটার",
-      "id": "125 Mililiter"
+      "ar": "المقاس والسعر عند الطلب",
+      "en": "Size and price on request",
+      "fr": "Format et prix sur demande",
+      "tr": "Boyut ve fiyat talep üzerine",
+      "ur": "سائز اور قیمت درخواست پر",
+      "ms": "Saiz dan harga atas permintaan",
+      "bn": "আকার ও দাম অনুরোধে",
+      "id": "Ukuran dan harga sesuai permintaan"
     },
     "isConceptual": true
   },
@@ -204,7 +204,7 @@
     "id": "gift-mwuvvw5a",
     "slug": "poudre-de-dattes-ajwa",
     "name": {
-      "ar": "مطحون بذور عجوة المدينة",
+      "ar": "مطحون بذور العجوة",
       "en": "Ajwa Date Powder",
       "fr": " Poudre de dattes Ajwa",
       "tr": "Acve Hurması Tozu",
@@ -214,24 +214,24 @@
       "id": "Bubuk Kurma Ajwa"
     },
     "teaser": {
-      "ar": "باودر بذور عجوة المدينة الأصلي",
-      "en": "Original Madinah Ajwa Date Seed Powder",
-      "fr": " Poudre de noyaux de dattes Ajwa de Médine – Authentique",
-      "tr": "Orijinal Medine Acve Hurması Çekirdeği Tozu",
-      "ur": "\n اصلی مدینہ عجوة کھجور کی گٹھلی کا پاؤڈر",
-      "ms": "Serbuk Biji Kurma Ajwa Madinah Asli",
-      "bn": " আসল মদিনার আজওয়া খেজুরের বিচির গুঁড়া",
-      "id": "Bubuk Biji Kurma Ajwa Madinah Asli"
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "استمتعوا بمذاق تمر العجوة الأصيل بعد طحنه ليصبح ناعماً وسهل الاستخدام. يتميز بنكهته الغنية وحلاوته الطبيعية، ليمنح وصفاتكم ومشروباتكم لمسة مميزة من مذاق التمر الفاخر. يمكن إضافته إلى الحليب والعصائر والحلويات، أو استخدامه في تحضير وصفاتكم المفضلة.",
-      "en": "Enjoy the authentic taste of Ajwa dates, finely ground into a smooth and easy-to-use powder. With their rich flavor and natural sweetness, they add a delightful touch of premium date flavor to your recipes and drinks.\n\nAdd them to milk, juices, smoothies, and desserts, or use them to prepare your favorite recipes",
-      "fr": "Profitez de la saveur authentique des dattes Ajwa, finement moulues pour obtenir une poudre douce et facile à utiliser. Elles se distinguent par leur goût riche et leur douceur naturelle, apportant une touche gourmande de dattes premium à vos recettes et boissons.\n\nVous pouvez les ajouter au lait, aux jus, aux smoothies et aux desserts, ou les utiliser pour préparer vos recettes préférées.",
-      "tr": "Özenle öğütülerek yumuşak ve kolay kullanımlı bir hale getirilen Acve hurmasının eşsiz lezzetinin tadını çıkarın. Zengin aroması ve doğal tatlılığıyla tariflerinize ve içeceklerinize özel bir hurma lezzeti katar.\n\nSüte, meyve sularına, smoothielere ve tatlılara ekleyebilir veya en sevdiğiniz tariflerde kullanabilirsiniz.",
-      "ur": "عجوہ کھجور کے مستند ذائقے سے لطف اٹھائیں، جسے باریک پیس کر نرم اور استعمال میں آسان بنایا گیا ہے۔ اپنے بھرپور ذائقے اور قدرتی مٹھاس کے ساتھ یہ آپ کے مشروبات اور کھانوں میں اعلیٰ معیار کی کھجور کا منفرد ذائقہ شامل کرتی ہے۔\n\nاسے دودھ، جوس، اسموتھی اور مٹھائیوں میں شامل کریں یا اپنی پسندیدہ ترکیبوں ",
-      "ms": "Nikmati rasa asli kurma Ajwa yang dikisar halus sehingga menjadi serbuk lembut dan mudah digunakan. Dengan rasa yang kaya dan kemanisan semula jadi, ia memberikan sentuhan istimewa kurma premium kepada resipi dan minuman anda.\n\nBoleh ditambah ke dalam susu, jus, smoothie dan pencuci mulut, atau digunakan dalam penyediaan resipi kegemaran anda.",
-      "bn": "সূক্ষ্মভাবে গুঁড়ো করা আজওয়া খেজুরের আসল স্বাদ উপভোগ করুন। এর মসৃণ গঠন, সমৃদ্ধ স্বাদ এবং প্রাকৃতিক মিষ্টতা আপনার পানীয় ও খাবারে যোগ করবে খেজুরের এক বিশেষ স্বাদ।\n\nএটি দুধ, জুস, স্মুদি ও মিষ্টান্নের সঙ্গে মিশিয়ে অথবা আপনার পছন্দের রেসিপিতে ব্যবহার করতে পারেন।",
-      "id": "Nikmati cita rasa asli kurma Ajwa yang digiling halus sehingga menghasilkan bubuk lembut dan mudah digunakan. Dengan rasa yang kaya dan manis alami, produk ini memberikan sentuhan istimewa kurma premium pada resep dan minuman Anda.\nDapat ditambahkan ke dalam susu, jus, smoothie, dan hidangan penutup, atau digunakan untuk membuat resep favorit Anda."
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795536600152--150-.jpg",
@@ -248,44 +248,44 @@
     "category": "sweets",
     "contents": [
       {
-        "ar": "150 غرام: 20 ريال سعودي",
-        "en": "150 Grams: 20 Saudi Riyals",
-        "fr": "150 grammes : 20 riyals saoudiens",
-        "tr": "150 Gram: 20 Suudi Riyali",
-        "ur": "150 گرام: 20 سعودی ریال",
-        "ms": "150 Gram: 20 Riyal Saudi",
-        "bn": "১৫০ গ্রাম: ২০ সৌদি রিয়াল",
-        "id": "150 Gram: 20 Riyal Saudi"
+        "ar": "السعر عند الطلب",
+        "en": "Price on request",
+        "fr": "Prix sur demande",
+        "tr": "Fiyat talep üzerine",
+        "ur": "قیمت درخواست پر",
+        "ms": "Harga atas permintaan",
+        "bn": "দাম অনুরোধে জানানো হবে",
+        "id": "Harga sesuai permintaan"
       },
       {
-        "ar": "300 غرام: 30 ريال سعودي",
-        "en": "300 Grams: 30 Saudi Riyals",
-        "fr": "300 grammes : 30 riyals saoudiens",
-        "tr": "300 Gram: 30 Suudi Riyali",
-        "ur": "300 گرام: 30 سعودی ریال",
-        "ms": "300 Gram: 30 Riyal Saudi",
-        "bn": "৩০০ গ্রাম: ৩০ সৌদি রিয়াল",
-        "id": "300 Gram: 30 Riyal Saudi"
+        "ar": "السعر عند الطلب",
+        "en": "Price on request",
+        "fr": "Prix sur demande",
+        "tr": "Fiyat talep üzerine",
+        "ur": "قیمت درخواست پر",
+        "ms": "Harga atas permintaan",
+        "bn": "দাম অনুরোধে জানানো হবে",
+        "id": "Harga sesuai permintaan"
       }
     ],
     "sizeLabel": {
-      "ar": "300/150 غرام   ",
-      "en": "300 / 150 Grams",
-      "fr": "300 / 150 Grammes",
-      "tr": "300 / 150 Gram",
-      "ur": "300 / 150 گرام",
-      "ms": "300 / 150 Gram",
-      "bn": "৩০০ / ১৫০ গ্রাম",
-      "id": "300 / 150 Gram"
+      "ar": "المقاس والسعر عند الطلب",
+      "en": "Size and price on request",
+      "fr": "Format et prix sur demande",
+      "tr": "Boyut ve fiyat talep üzerine",
+      "ur": "سائز اور قیمت درخواست پر",
+      "ms": "Saiz dan harga atas permintaan",
+      "bn": "আকার ও দাম অনুরোধে",
+      "id": "Ukuran dan harga sesuai permintaan"
     }
   },
   {
     "id": "gift-mwum4t00",
     "slug": "dukka",
     "name": {
-      "ar": "دقة المدينة ",
+      "ar": "دقة",
       "en": "Dukka",
-      "fr": "Dukka",
+      "fr": "Dukkah",
       "tr": "",
       "ur": "",
       "ms": "",
@@ -293,24 +293,24 @@
       "id": ""
     },
     "teaser": {
-      "ar": "دقة المدينة الأصيلة .....مذاق أصيل من المدينة",
-      "en": "Authentic Madinah Dukkah – An Authentic Taste of Madinah",
-      "fr": "Dukkah authentique de Médine – Une saveur authentique de Médine",
-      "tr": "Orijinal Medine Dukkahı – Medine’den Otantik Bir Lezzet",
-      "ur": "مدینہ کی اصل دُقہ – مدینہ کا مستند ذائقہ",
-      "ms": "Dukkah Asli Madinah – Rasa Asli dari Madinah",
-      "bn": " আসল মদিনার দুক্কাহ – মদিনার খাঁটি স্বাদ",
-      "id": "Dukkah Asli Madinah – Cita Rasa Asli dari Madinah"
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "en": "Discover the authentic taste of Madinah Dukkah, a distinctive blend of traditional flavours inspired by the heritage of Madinah. It is characterized by its rich taste and delightful aroma, adding a touch of authenticity and distinction to your everyday dishes.",
-      "ar": "اكتشفوا مذاق دقة المدينة الأصيل، بمزيج مميز من النكهات التقليدية المستوحاة من تراث المدينة المنورة. تتميز بمذاقها الغني ورائحتها الشهية، لتضيف لمسة من الأصالة والتميز إلى أطباقكم اليومية.",
-      "fr": "Découvrez le goût authentique de la Dukkah de Médine, un mélange unique de saveurs traditionnelles inspirées du patrimoine de Médine. Elle se distingue par son goût riche et son arôme savoureux, apportant une touche d'authenticité et de raffinement à vos plats quotidiens.",
-      "tr": "Medine'nin mirasından ilham alan geleneksel lezzetlerin özel karışımıyla, Medine Dukkah'ın otantik tadını keşfedin. Zengin lezzeti ve hoş aromasıyla günlük yemeklerinize özgünlük ve ayrıcalık katar.",
-      "ur": "مدینہ دُقہ کا مستند ذائقہ دریافت کریں، جو مدینہ منورہ کے ورثے سے متاثر روایتی ذائقوں کا ایک منفرد امتزاج ہے۔ اپنے بھرپور ذائقے اور خوشبودار مہک کے ساتھ، یہ آپ کے روزمرہ کے کھانوں میں اصالت اور انفرادیت کا اضافہ کرتا ہے۔",
-      "ms": "Nikmati rasa asli Dukkah Madinah, gabungan istimewa perisa tradisional yang diinspirasikan daripada warisan Madinah. Dengan rasa yang kaya dan aroma yang menyelerakan, ia menambahkan sentuhan keaslian dan keistimewaan pada hidangan harian anda.",
-      "bn": "মদিনার ঐতিহ্য থেকে অনুপ্রাণিত ঐতিহ্যবাহী স্বাদের এক বিশেষ মিশ্রণ, আসল মদিনা দুক্কার স্বাদ আবিষ্কার করুন। এর সমৃদ্ধ স্বাদ ও মনোরম সুগন্ধ আপনার প্রতিদিনের খাবারে যোগ করবে এক অনন্য ও ঐতিহ্যবাহী ছোঁয়া।",
-      "id": "Temukan cita rasa autentik Dukkah Madinah, perpaduan istimewa dari rempah-rempah tradisional yang terinspirasi oleh warisan Madinah. Dengan rasa yang kaya dan aroma yang menggugah selera, produk ini menambahkan sentuhan keaslian dan keistimewaan pada hidangan sehari-hari Anda."
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795606165167--90.jpg",
@@ -328,25 +328,25 @@
     "category": "sweets",
     "contents": [
       {
-        "ar": "ب10 ريال وفي صغيرة ب5ريالات",
-        "en": "10 Saudi Riyals, and the small size is 5 Saudi Riyals.",
-        "fr": "À 10 riyals saoudiens, et le petit format à 5 riyals.",
-        "tr": "10 Suudi Riyali, küçük boyu ise 5 Suudi Riyali.",
-        "ur": "10 سعودی ریال، اور چھوٹا سائز 5 سعودی ریال۔",
-        "ms": "10 Riyal Saudi, saiz kecil pula 5 Riyal Saudi.",
-        "bn": "১০ সৌদি রিয়াল, ছোট সাইজ ৫ সৌদি রিয়াল।",
-        "id": "10 Riyal Saudi, ukuran kecil 5 Riyal Saudi."
+        "ar": "السعر عند الطلب",
+        "en": "Price on request",
+        "fr": "Prix sur demande",
+        "tr": "Fiyat talep üzerine",
+        "ur": "قیمت درخواست پر",
+        "ms": "Harga atas permintaan",
+        "bn": "দাম অনুরোধে জানানো হবে",
+        "id": "Harga sesuai permintaan"
       }
     ],
     "sizeLabel": {
-      "ar": "90/300جرام  ",
-      "en": "90 / 300 Grams",
-      "fr": "90 / 300 Grammes",
-      "tr": "90 / 300 Gram",
-      "ur": "90 / 300 گرام",
-      "ms": "90 / 300 Gram",
-      "bn": "৯০ / ৩০০ গ্রাম",
-      "id": "90 / 300 Gram"
+      "ar": "المقاس والسعر عند الطلب",
+      "en": "Size and price on request",
+      "fr": "Format et prix sur demande",
+      "tr": "Boyut ve fiyat talep üzerine",
+      "ur": "سائز اور قیمت درخواست پر",
+      "ms": "Saiz dan harga atas permintaan",
+      "bn": "আকার ও দাম অনুরোধে",
+      "id": "Ukuran dan harga sesuai permintaan"
     }
   },
   {
@@ -363,24 +363,24 @@
       "id": "Minyak zaitun"
     },
     "teaser": {
-      "ar": "حكاية بنّة وجودة، زيت الزيتونة متاعنا من خير أرضنا، لخير مائدة\n",
-      "en": "A story of flavor and quality—our olive oil, from the bounty of our land to the finest of tables",
-      "fr": "Une histoire de saveur et de qualité : notre huile d'olive, issue des richesses de notre terre, pour sublimer votre table ",
-      "tr": "Lezzet ve kalite dolu bir hikâye; topraklarımızın bereketinden en seçkin sofralara uzanan zeytinyağımız ",
-      "ur": "ذائقے اور معیار کی ایک کہانی، ہمارا زیتون کا تیل ہماری زرخیز زمین سے آپ کے دسترخوان تک",
-      "ms": "Kisah rasa dan kualiti, minyak zaitun kami dari bumi yang subur terus ke meja hidangan anda",
-      "bn": "স্বাদ ও গুণমানের এক গল্প, আমাদের জলপাই তেল উর্বর মাটি থেকে সরাসরি আপনার খাবার টেবিলে",
-      "id": "Kisah cita rasa dan kualitas, minyak zaitun kami berasal dari tanah yang subur untuk menemani hidangan Anda\n\n\n"
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "استمتعوا بمذاق زيت الزيتون الطبيعي، المستخلص من أجود ثمار الزيتون، بنكهته الغنية ورائحته الزكية ولونه المميز. جودة وأصالة تجتمعان في كل قطرة، ليضفي على أطباقكم مذاقاً شهياً ولمسة من التميز.",
-      "en": "Enjoy the taste of natural olive oil, extracted from the finest olives. It is distinguished by its rich flavour, delightful aroma, and beautiful colour. Quality and authenticity come together in every drop, adding a delicious taste and a touch of excellence to your dishes.",
-      "fr": "Savourez le goût de l'huile d'olive naturelle, extraite des meilleures olives. Elle se distingue par sa saveur riche, son arôme délicat et sa belle couleur. Qualité et authenticité se réunissent dans chaque goutte pour apporter une saveur délicieuse et une touche d'excellence à vos plats.",
-      "tr": "En kaliteli zeytinlerden elde edilen doğal zeytinyağının tadını çıkarın. Zengin lezzeti, hoş aroması ve kendine özgü rengiyle öne çıkar. Her damlasında kalite ve doğallığı bir araya getirerek yemeklerinize lezzet ve ayrıcalık katar.",
-      "ur": "\nبہترین زیتون سے حاصل کیے گئے قدرتی زیتون کے تیل کے ذائقے سے لطف اندوز ہوں۔ یہ اپنے بھرپور ذائقے، خوشگوار خوشبو اور خوبصورت رنگ کی وجہ سے ممتاز ہے۔ ہر قطرے میں معیار اور اصالت کا امتزاج ہے، جو آپ کے کھانوں میں مزیدار ذائقہ اور خوبصورتی کا اضافہ کرتا ہے۔",
-      "ms": "Nikmati rasa minyak zaitun semula jadi yang dihasilkan daripada buah zaitun terbaik. Ia mempunyai rasa yang kaya, aroma yang harum dan warna yang menarik. Kualiti dan keaslian bersatu dalam setiap titisan, menambahkan kelazatan dan keistimewaan pada hidangan anda.",
-      "bn": "সেরা জলপাই থেকে তৈরি প্রাকৃতিক জলপাই তেলের স্বাদ উপভোগ করুন। এর সমৃদ্ধ স্বাদ, মনোরম সুগন্ধ এবং সুন্দর রং একে বিশেষ করে তুলেছে। প্রতিটি ফোঁটায় গুণমান ও বিশুদ্ধতার সমন্বয় আপনার খাবারে যোগ করে সুস্বাদু স্বাদ ও বিশেষত্ব।",
-      "id": "Nikmati cita rasa minyak zaitun alami yang dihasilkan dari buah zaitun pilihan terbaik. Memiliki rasa yang kaya, aroma yang harum, dan warna yang khas. Kualitas dan keaslian berpadu dalam setiap tetes, memberikan cita rasa lezat dan sentuhan istimewa pada hidangan Anda."
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795689037097-8fbc6219-5e71-4687-b261-87a887ffd731-666.66666666667x1000-11.webp",
@@ -396,14 +396,14 @@
     "category": "sweets",
     "contents": [],
     "sizeLabel": {
-      "ar": "400 / 250 ملليلتر",
-      "en": "400 / 250 Milliliters (ml)",
-      "fr": " 400 / 250 Millilitres (ml)",
-      "tr": "400 / 250 Mililitre",
-      "ur": " 400 / 250 ملی لیٹر",
-      "ms": "400 / 250 Mililiter",
-      "bn": "৪০০ / ২৫০ মিলিলিটার",
-      "id": "400 / 250 Mililiter"
+      "ar": "المقاس والسعر عند الطلب",
+      "en": "Size and price on request",
+      "fr": "Format et prix sur demande",
+      "tr": "Boyut ve fiyat talep üzerine",
+      "ur": "سائز اور قیمت درخواست پر",
+      "ms": "Saiz dan harga atas permintaan",
+      "bn": "আকার ও দাম অনুরোধে",
+      "id": "Ukuran dan harga sesuai permintaan"
     }
   },
   {
@@ -420,24 +420,24 @@
       "id": "Stik Cokelat Pistachio"
     },
     "teaser": {
-      "ar": "فخامة الشوكولاتة وسحر الفستق....متعة لا تُنسى بكل قضمة",
-      "en": "Chocolate Luxury and Pistachio Magic... Unforgettable Pleasure in Every Bite.",
-      "fr": "Le raffinement du chocolat et la magie de la pistache... Un plaisir inoubliable à chaque bouchée.",
-      "tr": "Çikolatanın Zarafeti ve Antep Fıstığının Büyüsü... Her Lokmada Unutulmaz Bir Lezzet.",
-      "ur": " چاکلیٹ کی شان اور پستے کا جادو... ہر نوالے میں ناقابلِ فراموش لطف۔",
-      "ms": " Kemewahan Coklat dan Keistimewaan Pistachio... Kenikmatan yang Tidak Terlupakan dalam Setiap Gigitan.",
-      "bn": "চকলেটের আভিজাত্য ও পেস্তার জাদু... প্রতিটি কামড়ে অবিস্মরণীয় আনন্দ।",
-      "id": "Kemewahan Cokelat dan Pesona Pistachio... Kenikmatan Tak Terlupakan di Setiap Gigitan."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "اكتشفوا المذاق الفاخر مع أصابع الشوكولاتة بالفستق، مزيج شهي يجمع بين غنى الشوكولاتة ونكهة الفستق المميزة، ليمنحكم تجربة مليئة بالمتعة واللذة في كل قضمة.  اطلبوها الآن واستمتعوا بلحظات من الحلاوة والفخامة ",
-      "en": "Discover the exquisite taste of Pistachio Chocolate Sticks, a delicious combination of rich chocolate and the distinctive flavor of pistachios, offering a delightful and irresistible experience with every bite.\nOrder now and enjoy moments of sweetness and indulgence",
-      "fr": "Découvrez le goût raffiné des bâtonnets de chocolat à la pistache, une délicieuse alliance entre la richesse du chocolat et la saveur unique de la pistache, pour une expérience gourmande et un plaisir irrésistible à chaque bouchée.\nCommandez dès maintenant et savourez des instants de douceur et de raffinement ",
-      "tr": "Antep fıstıklı çikolata çubuklarının eşsiz lezzetini keşfedin! Çikolatanın zengin tadı ile Antep fıstığının kendine özgü lezzetinin buluştuğu bu özel tat, her lokmada unutulmaz bir keyif sunar.\nHemen sipariş verin ve tatlılığın ve zarafetin tadını çıkarın",
-      "ur": "پستے والی چاکلیٹ اسٹکس کے شاندار ذائقے سے لطف اٹھائیں۔ بھرپور چاکلیٹ اور پستے کے منفرد ذائقے کا یہ مزیدار امتزاج ہر لقمے کو ایک لاجواب اور خوشگوار تجربہ بناتا ہے۔\n\nابھی آرڈر کریں اور مٹھاس و نفاست کے حسین لمحات سے لطف اندوز ہوں",
-      "ms": "Nikmati keenakan Batang Coklat Pistachio, gabungan lazat antara rasa coklat yang kaya dan keunikan pistachio, memberikan pengalaman yang memuaskan dan kenikmatan dalam setiap gigitan.\nPesan sekarang dan nikmati detik kemanisan dan keistimewaan",
-      "bn": "পেস্তা চকলেট স্টিকসের অসাধারণ স্বাদ উপভোগ করুন। সমৃদ্ধ চকলেটের স্বাদ ও পেস্তার অনন্য স্বাদের এই সুস্বাদু মিশ্রণ প্রতিটি কামড়ে এনে দেয় এক আনন্দদায়ক ও অতুলনীয় অভিজ্ঞতা।\n\nএখনই অর্ডার করুন এবং মিষ্টি ও আভিজাত্যের মুহূর্ত উপভোগ করুন",
-      "id": "Temukan kelezatan Stik Cokelat Pistachio, perpaduan sempurna antara cokelat yang kaya rasa dan cita rasa khas pistachio, menghadirkan pengalaman istimewa dan kenikmatan di setiap gigitan.\n\nPesan sekarang dan nikmati momen manis yang penuh kemewahan"
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795536139391--2.webp"
@@ -452,48 +452,48 @@
     "category": "sweets",
     "contents": [],
     "sizeLabel": {
-      "ar": "200 غرام",
-      "en": "200 Grams",
-      "fr": "200 Grams",
-      "tr": "200 Gram",
-      "ur": "200 گرام",
-      "ms": "200 Gram",
-      "bn": "২০০ গ্রাম",
-      "id": "200 Gram"
+      "ar": "المقاس والسعر عند الطلب",
+      "en": "Size and price on request",
+      "fr": "Format et prix sur demande",
+      "tr": "Boyut ve fiyat talep üzerine",
+      "ur": "سائز اور قیمت درخواست پر",
+      "ms": "Saiz dan harga atas permintaan",
+      "bn": "আকার ও দাম অনুরোধে",
+      "id": "Ukuran dan harga sesuai permintaan"
     }
   },
   {
     "id": "gift-mww17vrw",
     "slug": "chocolat-de-dubai",
     "name": {
-      "ar": "شوكولاتة دبي",
-      "en": "Dubai Chocolate",
-      "fr": "Chocolat de Dubaï",
-      "tr": "Dubai Çikolatası",
-      "ur": "\t دبئی چاکلیٹ",
-      "ms": "Coklat Dubai",
-      "bn": "\t দুবাই চকলেট",
-      "id": "Cokelat Dubai"
+      "ar": "شوكولاتة",
+      "en": "Chocolate",
+      "fr": "Chocolat",
+      "tr": "Çikolata",
+      "ur": "\t چاکلیٹ",
+      "ms": "Coklat",
+      "bn": "\t চকলেট",
+      "id": "Cokelat"
     },
     "teaser": {
-      "ar": "لا تفوّتوا فرصة تجربة شوكولاتة دبي! قطعة واحدة كفيلة بأن تأخذكم إلى عالم من النكهات الغنية والمتعة التي لا تُقاوم",
-      "en": "Don't miss the chance to try Dubai Chocolate! One bite is enough to take you into a world of rich flavors and irresistible pleasure",
-      "fr": "Ne manquez pas l'occasion de goûter au Chocolat de Dubaï ! Une seule bouchée suffit pour vous transporter dans un univers de saveurs riches et de plaisir irrésistible",
-      "tr": "Dubai Çikolatasını deneme fırsatını kaçırmayın! Tek bir lokma, sizi zengin lezzetler ve karşı konulmaz bir keyif dünyasına götürmeye yeter",
-      "ur": "دبئی چاکلیٹ چکھنے کا موقع ہاتھ سے نہ جانے دیں! صرف ایک نوالہ آپ کو بھرپور ذائقوں اور ناقابلِ مزاحمت لذت کی دنیا میں لے جانے کے لیے کافی ہے",
-      "ms": "Jangan lepaskan peluang untuk mencuba Coklat Dubai! Satu gigitan sahaja sudah cukup untuk membawa anda ke dunia rasa yang kaya dan kenikmatan yang tidak dapat ditolak",
-      "bn": "দুবাই চকলেটের স্বাদ নেওয়ার সুযোগ হাতছাড়া করবেন না! মাত্র এক কামড়ই আপনাকে সমৃদ্ধ স্বাদ ও অপ্রতিরোধ্য আনন্দের জগতে নিয়ে যাওয়ার জন্য যথেষ্ট",
-      "id": "Jangan lewatkan kesempatan untuk mencoba Cokelat Dubai! Satu gigitan saja cukup untuk membawa Anda ke dunia cita rasa yang kaya dan kenikmatan yang tak tertahankan"
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "اكتشفوا سحر شوكولاتة دبي، تجربة استثنائية تجمع بين مذاق الشوكولاتة الغني ونكهة الفستق المميزة، مع قوام شهي يمنحكم لحظات من المتعة والفخامة في كل قضمة. دلّلوا أنفسكم بمذاق يجمع بين الأناقة والحلاوة ويحوّل كل لحظة إلى تجربة لا تُنسى.",
-      "en": "Discover the magic of Dubai Chocolate, an exceptional experience combining the rich taste of chocolate with the distinctive flavour of pistachio. Its delicious texture offers moments of pleasure and luxury in every bite. Treat yourself to a taste that blends elegance and sweetness, turning every moment into an unforgettable experience.",
-      "fr": "Découvrez la magie du chocolat Dubaï, une expérience exceptionnelle qui associe la richesse du chocolat à la saveur unique de la pistache. Sa texture gourmande vous offre des moments de plaisir et de raffinement à chaque bouchée. Faites-vous plaisir avec une saveur qui allie élégance et douceur et transforme chaque instant en une expérience inoubliable.",
-      "tr": "Dubai Çikolatası'nın büyüsünü keşfedin! Çikolatanın zengin lezzetini Antep fıstığının eşsiz aromasıyla buluşturan özel bir deneyim. Lezzetli dokusuyla her lokmada keyif ve lüks sunar. Zarafet ve tatlılığı bir araya getiren bu eşsiz lezzetle kendinizi şımartın.",
-      "ur": "دبئی چاکلیٹ کے جادو کو دریافت کریں! ایک منفرد تجربہ جو چاکلیٹ کے بھرپور ذائقے کو پستے کے خاص ذائقے کے ساتھ یکجا کرتا ہے۔ اس کی لذیذ ساخت ہر نوالے میں لطف اور نفاست کا احساس دلاتی ہے۔ اپنے آپ کو ایک ایسے ذائقے سے نوازیں جو مٹھاس اور خوبصورتی کو یکجا کرتا ہے",
-      "ms": "Nikmati keistimewaan Coklat Dubai, pengalaman istimewa yang menggabungkan rasa coklat yang kaya dengan aroma pistachio yang unik. Teksturnya yang lazat memberikan detik kenikmatan dan kemewahan dalam setiap gigitan. Manjakan diri anda dengan gabungan keanggunan dan kemanisan yang menjadikan setiap saat tidak dapat dilupakan.",
-      "bn": "আবিষ্কার করুন দুবাই চকোলেটের জাদু! এটি একটি অসাধারণ অভিজ্ঞতা, যেখানে চকোলেটের সমৃদ্ধ স্বাদের সঙ্গে পেস্তার অনন্য স্বাদের মিশ্রণ ঘটেছে। এর সুস্বাদু গঠন প্রতিটি কামড়ে এনে দেয় আনন্দ ও আভিজাত্য। মিষ্টতা ও সৌন্দর্যের এই অনন্য স্বাদে নিজেকে মুগ্ধ করুন।",
-      "id": "Temukan keajaiban Cokelat Dubai, pengalaman istimewa yang memadukan cita rasa cokelat yang kaya dengan rasa pistachio yang khas. Teksturnya yang lezat menghadirkan kenikmatan dan kemewahan di setiap gigitan. Manjakan diri Anda dengan perpaduan keanggunan dan rasa manis yang menjadikan setiap momen tak terlupakan."
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795605992015--.webp",
@@ -509,14 +509,14 @@
     "category": "sweets",
     "contents": [],
     "sizeLabel": {
-      "ar": "200 غرام",
-      "en": "200 Grams",
-      "fr": "200 Grammes",
-      "tr": "200 Gram",
-      "ur": "200 گرام",
-      "ms": "200 Gram",
-      "bn": "২০০ গ্রাম",
-      "id": "200 Gram"
+      "ar": "المقاس والسعر عند الطلب",
+      "en": "Size and price on request",
+      "fr": "Format et prix sur demande",
+      "tr": "Boyut ve fiyat talep üzerine",
+      "ur": "سائز اور قیمت درخواست پر",
+      "ms": "Saiz dan harga atas permintaan",
+      "bn": "আকার ও দাম অনুরোধে",
+      "id": "Ukuran dan harga sesuai permintaan"
     }
   },
   {
@@ -533,24 +533,24 @@
       "id": "\t Cokelat Susu"
     },
     "teaser": {
-      "ar": "قرمشة الكنافة وسحر الشوكولاتة",
-      "en": "The Crunch of Kunafa and the Magic of Chocolate.",
-      "fr": "Le croustillant de la kunafa et la magie du chocolat.",
-      "tr": " Kadayıfın Çıtırlığı ve Çikolatanın Büyüsü.",
-      "ur": "کنافی کی خستگی اور چاکلیٹ کا جادو۔",
-      "ms": "Kerangupan Kunafa dan Keajaiban Coklat.",
-      "bn": "কুনাফার মুচমুচে স্বাদ ও চকোলেটের জাদু।",
-      "id": "Renyahnya Kunafa dan Keajaiban Cokelat."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "استمتعوا بتجربة شوكولاتة استثنائية تجمع بين غنى الشوكولاتة بالحليب وقرمشة البسكويت والكنافة الشهية في حشوة لذيذة من الداخل.\n\nتتميز بقوام يجمع بين نعومة الشوكولاتة وقرمشة البسكويت والكنافة، لتمنحكم مزيجًا رائعًا من النكهات والقوام في كل قضمة",
-      "en": "Enjoy an exceptional chocolate experience that combines the richness of milk chocolate with the crunchiness of delicious biscuits and crispy kunafa in a delightful filling.\n\nIts texture combines smooth chocolate with crunchy biscuits and kunafa, offering a wonderful blend of flavors and textures in every bite.",
-      "fr": "Savourez une expérience chocolatée exceptionnelle qui associe la richesse du chocolat au lait au croustillant de délicieux biscuits et de kadaïf dans une garniture savoureuse.\n\nSa texture allie la douceur fondante du chocolat au croquant des biscuits et du kadaïf, pour vous offrir un merveilleux mélange de saveurs et de textures à chaque bouchée.",
-      "tr": "Sütlü çikolatanın zengin lezzetini, lezzetli bisküvilerin ve çıtır kadayıfın eşsiz dokusuyla buluşturan olağanüstü bir çikolata deneyiminin keyfini çıkarın.\n\nYumuşak çikolata dokusu, çıtır bisküvi ve kadayıfla birleşerek her lokmada harika bir lezzet ve doku uyumu sunar.",
-      "ur": "ایک منفرد چاکلیٹ کے ذائقے سے لطف اندوز ہوں، جس میں دودھ والی چاکلیٹ کی بھرپور لذت کے ساتھ مزیدار بسکٹ اور خستہ کنافا کی کرنچ شامل ہے۔\n\nاس کی نرم چاکلیٹ، کرارے بسکٹ اور کنافا کے امتزاج سے ہر لقمے میں ذائقوں اور ساخت کا بہترین توازن ملتا ہے۔",
-      "ms": "Nikmati pengalaman coklat yang luar biasa, menggabungkan kekayaan rasa coklat susu dengan kerangupan biskut yang lazat dan kunafa rangup dalam inti yang menyelerakan.\n\nTeksturnya menggabungkan kelembutan coklat dengan kerangupan biskut dan kunafa, memberikan gabungan rasa dan tekstur yang sempurna dalam setiap gigitan.",
-      "bn": "একটি অসাধারণ চকলেটের স্বাদ উপভোগ করুন, যেখানে মিল্ক চকলেটের সমৃদ্ধ স্বাদের সঙ্গে রয়েছে সুস্বাদু বিস্কুট ও মুচমুচে কুনাফার মজাদার পুর।\n\nএর নরম চকলেটের সঙ্গে মুচমুচে বিস্কুট ও কুনাফার মিশ্রণ প্রতিটি কামড়ে এনে দেয় স্বাদ ও গঠনের এক দারুণ সমন্বয়।",
-      "id": "Nikmati pengalaman cokelat istimewa yang memadukan kekayaan rasa cokelat susu dengan renyahnya biskuit lezat dan kunafa yang gurih dalam isian yang menggugah selera.\n\nTeksturnya memadukan kelembutan cokelat dengan kerenyahan biskuit dan kunafa, menghadirkan perpaduan rasa dan tekstur yang sempurna di setiap gigitan."
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795606673061--2.jpg",
@@ -566,14 +566,14 @@
     "category": "sweets",
     "contents": [],
     "sizeLabel": {
-      "ar": "450 غرام",
-      "en": "450 Grams",
-      "fr": "450 Grammes",
-      "tr": "450 Gram",
-      "ur": "450 گرام",
-      "ms": "450 Gram",
-      "bn": "৪৫০ গ্রাম",
-      "id": " 450 Gram"
+      "ar": "المقاس والسعر عند الطلب",
+      "en": "Size and price on request",
+      "fr": "Format et prix sur demande",
+      "tr": "Boyut ve fiyat talep üzerine",
+      "ur": "سائز اور قیمت درخواست پر",
+      "ms": "Saiz dan harga atas permintaan",
+      "bn": "আকার ও দাম অনুরোধে",
+      "id": "Ukuran dan harga sesuai permintaan"
     }
   },
   {
@@ -590,24 +590,24 @@
       "id": "\t Talbinah"
     },
     "teaser": {
-      "ar": "اكتشفوا مذاق التلبينة التقليدية، إحدى أشهر الوصفات الغذائية المصنوعة من الشعير، والتي تتميز بقوامها الناعم والكريمي وطعمها اللذيذ.",
-      "en": "Discover the taste of traditional Talbina, one of the most famous barley-based nutritional recipes, known for its smooth, creamy texture and delicious taste.",
-      "fr": "Découvrez la saveur de la Talbina traditionnelle, l'une des préparations alimentaires à base d'orge les plus connues, caractérisée par sa texture douce et crémeuse ainsi que son goût délicieux.",
-      "tr": "Yumuşak ve kremsi dokusu, lezzetli tadıyla öne çıkan, arpadan yapılan en meşhur geleneksel besin tariflerinden biri olan geleneksel Talbina'nın tadını keşfedin",
-      "ur": "روایتی تلبینہ کا ذائقہ دریافت کریں، جو جو سے تیار ہونے والی مشہور غذائی ترکیبوں میں سے ایک ہے۔ یہ اپنی نرم، کریمی ساخت اور مزیدار ذائقے کے لیے مشہور ہے۔",
-      "ms": "Nikmati rasa Talbinah tradisional, salah satu hidangan berkhasiat berasaskan barli yang terkenal, dengan tekstur yang lembut, berkrim dan rasa yang lazat.",
-      "bn": "ঐতিহ্যবাহী তালবিনার স্বাদ আবিষ্কার করুন। এটি যব দিয়ে তৈরি অন্যতম জনপ্রিয় পুষ্টিকর খাবার, যার রয়েছে নরম, ক্রিমি গঠন এবং সুস্বাদু স্বাদ।",
-      "id": "Temukan cita rasa Talbinah tradisional, salah satu hidangan bergizi berbahan dasar jelai yang terkenal, dengan tekstur lembut, creamy, dan rasa yang lezat."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "استمتعوا بمذاق التلبينة التقليدية المصنوعة من الشعير، بوصفة مميزة تجمع بين البساطة والأصالة. تتميز بقوامها الناعم والكريمي وطعمها اللذيذ، لتمنحكم تجربة شهية ودافئة في كل ملعقة. خيار رائع لمحبي النكهات التقليدية والأطعمة المستوحاة من التراث.",
-      "en": "Enjoy the taste of traditional Talbina, made from barley with a special recipe that combines simplicity and authenticity. It is characterized by its smooth, creamy texture and delicious taste, offering you a warm and delightful experience with every spoonful. A wonderful choice for lovers of traditional flavours and heritage-inspired foods.",
-      "fr": "Savourez la Talbina traditionnelle, préparée à base d'orge selon une recette spéciale qui allie simplicité et authenticité. Elle se distingue par sa texture douce et crémeuse ainsi que son goût délicieux, pour vous offrir une expérience savoureuse et réconfortante à chaque cuillère. Un excellent choix pour les amateurs de saveurs traditionnelles et de recettes inspirées du patrimoine.",
-      "tr": "Arpadan hazırlanan geleneksel Talbina'nın lezzetini keşfedin. Sadelik ve özgünlüğü bir araya getiren özel tarifiyle öne çıkar. Yumuşak, kremamsı dokusu ve lezzetli tadıyla her kaşıkta keyifli ve sıcak bir deneyim sunar. Geleneksel lezzetleri sevenler için harika bir seçimdir.",
-      "ur": "جو سے تیار کردہ روایتی تلبینہ کے ذائقے سے لطف اندوز ہوں۔ یہ ایک خاص ترکیب ہے جو سادگی اور اصالت کو یکجا کرتی ہے۔ اپنی نرم اور کریمی ساخت اور مزیدار ذائقے کے ساتھ، یہ ہر چمچ میں ایک خوشگوار اور آرام دہ تجربہ فراہم کرتی ہے۔ روایتی ذائقوں کے شوقین افراد کے لیے ایک بہترین انتخاب۔",
-      "ms": "Nikmati keenakan Talbina tradisional yang diperbuat daripada barli dengan resipi istimewa yang menggabungkan kesederhanaan dan keaslian. Teksturnya yang lembut dan berkrim serta rasanya yang lazat memberikan pengalaman yang menyelerakan dan menyenangkan dalam setiap sudu. Pilihan terbaik bagi pencinta rasa tradisional dan makanan berinspirasi warisan.",
-      "bn": "যব দিয়ে তৈরি ঐতিহ্যবাহী তালবিনার স্বাদ উপভোগ করুন। এর বিশেষ রেসিপিতে সরলতা ও ঐতিহ্যের মেলবন্ধন ঘটেছে। এর নরম, ক্রিমি গঠন এবং সুস্বাদু স্বাদ প্রতিটি চামচে এনে দেয় তৃপ্তিদায়ক ও আরামদায়ক অভিজ্ঞতা। ঐতিহ্যবাহী স্বাদের অনুরাগীদের জন্য এটি একটি চমৎকার পছন্দ।",
-      "id": "Nikmati kelezatan Talbina tradisional yang terbuat dari jelai dengan resep istimewa yang memadukan kesederhanaan dan keaslian. Memiliki tekstur lembut dan creamy serta rasa yang lezat, memberikan pengalaman yang nikmat dan menghangatkan di setiap sendok. Pilihan tepat bagi pecinta cita rasa tradisional dan makanan yang terinspirasi dari warisan kuliner.\n\n\n"
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795606973599--.png",
@@ -623,14 +623,14 @@
     "category": "sweets",
     "contents": [],
     "sizeLabel": {
-      "ar": "150/300غرام ",
-      "en": "150 / 300 Grams",
-      "fr": "150 / 300 Grammes",
-      "tr": "150 / 300 Gram",
-      "ur": "150 / 300 گرام",
-      "ms": "150 / 300 Gram",
-      "bn": " ১৫০ / ৩০০ গ্রাম",
-      "id": "150 / 300 Gram"
+      "ar": "المقاس والسعر عند الطلب",
+      "en": "Size and price on request",
+      "fr": "Format et prix sur demande",
+      "tr": "Boyut ve fiyat talep üzerine",
+      "ur": "سائز اور قیمت درخواست پر",
+      "ms": "Saiz dan harga atas permintaan",
+      "bn": "আকার ও দাম অনুরোধে",
+      "id": "Ukuran dan harga sesuai permintaan"
     }
   },
   {
@@ -647,24 +647,24 @@
       "id": "Manisan Kurma"
     },
     "teaser": {
-      "ar": "التمرية الأصيلة بطعم لا يُقاوم.......مذاق فاخر في كل حبة",
-      "en": "Authentic Tamriyah with an Irresistible Taste... A Luxurious Flavour in Every Piece.",
-      "fr": "La Tamriyah authentique au goût irrésistible... Une saveur raffinée dans chaque pièce.",
-      "tr": "Vazgeçilmez Lezzetiyle Geleneksel Tamriyah... Her Lokmada Eşsiz Bir Lezzet.",
-      "ur": "اصلی تمریہ، ناقابلِ مزاحمت ذائقے کے ساتھ... ہر ٹکڑے میں شاہانہ ذائقہ۔",
-      "ms": "Tamriyah Asli dengan Rasa yang Menggoda... Kelezatan Mewah dalam Setiap Potongan.",
-      "bn": "অসাধারণ স্বাদের আসল তামরিয়াহ... প্রতিটি টুকরোতে বিলাসবহুল স্বাদ।",
-      "id": "Tamriyah Asli dengan Cita Rasa yang Menggugah Selera... Kelezatan Istimewa di Setiap Potongan."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "عيشوا مذاق الضيافة السعودية الأصيلة مع التمرية، حيث يلتقي جمال التقديم بحلاوة التمر في كل حبة!\n\nتتميز التمرية بمذاق التمر الطبيعي وحلاوته الغنية، مع لمسات من التزيين اللذيذ التي تجعل كل حبة قطعة فريدة تجمع بين الأصالة والفخامة",
-      "en": "Experience the authentic taste of Saudi hospitality with Tamriyah, where beautiful presentation meets the natural sweetness of dates in every piece!\n\nTamriyah is distinguished by the natural flavor and rich sweetness of dates, enhanced with delicious decorative touches that make every piece unique, combining tradition and elegance",
-      "fr": "Découvrez le goût authentique de l'hospitalité saoudienne avec la Tamriyah, où la beauté de la présentation rencontre la douceur des dattes dans chaque bouchée !\n\nLa Tamriyah se distingue par la saveur naturelle des dattes et leur douceur généreuse, sublimées par de délicieuses touches de décoration qui rendent chaque pièce unique, alliant authenticité et élégance.",
-      "tr": "Her lokmada güzel sunumun hurmanın doğal tatlılığıyla buluştuğu Tamriyah ile Suudi misafirperverliğinin otantik lezzetini keşfedin!\n\nTamriyah, hurmanın doğal aroması ve zengin tatlılığıyla öne çıkar. Lezzetli süsleme dokunuşları her parçayı gelenek ve zarafeti bir araya getiren eşsiz bir lezzete dönüştürür.",
-      "ur": "تمرية کے ساتھ سعودی مہمان نوازی کے مستند ذائقے سے لطف اندوز ہوں، جہاں ہر ٹکڑے میں خوبصورت پیشکش اور کھجور کی قدرتی مٹھاس یکجا ہوتی ہے!\n\nتمرية کھجور کے قدرتی ذائقے اور بھرپور مٹھاس سے ممتاز ہے، جسے مزیدار آرائشی انداز ایک منفرد شکل دیتے ہیں اور روایت و نفاست کو یکجا کرتے ہیں۔",
-      "ms": "Nikmati cita rasa asli keramahan Arab Saudi dengan Tamriyah, di mana persembahan yang menarik bertemu dengan kemanisan semula jadi kurma dalam setiap gigitan!\n\nTamriyah menampilkan rasa semula jadi kurma dan kemanisan yang kaya, dihiasi dengan sentuhan hiasan yang menarik, menjadikan setiap hidangan unik dengan gabungan tradisi dan keanggunan.",
-      "bn": "তামরিয়ার সঙ্গে সৌদি আতিথেয়তার আসল স্বাদ উপভোগ করুন, যেখানে প্রতিটি টুকরোতে সুন্দর পরিবেশনার সঙ্গে খেজুরের প্রাকৃতিক মিষ্টতা মিশে রয়েছে!\n\nতামরিয়া খেজুরের প্রাকৃতিক স্বাদ ও সমৃদ্ধ মিষ্টতার জন্য বিশেষ। সুস্বাদু সাজসজ্জার ছোঁয়া প্রতিটি টুকরোকে অনন্য করে তোলে, যেখানে ঐতিহ্য ও আভিজাত্যের সুন্দর সমন্বয় রয়েছে।",
-      "id": "Nikmati cita rasa asli keramahan Arab Saudi dengan Tamriyah, di mana keindahan penyajian berpadu dengan manis alami kurma dalam setiap gigitan!\n\nTamriyah memiliki cita rasa alami kurma dengan rasa manis yang kaya, dihiasi sentuhan dekorasi yang lezat sehingga setiap potongannya menjadi istimewa, memadukan keaslian tradisi dan keanggunan."
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795607644805--.jpg",
@@ -681,48 +681,48 @@
     "category": "sweets",
     "contents": [],
     "sizeLabel": {
-      "ar": "600 غرام ",
-      "en": "600 Grams",
-      "fr": "600 Grammes",
-      "tr": " 600 Gram",
-      "ur": " 600 گرام",
-      "ms": "600 Gram",
-      "bn": " ৬০০ গ্রাম",
-      "id": "600 Gram"
+      "ar": "المقاس والسعر عند الطلب",
+      "en": "Size and price on request",
+      "fr": "Format et prix sur demande",
+      "tr": "Boyut ve fiyat talep üzerine",
+      "ur": "سائز اور قیمت درخواست پر",
+      "ms": "Saiz dan harga atas permintaan",
+      "bn": "আকার ও দাম অনুরোধে",
+      "id": "Ukuran dan harga sesuai permintaan"
     }
   },
   {
     "id": "gift-mww51tmr",
     "slug": "zaatar-de-taiba",
     "name": {
-      "ar": "\t زعتر طيبة",
-      "en": "Taiba Zaatar",
-      "fr": "Zaatar de Taiba",
-      "tr": "\t Taiba Zahteri",
-      "ur": "\t طیبہ زعتر",
-      "ms": "Za'atar Taiba",
-      "bn": "তাইবা জাআতার",
-      "id": "\t Za'atar Taiba"
+      "ar": "\t زعتر",
+      "en": "Zaatar",
+      "fr": "Zaatar",
+      "tr": "\t Zahteri",
+      "ur": "\t زعتر",
+      "ms": "Za'atar",
+      "bn": "জাআতার",
+      "id": "\t Za'atar"
     },
     "teaser": {
-      "ar": "عبق الأعشاب وسحر النكهة....مذاق أصيل في كل رشة",
-      "en": "The Aroma of Herbs and the Magic of Flavour... An Authentic Taste in Every Sprinkle.",
-      "fr": "Le parfum des herbes et la magie des saveurs... Un goût authentique à chaque pincée.",
-      "tr": "Otların Aroması ve Lezzetin Büyüsü... Her Serpmede Otantik Bir Tat.",
-      "ur": "جڑی بوٹیوں کی خوشبو اور ذائقے کا جادو... ہر چھڑکاؤ میں مستند ذائقہ۔",
-      "ms": "Haruman Herba dan Keajaiban Rasa... Rasa Asli dalam Setiap Taburan.",
-      "bn": "ভেষজের সুবাস ও স্বাদের জাদু... প্রতিটি ছিটায় খাঁটি স্বাদ।",
-      "id": "Aroma Rempah dan Keajaiban Rasa... Cita Rasa Asli dalam Setiap Taburan."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "اكتشفوا المذاق الأصيل مع زعتر طيبة، واستمتعوا بنكهة شرقية مميزة تجمع بين عبق الأعشاب العطرية وغنى التوابل، لتضيف لمسة شهية ومميزة إلى أطباقكم اليومية",
-      "en": "Discover the authentic taste of Taiba Zaatar and enjoy a distinctive Middle Eastern flavor that combines the aroma of fragrant herbs with the richness of spices, adding a delicious and special touch to your everyday dishes.",
-      "fr": "Découvrez le goût authentique du Zaatar Taiba et savourez une délicieuse saveur orientale qui associe les arômes des herbes parfumées à la richesse des épices, pour apporter une touche savoureuse et unique à vos plats quotidiens.",
-      "tr": "Taiba Zaatar'ın otantik lezzetini keşfedin! Aromatik otların kokusunu baharatların zenginliğiyle buluşturan eşsiz Orta Doğu lezzetinin tadını çıkarın ve günlük yemeklerinize özel, lezzetli bir dokunuş katın.",
-      "ur": "طیبہ زعتر کے مستند ذائقے کو دریافت کریں اور ایک منفرد مشرقی ذائقے سے لطف اندوز ہوں، جو خوشبودار جڑی بوٹیوں کی مہک اور مصالحوں کی بھرپور خوشبو کو یکجا کرتا ہے، تاکہ آپ کے روزمرہ کے کھانوں میں ایک مزیدار اور خاص ذائقہ شامل ہو۔",
-      "ms": "Temui rasa asli Taiba Zaatar dan nikmati cita rasa Timur Tengah yang istimewa, menggabungkan aroma herba yang harum dengan kekayaan rempah-ratus untuk menambahkan sentuhan lazat dan istimewa pada hidangan harian anda.",
-      "bn": "তাইবা জাআতারের আসল স্বাদ আবিষ্কার করুন এবং উপভোগ করুন এক অনন্য মধ্যপ্রাচ্যের স্বাদ, যেখানে সুগন্ধি ভেষজের সুবাস ও মসলার সমৃদ্ধ স্বাদ একসঙ্গে মিশে আপনার প্রতিদিনের খাবারে যোগ করে বিশেষ ও সুস্বাদু স্বাদ।",
-      "id": "Temukan cita rasa autentik Taiba Zaatar dan nikmati kelezatan khas Timur Tengah yang memadukan aroma rempah-rempah herbal dengan kekayaan bumbu, untuk memberikan sentuhan istimewa dan lezat pada hidangan sehari-hari Anda."
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795612183656--.jpg",
@@ -752,24 +752,24 @@
       "id": "\t Maamoul Kurma dengan Kapulaga"
     },
     "teaser": {
-      "ar": "حلاوة التمر بأصالة الهيل في كل قطعة",
-      "en": "The Sweetness of Dates with the Authentic Flavour of Cardamom in Every Piece.",
-      "fr": " La douceur des dattes sublimée par l'authenticité de la cardamome dans chaque pièce.",
-      "tr": "Her Parçada Hurmanın Tatlılığı ve Kakulenin Otantik Lezzeti.",
-      "ur": "ہر ٹکڑے میں کھجور کی مٹھاس اور الائچی کا روایتی ذائقہ۔",
-      "ms": "Kemanisan Kurma dengan Keaslian Rasa Buah Pelaga dalam Setiap Potongan.",
-      "bn": "প্রতিটি টুকরোতে খেজুরের মিষ্টতা ও এলাচের আসল স্বাদ।",
-      "id": " Manisnya Kurma dengan Cita Rasa Kapulaga yang Autentik di Setiap Potongan.\n\n\n"
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "دلّلوا أنفسكم بمذاق المعمول بالعجوة والهيل، حيث تلتقي حلاوة التمر بأصالة الهيل في كل قطعة، لتعيشوا لحظات من المتعة والضيافة العربية الأصيلة",
-      "en": "Treat yourself to the delicious taste of Maamoul with Ajwa dates and cardamom, where the sweetness of dates meets the authentic aroma of cardamom in every piece, offering moments of pure pleasure and traditional Arabic hospitality.",
-      "fr": "Faites-vous plaisir avec le délicieux Maâmoul aux dattes Ajwa et à la cardamome, où la douceur des dattes rencontre l'arôme authentique de la cardamome dans chaque bouchée, pour vous offrir des moments de pur plaisir et de véritable hospitalité arabe.",
-      "tr": "Hurma tatlılığının kakulenin otantik aromasıyla buluştuğu, Acve hurmalı ve kakuleli Maamoul'un eşsiz lezzetinin tadını çıkarın. Her lokmada geleneksel Arap misafirperverliğini ve keyif dolu anları yaşayın.",
-      "ur": "عجوہ کھجور اور الائچی والے معمول کے مزیدار ذائقے سے لطف اندوز ہوں، جہاں کھجور کی مٹھاس اور الائچی کی مستند خوشبو ہر ٹکڑے میں یکجا ہوتی ہے، تاکہ آپ روایتی عرب مہمان نوازی اور لطف کے خوبصورت لمحات کا تجربہ کر سکیں",
-      "ms": "Manjakan diri anda dengan keenakan Maamoul berinti kurma Ajwa dan buah pelaga, di mana kemanisan kurma bertemu dengan aroma asli buah pelaga dalam setiap gigitan, memberikan anda detik penuh kenikmatan dan keramahan tradisional Arab.",
-      "bn": "আজওয়া খেজুর ও এলাচ দিয়ে তৈরি মামুলের সুস্বাদু স্বাদ উপভোগ করুন। প্রতিটি টুকরোতে খেজুরের মিষ্টতা ও এলাচের আসল সুগন্ধ একসঙ্গে মিশে আপনাকে দেবে আনন্দ এবং ঐতিহ্যবাহী আরব আতিথেয়তার এক অনন্য অভিজ্ঞতা।",
-      "id": "Manjakan diri Anda dengan kelezatan Maamoul isi kurma Ajwa dan kapulaga, perpaduan manisnya kurma dengan aroma autentik kapulaga dalam setiap gigitan, menghadirkan momen penuh kenikmatan dan keramahan tradisional Arab."
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795612640314--.webp"
@@ -798,24 +798,24 @@
       "id": "Maamoul Kurma Ajwa dengan Habbatussauda"
     },
     "teaser": {
-      "ar": "حلاوة العجوة وسحر حبة البركة.....مذاق أصيل في كل قطعة",
-      "en": "The Sweetness of Ajwa Dates and the Magic of Black Seed... An Authentic Taste in Every Piece.",
-      "fr": "La douceur des dattes Ajwa et la magie de la nigelle... Une saveur authentique dans chaque pièce.",
-      "tr": "Acve Hurmasının Tatlılığı ve Çörek Otunun Büyüsü... Her Parçada Otantik Bir Lezzet.",
-      "ur": "عجوہ کھجور کی مٹھاس اور کلونجی کا جادو... ہر ٹکڑے میں مستند ذائقہ۔",
-      "ms": "Kemanisan Kurma Ajwa dan Keistimewaan Habbatussauda... Rasa Asli dalam Setiap Potongan.",
-      "bn": "আজওয়া খেজুরের মিষ্টতা ও কালোজিরার জাদু... প্রতিটি টুকরোতে খাঁটি স্বাদ।",
-      "id": "Manisnya Kurma Ajwa dan Keistimewaan Jintan Hitam... Cita Rasa Asli di Setiap Potongan.\n\n"
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "دلّلوا أنفسكم بمذاق المعمول بالعجوة وحبة البركة، حيث تلتقي حلاوة التمر الغنية مع نكهة حبة البركة المميزة في كل قطعة، لتستمتعوا بتجربة شهية تجمع بين الأصالة والتميز، وتضفي على لحظاتكم لمسة من الضيافة العربية الأصيلة",
-      "en": "Treat yourself to the delicious taste of Maamoul with Ajwa dates and black seeds, where the rich sweetness of dates meets the distinctive flavor of black seeds in every piece, offering a delightful experience that combines tradition and uniqueness, while adding a touch of authentic Arabic hospitality to your special moments.",
-      "fr": "Faites-vous plaisir avec le délicieux Maâmoul aux dattes Ajwa et aux graines de nigelle, où la douceur généreuse des dattes rencontre la saveur unique des graines de nigelle dans chaque bouchée. Une expérience gourmande qui allie authenticité et raffinement, tout en apportant une touche de l'hospitalité arabe traditionnelle à vos moments précieux.",
-      "tr": "Acve hurması ve çörek otlu Maamoul'un eşsiz lezzetiyle kendinizi şımartın. Her lokmada hurmanın zengin tatlılığı, çörek otunun kendine özgü aromasıyla buluşarak gelenek ve özgünlüğü bir araya getiren lezzetli bir deneyim sunar ve özel anlarınıza otantik Arap misafirperverliğinden bir dokunuş katar",
-      "ur": "عجوہ کھجور اور کلونجی والے معمول کے مزیدار ذائقے سے لطف اندوز ہوں، جہاں کھجور کی بھرپور مٹھاس اور کلونجی کا منفرد ذائقہ ہر ٹکڑے میں یکجا ہوتا ہے۔ یہ ایک لذیذ تجربہ ہے جو روایت اور انفرادیت کو ملاتا ہے اور آپ کے خاص لمحات میں مستند عرب مہمان نوازی کا رنگ بھرتا ہے۔",
-      "ms": "Manjakan diri anda dengan keenakan Maamoul berinti kurma Ajwa dan habbatus sauda. Kemanisan kurma yang kaya berpadu dengan rasa unik habbatus sauda dalam setiap gigitan, memberikan pengalaman lazat yang menggabungkan tradisi dan keistimewaan serta menambahkan sentuhan keramahan Arab yang asli pada saat-saat istimewa anda.",
-      "bn": "আজওয়া খেজুর ও কালোজিরা দিয়ে তৈরি মামুলের সুস্বাদু স্বাদ উপভোগ করুন। প্রতিটি টুকরোতে খেজুরের সমৃদ্ধ মিষ্টতা ও কালোজিরার স্বতন্ত্র স্বাদ একসঙ্গে মিশে ঐতিহ্য ও অনন্যতার এক মনোরম অভিজ্ঞতা দেয় এবং আপনার বিশেষ মুহূর্তে যোগ করে খাঁটি আরব আতিথেয়তার ছোঁয়া।",
-      "id": "Manjakan diri Anda dengan kelezatan Maamoul isi kurma Ajwa dan jintan hitam, perpaduan rasa manis kurma yang kaya dengan cita rasa khas jintan hitam di setiap potongannya. Pengalaman lezat yang memadukan tradisi dan keunikan, sekaligus menghadirkan sentuhan keramahan Arab yang autentik dalam momen istimewa Anda.\n"
+      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
+      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
+      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
+      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
+      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
+      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
+      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
+      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
     },
     "images": [
       "/media/uploads/1795613065677--500-.webp",
@@ -845,14 +845,14 @@
       "id": "Maamoul Kurma Ajwa dengan Millet"
     },
     "teaser": {
-      "ar": "دلّلوا أنفسكم بمذاق المعمول بالعجوة والدخن، حيث تلتقي حلاوة التمر الغنية مع المذاق المميز للدخن في كل قطعة، لتستمتعوا بتجربة شهية تجمع بين الأصالة والتقاليد، وتضفي على لحظاتكم لمسة من الضيافة العربية الأصيلة",
-      "en": "Treat yourself to the delicious taste of Maamoul with Ajwa dates and millet, where the rich sweetness of dates meets the distinctive flavor of millet in every piece. Enjoy a delightful experience that combines authenticity and tradition, bringing a touch of genuine Arabic hospitality to your special moments.",
-      "fr": "Faites-vous plaisir avec le délicieux Maâmoul aux dattes Ajwa et au millet, où la douceur généreuse des dattes rencontre la saveur particulière du millet dans chaque bouchée. Savourez une expérience gourmande qui allie authenticité et tradition, en apportant une touche de véritable hospitalité arabe à vos moments précieux.",
-      "tr": "Acve hurmalı ve darılı Maamoul'un eşsiz lezzetiyle kendinizi şımartın. Her lokmada hurmanın zengin tatlılığı, darının kendine özgü lezzetiyle buluşur. Gelenek ve özgünlüğü bir araya getiren bu lezzetli deneyim, özel anlarınıza otantik Arap misafirperverliğinden bir dokunuş katar.",
-      "ur": "عجوہ کھجور اور باجرے والے معمول کے مزیدار ذائقے سے لطف اندوز ہوں، جہاں کھجور کی بھرپور مٹھاس ہر ٹکڑے میں باجرے کے منفرد ذائقے سے ملتی ہے۔ ایک ایسا لذیذ تجربہ جو اصالت اور روایت کو یکجا کرتا ہے اور آپ کے خاص لمحات میں حقیقی عرب مہمان نوازی کا رنگ بھرتا ہے۔",
-      "ms": "Manjakan diri anda dengan keenakan Maamoul berinti kurma Ajwa dan millet. Kemanisan kurma yang kaya berpadu dengan rasa millet yang tersendiri dalam setiap gigitan. Nikmati pengalaman lazat yang menggabungkan keaslian dan tradisi serta memberikan sentuhan keramahan Arab yang tulen pada saat-saat istimewa anda.",
-      "bn": "আজওয়া খেজুর ও বাজরা দিয়ে তৈরি মামুলের সুস্বাদু স্বাদ উপভোগ করুন। প্রতিটি টুকরোতে খেজুরের সমৃদ্ধ মিষ্টতা ও বাজরার স্বতন্ত্র স্বাদ একসঙ্গে মিশে যায়। এই মনোরম অভিজ্ঞতা ঐতিহ্য ও আভিজাত্যের সমন্বয়ে আপনার বিশেষ মুহূর্তে খাঁটি আরব আতিথেয়তার ছোঁয়া এনে দেয়।",
-      "id": "Manjakan diri Anda dengan kelezatan Maamoul isi kurma Ajwa dan millet. Manisnya kurma yang kaya berpadu dengan cita rasa khas millet di setiap potongannya. Nikmati pengalaman lezat yang memadukan keaslian dan tradisi, serta menghadirkan sentuhan keramahan Arab yang autentik dalam momen istimewa Anda."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "images": [
       "/media/uploads/1795613554741--1.webp",
@@ -872,24 +872,24 @@
     "id": "gift-mww6205n",
     "slug": "cafe-dore-de-bisha",
     "name": {
-      "ar": "قهوة بيشة الذهبية",
-      "en": "\t Golden Bisha Coffee",
-      "fr": "\t Café doré de Bisha",
-      "tr": "\t Altın Bisha Kahvesi",
-      "ur": "بیشہ کی سنہری کافی",
-      "ms": "Kopi Emas Bisha",
-      "bn": "গোল্ডেন বিশা কফি",
-      "id": "\t Kopi Emas Bisha"
+      "ar": "قهوة",
+      "en": "\t Coffee",
+      "fr": "\t Café",
+      "tr": "\t Kahve",
+      "ur": "قہوہ",
+      "ms": "Kopi",
+      "bn": "কফি",
+      "id": "\t Kopi"
     },
     "teaser": {
-      "ar": "عيشوا تجربة القهوة السعودية الأصيلة مع قهوة بيشة الذهبية، واجعلوا من كل فنجان حكاية تجمع بين الكرم والأصالة وفخامة المذاق. تتميز بنكهتها الغنية ورائحتها العطرية المميزة، لتكون الخيار المثالي للتقديم في جلسات الضيافة والمناسبات، ومشاركة أجمل اللحظات مع الأهل والأحباب",
-      "en": "Experience the authentic taste of Saudi coffee with Golden Bisha Coffee, and let every cup tell a story of generosity, tradition, and exceptional flavor. It is distinguished by its rich taste and delightful aroma, making it the perfect choice for serving during hospitality gatherings and special occasions, and for sharing beautiful moments with family and loved ones.",
-      "fr": "Vivez une expérience authentique du café saoudien avec le Café Doré de Bisha, et faites de chaque tasse une histoire de générosité, de tradition et de saveurs raffinées. Il se distingue par son goût riche et son arôme envoûtant, ce qui en fait le choix idéal pour accompagner vos moments de convivialité, vos réceptions et vos occasions spéciales, à partager en famille et entre proches.",
-      "tr": "Golden Bisha Kahvesi ile Suudi kahvesinin otantik lezzetini keşfedin. Her fincanıyla cömertliği, geleneği ve eşsiz lezzeti yansıtan özel bir deneyim yaşayın. Zengin aroması ve hoş kokusuyla misafir ağırlamalarında, özel davetlerde ve sevdiklerinizle paylaşacağınız güzel anlarda ideal bir seçimdir",
-      "ur": "گولڈن بیشہ کافی کے ساتھ سعودی کافی کے مستند ذائقے کا تجربہ کریں۔ ہر کپ سخاوت، روایت اور بہترین ذائقے کی ایک خوبصورت داستان بیان کرتا ہے۔ اپنی بھرپور خوشبو اور منفرد ذائقے کی وجہ سے یہ مہمان نوازی کی محفلوں، خاص تقریبات اور اہلِ خانہ و عزیزوں کے ساتھ خوشگوار لمحات بانٹنے کے لیے بہترین انتخاب ہے۔",
-      "ms": "Nikmati pengalaman kopi Saudi yang asli bersama Kopi Emas Bisha, dan biarkan setiap cawan menceritakan kisah kemurahan hati, tradisi dan cita rasa yang istimewa. Dengan rasa yang kaya serta aroma yang memikat, kopi ini merupakan pilihan sempurna untuk majlis keramahtamahan, acara istimewa dan saat-saat indah bersama keluarga serta insan tersayang.",
-      "bn": "গোল্ডেন বিশা কফির সঙ্গে সৌদি কফির আসল স্বাদ উপভোগ করুন। প্রতিটি কাপ যেন উদারতা, ঐতিহ্য এবং অসাধারণ স্বাদের এক গল্প বলে। এর সমৃদ্ধ স্বাদ ও মনোমুগ্ধকর সুবাস এটিকে অতিথি আপ্যায়ন, বিশেষ অনুষ্ঠান এবং পরিবার ও প্রিয়জনদের সঙ্গে সুন্দর মুহূর্ত ভাগ করে নেওয়ার জন্য আদর্শ করে তোলে।",
-      "id": "Nikmati pengalaman kopi Saudi yang autentik bersama Kopi Emas Bisha, dan biarkan setiap cangkir menghadirkan kisah keramahan, tradisi, dan cita rasa istimewa. Dengan rasa yang kaya dan aroma yang menggugah selera, kopi ini menjadi pilihan sempurna untuk acara jamuan, perayaan khusus, serta berbagi momen indah bersama keluarga dan orang-orang tercinta."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "images": [
       "/media/uploads/1795613792109--500.jpg",
@@ -909,24 +909,24 @@
     "id": "gift-mww6my3l",
     "slug": "huile-d-olive-tunisienne",
     "name": {
-      "ar": "\t زيت زيتون تونسي",
-      "en": "Tunisian Olive Oil",
-      "fr": "\t Huile d'olive tunisienne",
-      "tr": "Tunus Zeytinyağı",
-      "ur": "تیونس کا زیتون کا تیل",
-      "ms": "\t Minyak Zaitun Tunisia",
-      "bn": "\t তিউনিসিয়ার জলপাই তেল",
-      "id": "Minyak Zaitun Tunisia"
+      "ar": "\t زيت زيتون",
+      "en": "Olive oil",
+      "fr": "\t Huile d'olive",
+      "tr": "Zeytinyağı",
+      "ur": "زیتون کا تیل",
+      "ms": "\t Minyak Zaitun",
+      "bn": "\t জলপাই তেল",
+      "id": "Minyak Zaitun"
     },
     "teaser": {
-      "ar": "اكتشفوا أصالة زيت الزيتون التونسي، واستمتعوا بمذاق طبيعي مميز يعكس عراقة التراث التونسي وجودة منتجاته. يتميز بنكهته الغنية ورائحته العطرية التي تضفي لمسة خاصة على مختلف أطباقكم",
-      "en": "Discover the authenticity of Tunisian olive oil and enjoy its distinctive natural taste, reflecting the richness of Tunisia's heritage and the quality of its products. It is distinguished by its rich flavor and aromatic fragrance, adding a special touch to all your dishes.",
-      "fr": "Découvrez l'authenticité de l'huile d'olive tunisienne et savourez son goût naturel unique, reflet de la richesse du patrimoine tunisien et de la qualité de ses produits. Elle se distingue par sa saveur riche et son arôme parfumé, qui apportent une touche particulière à tous vos plats.",
-      "tr": "Découvrez l'authenticité de l'huile d'olive tunisienne et savourez son goût naturel unique, reflet de la richesse du patrimoine tunisien et de la qualité de ses produits. Elle se distingue par sa saveur riche et son arôme parfumé, qui apportent une touche particulière à tous vos plats.",
-      "ur": "تیونس کے زیتون کے تیل کی اصلیت دریافت کریں اور اس کے منفرد قدرتی ذائقے سے لطف اندوز ہوں، جو تیونس کی قدیم روایات اور مصنوعات کے معیار کی عکاسی کرتا ہے۔ یہ اپنے بھرپور ذائقے اور خوشبودار مہک کی وجہ سے آپ کے مختلف کھانوں میں ایک خاص رنگ بھرتا ہے۔",
-      "ms": "Temui keaslian minyak zaitun Tunisia dan nikmati rasa semula jadinya yang istimewa, mencerminkan kekayaan warisan Tunisia serta kualiti produknya. Ia mempunyai rasa yang kaya dan aroma yang harum, memberikan sentuhan istimewa kepada pelbagai hidangan anda.",
-      "bn": "তিউনিসিয়ার অলিভ অয়েলের আসল স্বাদ আবিষ্কার করুন এবং এর অনন্য প্রাকৃতিক স্বাদ উপভোগ করুন, যা তিউনিসিয়ার সমৃদ্ধ ঐতিহ্য ও পণ্যের গুণমানকে তুলে ধরে। এর সমৃদ্ধ স্বাদ ও সুগন্ধ আপনার প্রতিটি খাবারে যোগ করে এক বিশেষ ছোঁয়া।",
-      "id": "Temukan keaslian minyak zaitun Tunisia dan nikmati cita rasa alaminya yang istimewa, mencerminkan kekayaan warisan Tunisia serta kualitas produknya. Minyak ini memiliki rasa yang kaya dan aroma harum yang memberikan sentuhan istimewa pada berbagai hidangan Anda."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "images": [
       "/media/uploads/1795614766258--3.jpg",
@@ -957,14 +957,14 @@
       "id": "\t Kurma Sagai"
     },
     "teaser": {
-      "ar": "استمتعوا بحلاوة تمر الصقعي، واجعلوه رفيق لحظاتكم الجميلة مع القهوة العربية، ولمسة أصيلة تضفي على موائدكم أجواء الضيافة السعودية",
-      "en": "Enjoy the natural sweetness of Sagai dates and make them the perfect companion to your special moments with Arabic coffee, adding an authentic touch of Saudi hospitality to your table.",
-      "fr": "Savourez la douceur naturelle des dattes Sagai et faites-en les compagnes idéales de vos beaux moments autour d'un café arabe, en apportant une touche authentique de l'hospitalité saoudienne à votre table.",
-      "tr": "Sagai hurmasının doğal tatlılığının tadını çıkarın. Arap kahvesi eşliğinde güzel anlarınıza eşlik etsin ve sofralarınıza Suudi misafirperverliğinin otantik dokunuşunu katsın.\n\n",
-      "ur": "صقعی کھجور کی قدرتی مٹھاس سے لطف اندوز ہوں اور اسے عربی کافی کے ساتھ اپنے خوبصورت لمحات کا بہترین ساتھی بنائیں، جو آپ کی میز پر سعودی مہمان نوازی کا مستند رنگ بھرے۔",
-      "ms": "Nikmati kemanisan semula jadi kurma Sagai dan jadikannya teman sempurna untuk saat-saat indah bersama kopi Arab, sambil menambahkan sentuhan asli keramahan Saudi di meja hidangan anda.",
-      "bn": "সাগাই খেজুরের প্রাকৃতিক মিষ্টতা উপভোগ করুন এবং আরবি কফির সঙ্গে আপনার সুন্দর মুহূর্তগুলোর সঙ্গী করে তুলুন। এটি আপনার খাবার টেবিলে সৌদি আতিথেয়তার এক অনন্য ছোঁয়া যোগ করবে।",
-      "id": "Nikmati manis alami kurma Sagai dan jadikan sebagai teman sempurna untuk momen-momen indah bersama kopi Arab, sekaligus menghadirkan sentuhan autentik keramahan Saudi di meja Anda."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "images": [
       "/media/uploads/1795615670867--200-.jpg",
@@ -995,14 +995,14 @@
       "id": "\t Kurma Sagai dengan Kacang Almond"
     },
     "teaser": {
-      "ar": "استمتعوا بتجربة مذاق فريدة في كل حبة، واجعلوا صقعي باللوز خياركم المثالي للضيافة وتقديمه مع القهوة العربية، ومشاركة أجمل اللحظات مع الأهل والأحباب",
-      "en": "Enjoy a unique taste experience in every piece, and make Sagai Dates with Almonds your perfect choice for hospitality, serving alongside Arabic coffee, and sharing beautiful moments with family and loved ones.",
-      "fr": "Savourez une expérience gustative unique à chaque bouchée et faites des dattes Sagai aux amandes votre choix idéal pour vos réceptions, à déguster avec un café arabe et à partager lors de beaux moments en famille et entre proches.",
-      "tr": "Her lokmada eşsiz bir lezzet deneyiminin tadını çıkarın. Bademli Sagai hurmasını misafirlerinize ikram etmek, Arap kahvesinin yanında sunmak ve ailenizle sevdiklerinizle güzel anlar paylaşmak için tercih edin.",
-      "ur": "ہر کھجور میں منفرد ذائقے کا لطف اٹھائیں۔ بادام والی صقعی کھجور کو مہمان نوازی کے لیے، عربی کافی کے ساتھ پیش کرنے اور اہلِ خانہ و عزیزوں کے ساتھ خوبصورت لمحات بانٹنے کے لیے بہترین انتخاب بنائیں۔",
-      "ms": "Nikmati pengalaman rasa yang unik dalam setiap gigitan. Jadikan Kurma Sagai dengan Badam pilihan ideal untuk majlis keramahtamahan, dihidangkan bersama kopi Arab serta dinikmati ketika berkongsi saat-saat indah bersama keluarga dan insan tersayang.",
-      "bn": "প্রতিটি টুকরোতে উপভোগ করুন অনন্য স্বাদের অভিজ্ঞতা। বাদামসহ সাগাই খেজুরকে অতিথি আপ্যায়ন, আরবি কফির সঙ্গে পরিবেশন এবং পরিবার ও প্রিয়জনদের সঙ্গে সুন্দর মুহূর্ত ভাগ করে নেওয়ার আদর্শ পছন্দ করে তুলুন।",
-      "id": "Nikmati pengalaman rasa yang unik di setiap gigitan. Jadikan Kurma Sagai dengan Kacang Almond sebagai pilihan sempurna untuk jamuan, disajikan bersama kopi Arab, serta dinikmati saat berbagi momen indah bersama keluarga dan orang-orang tercinta."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "images": [
       "/media/uploads/1795616147545--.jpg"
@@ -1031,14 +1031,14 @@
       "id": "\t Kurma Barni Isi Kacang Almond"
     },
     "teaser": {
-      "ar": "اكتشفوا المذاق الفاخر لتمر البرني المكبوس باللوز، حيث تلتقي حلاوة التمر الطبيعية مع القرمشة اللذيذة للوز في مزيج شهي يجمع بين الأصالة والتميز.",
-      "en": "Discover the luxurious taste of Barni dates stuffed with almonds, where the natural sweetness of dates meets the delicious crunch of almonds in a delightful blend of tradition and excellence.",
-      "fr": "Découvrez la saveur raffinée des dattes Barni fourrées aux amandes, où la douceur naturelle des dattes rencontre le délicieux croquant des amandes dans un mélange gourmand alliant authenticité et raffinement.",
-      "tr": "Badem dolgulu Barni hurmasının eşsiz lezzetini keşfedin. Hurmanın doğal tatlılığı, bademin enfes çıtırlığıyla buluşarak gelenek ve zarafeti bir araya getiren lezzetli bir uyum sunar.",
-      "ur": "بادام سے بھری برنی کھجور کے شاندار ذائقے کو دریافت کریں، جہاں کھجور کی قدرتی مٹھاس بادام کی مزیدار کرنچ کے ساتھ مل کر روایت اور نفاست کا حسین امتزاج پیش کرتی ہے",
-      "ms": "Temui keenakan Kurma Barni Berinti Badam, yang menggabungkan kemanisan semula jadi kurma dengan kerangupan badam yang lazat dalam gabungan istimewa yang menyatukan keaslian dan keistimewaan.",
-      "bn": "বাদাম ভরা বারনি খেজুরের অসাধারণ স্বাদ আবিষ্কার করুন, যেখানে খেজুরের প্রাকৃতিক মিষ্টতা ও বাদামের মচমচে স্বাদ একসঙ্গে মিশে ঐতিহ্য ও আভিজাত্যের এক মনোরম সমন্বয় তৈরি করে।",
-      "id": "Temukan kelezatan Kurma Barni isi kacang almond, perpaduan manis alami kurma dengan renyahnya kacang almond dalam kombinasi istimewa yang memadukan keaslian dan keunggulan."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "images": [
       "/media/uploads/1795616873366-whatsapp-image-2026-11-03-at-12.31.49-1-.jpeg"
@@ -1067,14 +1067,14 @@
       "id": "Tamriya dengan Aneka Kacang"
     },
     "teaser": {
-      "ar": "استمتعوا بالمذاق الشهي للتمرية بالمكسرات، حيث يلتقي التمر الطري المحشو بالطحينة الغنية مع تشكيلة لذيذة من المكسرات المقرمشة التي تزيّن سطحها الخارجي، لتقدم لكم مزيجًا رائعًا يجمع بين حلاوة التمر ونعومة الطحينة وقرمشة المكسرات",
-      "en": "Enjoy the delicious taste of Nut-Filled Tamriya, where soft dates stuffed with rich tahini meet a delightful selection of crunchy nuts decorating the outside, creating a wonderful blend of natural date sweetness, smooth tahini, and the irresistible crunch of nuts.",
-      "fr": "Savourez la délicieuse Tamriya aux fruits secs, composée de dattes moelleuses fourrées à la tahini onctueuse et garnies à l'extérieur d'un délicieux assortiment de fruits secs croquants. Une combinaison gourmande qui marie parfaitement la douceur des dattes, l'onctuosité du tahini et le croquant des fruits secs.",
-      "tr": "Lezzetli kuruyemişli Tamriya'nın tadını çıkarın. İçinde tahinle doldurulmuş yumuşak hurmalar, dışında ise çıtır çıtır kuruyemiş çeşitleri bulunur. Hurmanın doğal tatlılığını, tahinin yumuşak dokusunu ve kuruyemişlerin çıtırlığını bir araya getiren eşsiz bir lezzet sunar.",
-      "ur": "مزیدار مکسڈ نٹس تمریہ کے ذائقے سے لطف اندوز ہوں، جس میں نرم کھجوریں مزیدار طحینی سے بھری ہوتی ہیں اور باہر سے مختلف خستہ میوہ جات سے سجائی جاتی ہیں۔ یہ کھجور کی قدرتی مٹھاس، طحینی کی نرمی اور میوہ جات کی کرکراھٹ کا بہترین امتزاج ہے۔",
-      "ms": "Nikmati keenakan Tamriya dengan aneka kekacang, yang terdiri daripada kurma lembut berinti tahini yang kaya, dihiasi dengan pelbagai jenis kekacang rangup di bahagian luar. Gabungan sempurna antara kemanisan kurma, kelembutan tahini dan kerangupan kekacang.",
-      "bn": "বাদামযুক্ত সুস্বাদু তামরিয়ার স্বাদ উপভোগ করুন। নরম খেজুরের ভেতরে রয়েছে সমৃদ্ধ তাহিনির পুর এবং বাইরের অংশে সাজানো রয়েছে বিভিন্ন ধরনের মচমচে বাদাম। খেজুরের প্রাকৃতিক মিষ্টতা, তাহিনির কোমলতা এবং বাদামের মচমচে স্বাদের এক অসাধারণ সমন্বয়।",
-      "id": "Nikmati kelezatan Tamriya dengan aneka kacang, berupa kurma lembut yang diisi dengan tahini kaya rasa dan dihiasi berbagai macam kacang renyah di bagian luarnya. Perpaduan sempurna antara manis alami kurma, kelembutan tahini, dan kerenyahan kacang dalam setiap gigitan."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "images": [
       "/media/uploads/1795617251247--.webp"

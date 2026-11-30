@@ -4,14 +4,14 @@
     "number": "01",
     "nameSearch": "medjool mejhoul majhoul مجدول",
     "title": {
-      "ar": "مجدول — ملكة التمور",
-      "en": "Medjool — the Queen of dates",
-      "fr": "Medjool — la Reine des dattes"
+      "ar": "مجدول — تمرة كبيرة الحجم",
+      "en": "Medjool — a large date",
+      "fr": "Medjool — une datte de grande taille"
     },
     "caption": {
-      "ar": "مجدول — لحم عنبري، عيار ملكي",
-      "en": "Medjool — amber flesh, royal calibre",
-      "fr": "Medjool — chair ambrée, calibre royal"
+      "ar": "مجدول — لحم عنبري، حجم كبير",
+      "en": "Medjool — amber flesh, large size",
+      "fr": "Medjool — chair ambrée, grand format"
     },
     "origin": {
       "ar": "المغرب · أمريكا · تونس",
@@ -32,8 +32,8 @@
         },
         "text": {
           "ar": "— زراعة محدودة في تافيلالت (المغرب).",
-          "en": "— confidential cultivation in Tafilalt (Morocco).",
-          "fr": "— culture confidentielle au Tafilalet (Maroc)."
+          "en": "— limited cultivation in Tafilalt (Morocco).",
+          "fr": "— culture limitée au Tafilalet (Maroc)."
         }
       },
       {
@@ -55,17 +55,17 @@
           "fr": "1930–60"
         },
         "text": {
-          "ar": "— ازدهار في كاليفورنيا؛ اليوم «ملكة التمور» والأولى عالميًا في تصنيف TasteAtlas (المغرب).",
-          "en": "— boom in California/Arizona; today the world's \"queen\", ranked #1 organic date by TasteAtlas (Morocco).",
-          "fr": "— essor en Californie/Arizona ; aujourd'hui « reine » mondiale, classée n°1 des dattes bio par TasteAtlas (Maroc)."
+          "ar": "— انتشار في كاليفورنيا وأريزونا.",
+          "en": "— spread to California and Arizona.",
+          "fr": "— diffusion en Californie et en Arizona."
         }
       }
     ],
     "strengths": [
       {
-        "ar": "عيار عملاق: 15–25 جم للتمرة، 3–4 سم.",
-        "en": "Giant calibre: 15–25 g per fruit, 3–4 cm.",
-        "fr": "Calibre géant : 15–25 g par fruit, 3–4 cm."
+        "ar": "حجم التمرة غير مؤكد؛ اسألونا عن المقاس المتوفر.",
+        "en": "Fruit size is not confirmed; ask us about the available size.",
+        "fr": "La taille du fruit n'est pas confirmée ; renseignez-vous sur le format disponible."
       },
       {
         "ar": "لحم سميك طري ذائب.",
@@ -78,9 +78,9 @@
         "fr": "Peau fine, brillante, peu ridée."
       },
       {
-        "ar": "ممتازة للحشو والمخبوزات.",
-        "en": "Excellent for baking and stuffing.",
-        "fr": "Excellente tenue en pâtisserie et farcie."
+        "ar": "تُستخدم في الحشو والمخبوزات.",
+        "en": "Used for baking and stuffing.",
+        "fr": "Utilisée en pâtisserie et farcie."
       }
     ],
     "taste": {
@@ -133,12 +133,12 @@
       },
       {
         "label": {
-          "ar": "المؤشر الغلايسيمي",
-          "en": "Glycaemic index"
+          "ar": "معلومات إضافية",
+          "en": "Additional information"
         },
         "value": {
-          "ar": "≈ 55 (متوسط)",
-          "en": "≈ 55 (moderate)"
+          "ar": "قيد التحقق",
+          "en": "To be confirmed"
         }
       }
     ],
@@ -153,17 +153,17 @@
       },
       {
         "label": {
-          "ar": "📰 TasteAtlas — التصنيف",
-          "en": "📰 TasteAtlas — ranking",
-          "fr": "📰 TasteAtlas — classement"
+          "ar": "📰 TasteAtlas — الأصناف",
+          "en": "📰 TasteAtlas — cultivars",
+          "fr": "📰 TasteAtlas — variétés"
         },
         "href": "https://www.tasteatlas.com/best-rated-dates-in-the-world"
       },
       {
         "label": {
-          "ar": "📹 فيديوهات — حصاد المجدول",
-          "en": "📹 Videos — Medjool harvest",
-          "fr": "📹 Vidéos — récolte Medjool"
+          "ar": "📹 فيديوهات — المجدول",
+          "en": "📹 Videos — Medjool",
+          "fr": "📹 Vidéos — Medjool"
         },
         "href": "https://www.youtube.com/results?search_query=medjool+dates+harvest+documentary"
       }
@@ -238,38 +238,38 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— الصنف الأول تصديرًا في العالم؛ رمز واحات الجريد (تونس) والزيبان.",
-          "en": "— world's #1 exported cultivar; de-facto PGI of the Jerid (Tunisia) and Zibans oases.",
-          "fr": "— 1ᵉʳ cultivar exporté au monde ; IGP de fait des oasis du Jérid (Tunisie) et du Zibans."
+          "ar": "— صنف معروف في واحات الجريد (تونس) والزيبان.",
+          "en": "— a cultivar known in the Jerid (Tunisia) and Zibans oases.",
+          "fr": "— un cultivar connu dans les oasis du Jérid (Tunisie) et du Zibans."
         }
       }
     ],
     "strengths": [
       {
-        "ar": "لحم نصف صلب مثالي للطبخ.",
-        "en": "Semi-firm flesh, ideal for cooking.",
-        "fr": "Chair semi-ferme idéale en cuisine."
+        "ar": "لحم نصف صلب يُستخدم في الطبخ.",
+        "en": "Semi-firm flesh, used in cooking.",
+        "fr": "Chair semi-ferme utilisée en cuisine."
       },
       {
-        "ar": "شفافية عنبرية مميزة.",
-        "en": "Signature amber translucency.",
-        "fr": "Translucidité ambrée signature."
+        "ar": "شفافية عنبرية.",
+        "en": "Amber translucency.",
+        "fr": "Translucidité ambrée."
       },
       {
-        "ar": "حفظ استثنائي على العرجون.",
-        "en": "Outstanding shelf life on the branch.",
-        "fr": "Conservation exceptionnelle en branche."
+        "ar": "يُحفظ على العرجون.",
+        "en": "Kept on the branch.",
+        "fr": "Se conserve en branche."
       },
       {
-        "ar": "إنتاجية وثبات لافتان.",
-        "en": "Remarkable yield and consistency.",
-        "fr": "Rendement et régularité remarquables."
+        "ar": "إنتاجية وثبات.",
+        "en": "Yield and consistency.",
+        "fr": "Rendement et régularité."
       }
     ],
     "taste": {
-      "ar": "عسل رقيق وشمع عسل وبندق طري؛ حلاوة أنيقة غير مُثقِلة. مثالية محشوة وفي الطواجن والحلويات.",
-      "en": "Fine honey, beeswax and fresh hazelnut; elegant, never cloying sweetness. Perfect stuffed, in tagines and pastries.",
-      "fr": "Miel fin, cire d'abeille et noisette fraîche ; sucrosité élégante, jamais écœurante. Parfaite en dattes fourrées, tajines et pâtisseries."
+      "ar": "عسل رقيق وشمع عسل وبندق طري؛ حلاوة أنيقة غير مُثقِلة. تُؤكل محشوة وفي الطواجن والحلويات.",
+      "en": "Fine honey, beeswax and fresh hazelnut; elegant, never cloying sweetness. Eaten stuffed, in tagines and pastries.",
+      "fr": "Miel fin, cire d'abeille et noisette fraîche ; sucrosité élégante, jamais écœurante. Se mange fourrée, en tajines et pâtisseries."
     },
     "region": "maghreb",
     "texture": "semi-soft",
@@ -290,8 +290,8 @@
           "en": "Fibre"
         },
         "value": {
-          "ar": "8 جم (32%)",
-          "en": "8 g (32% DV)"
+          "ar": "8 جم",
+          "en": "8 g"
         }
       },
       {
@@ -320,8 +320,8 @@
           "en": "Vitamins"
         },
         "value": {
-          "ar": "مجموعة ب الكاملة",
-          "en": "Full B complex"
+          "ar": "قيد التحقق",
+          "en": "To be confirmed"
         }
       }
     ],
@@ -360,9 +360,9 @@
     "number": "03",
     "nameSearch": "ajwa ajwah عجوة",
     "title": {
-      "ar": "عجوة — ثمرة المدينة المقدسة",
-      "en": "Ajwa — the sacred date of Medina",
-      "fr": "Ajwa — la datte sacrée de Médine"
+      "ar": "عجوة — ثمرة المدينة",
+      "en": "Ajwa — a date of Medina",
+      "fr": "Ajwa — une datte de Médine"
     },
     "caption": {
       "ar": "عجوة — سواد عميق وقشرة حريرية",
@@ -375,9 +375,9 @@
       "fr": "Arabie saoudite"
     },
     "intro": {
-      "ar": "تُزرع منذ فجر الإسلام في حدائق قباء على أبواب المدينة المنورة، والعجوة هي التمرة الوحيدة التي احتفت بها السنة النبوية بالاسم، ونُسبت إليها فضائل واقية وطبية. بقيت زراعتها سرية طويلًا ثم انتظمت في قطاع حكومي خلال القرن العشرين.",
-      "en": "Grown since the dawn of Islam in the gardens of Quba, at the gates of Medina, Ajwa is the only date explicitly celebrated by prophetic tradition, which credits it with protective and medicinal virtues. Its cultivation, long confidential, was organised into a state-backed sector in the 20th century.",
-      "fr": "Cultivée depuis l'aube de l'islam dans les jardins de Quba, aux portes de Médine, l'Ajwa est la seule datte nommément célébrée par la tradition prophétique, qui lui prête vertus protectrices et médicinales. Sa culture, restée quasi confidentielle, s'est structurée en filière d'État au XXᵉ siècle."
+      "ar": "تُعرف عجوة المدينة بارتباطها بالمدينة المنورة وبحضورها في أسواق التمور.",
+      "en": "Ajwa Al-Madina is known for its link with Medina and its place in the date markets.",
+      "fr": "L'Ajwa Al-Madina est connue pour son lien avec Médine et sa place sur les marchés de dattes."
     },
     "timeline": [
       {
@@ -387,9 +387,9 @@
           "fr": "VIIᵉ s."
         },
         "text": {
-          "ar": "— ورودها في الأحاديث؛ مكانة روحية فريدة.",
-          "en": "— mentioned in hadiths; unique spiritual prestige.",
-          "fr": "— mention dans les hadiths ; prestige spirituel unique."
+          "ar": "— ارتباط تاريخي بالمدينة المنورة.",
+          "en": "— a historical link with Medina.",
+          "fr": "— un lien historique avec Médine."
         }
       },
       {
@@ -399,9 +399,9 @@
           "fr": "XXᵉ s."
         },
         "text": {
-          "ar": "— تنظيم مزارع المدينة (قباء، العالية).",
-          "en": "— structuring of Medina's groves (Quba, Al-Aliya).",
-          "fr": "— structuration des palmeraies de Médine (Quba, Al-Aliya)."
+          "ar": "— مناطق قباء والعالية في المدينة.",
+          "en": "— Quba and Al-Aliya areas in Medina.",
+          "fr": "— les quartiers de Quba et d'Al-Aliya à Médine."
         }
       },
       {
@@ -411,9 +411,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— تسمية محمية «عجوة المدينة»؛ الأغلى في الخليج.",
-          "en": "— protected name \"Ajwa Al-Madina\"; the Gulf's most expensive.",
-          "fr": "— appellation protégée « Ajwa Al-Madina » ; la plus chère du Golfe."
+          "ar": "— اسم «عجوة المدينة»؛ السعر عند الطلب.",
+          "en": "— the name \"Ajwa Al-Madina\"; Price on request.",
+          "fr": "— le nom « Ajwa Al-Madina » ; Prix sur demande."
         }
       }
     ],
@@ -429,14 +429,14 @@
         "fr": "Chair dense, peu fibreuse, fondante."
       },
       {
-        "ar": "غنى استثنائي بالبوليفينول.",
-        "en": "Exceptional polyphenol richness.",
-        "fr": "Richesse exceptionnelle en polyphénols."
+        "ar": "حلاوة متزنة.",
+        "en": "Balanced sweetness.",
+        "fr": "Sucrosité équilibrée."
       },
       {
-        "ar": "قيمة رمزية وهدية فاخرة.",
-        "en": "Symbolic value, prestige gifting.",
-        "fr": "Valeur symbolique et cadeau de prestige."
+        "ar": "قيمة رمزية وهدية.",
+        "en": "Symbolic value, a gift.",
+        "fr": "Valeur symbolique, un cadeau."
       }
     ],
     "taste": {
@@ -459,12 +459,12 @@
       },
       {
         "label": {
-          "ar": "مضادات أكسدة",
-          "en": "Antioxidants (polyphenols)"
+          "ar": "معلومات إضافية",
+          "en": "Additional information"
         },
         "value": {
-          "ar": "عالية جدًا",
-          "en": "Very high"
+          "ar": "قيد التحقق",
+          "en": "To be confirmed"
         }
       },
       {
@@ -489,12 +489,12 @@
       },
       {
         "label": {
-          "ar": "المؤشر الغلايسيمي",
-          "en": "Glycaemic index"
+          "ar": "معلومات إضافية",
+          "en": "Additional information"
         },
         "value": {
-          "ar": "42–49 (منخفض)",
-          "en": "42–49 (low)"
+          "ar": "قيد التحقق",
+          "en": "To be confirmed"
         }
       }
     ],
@@ -509,9 +509,9 @@
       },
       {
         "label": {
-          "ar": "📹 فيديوهات — مزارع المدينة",
-          "en": "📹 Videos — Medina groves",
-          "fr": "📹 Vidéos — palmeraies de Médine"
+          "ar": "📹 فيديوهات — المدينة",
+          "en": "📹 Videos — Medina",
+          "fr": "📹 Vidéos — Médine"
         },
         "href": "https://www.youtube.com/results?search_query=ajwa+dates+medina+farms"
       }
@@ -559,9 +559,9 @@
       "ms": "كراجأن عرب سعودي"
     },
     "intro": {
-      "ar": "رفيقة العجوة التاريخية في مزارع المدينة والحجاز، سُميت الصفاوي نسبة إلى صفاء لحمها. تناولتها قوافل الحج قرونًا، وتُصدَّر اليوم كبديل نبيل للعجوة.",
-      "en": "A historical companion of Ajwa in the groves of Medina and Hejaz, Safawi owes its name to the purity (\"safâ\") of its flesh. Long eaten locally by pilgrimage caravans, it is now exported as a noble alternative to Ajwa.",
-      "fr": "Compagne historique de l'Ajwa dans les palmeraies de Médine et du Hedjaz, la Safawi doit son nom à la pureté (« safâ ») de sa chair. Longtemps consommée localement par les caravanes du pèlerinage, elle s'exporte désormais comme alternative noble à l'Ajwa."
+      "ar": "رفيقة العجوة التاريخية في المدينة والحجاز، سُميت الصفاوي نسبة إلى صفاء لحمها. تناولتها قوافل الحج قرونًا، وتُعرض اليوم كبديل للعجوة.",
+      "en": "A historical companion of Ajwa in Medina and Hejaz, Safawi owes its name to the purity (\"safâ\") of its flesh. Long eaten locally by pilgrimage caravans, it is now offered as an alternative to Ajwa.",
+      "fr": "Compagne historique de l'Ajwa à Médine et dans le Hedjaz, la Safawi doit son nom à la pureté (« safâ ») de sa chair. Longtemps consommée localement par les caravanes du pèlerinage, elle est désormais proposée comme alternative à l'Ajwa."
     },
     "timeline": [
       {
@@ -583,9 +583,9 @@
           "fr": "XX s."
         },
         "text": {
-          "ar": "— بساتين منظمة حول المدينة.",
-          "en": "— structured orchards around Medina.",
-          "fr": "— vergers structurés autour de Médine."
+          "ar": "— مناطق حول المدينة.",
+          "en": "— areas around Medina.",
+          "fr": "— alentours de Médine."
         }
       },
       {
@@ -595,9 +595,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— نجمة علب الهدايا الفاخرة السعودية.",
-          "en": "— star of Saudi premium gift boxes.",
-          "fr": "— star des coffrets premium saoudiens."
+          "ar": "— تُعرض في علب الهدايا.",
+          "en": "— offered in gift boxes.",
+          "fr": "— proposée en coffrets cadeaux."
         }
       }
     ],
@@ -613,14 +613,14 @@
         "fr": "Chair charnue, moelleuse, collante juste ce qu'il faut."
       },
       {
-        "ar": "حفظ جيد في درجة الغرفة.",
-        "en": "Very good ambient shelf life.",
-        "fr": "Très bonne conservation à température ambiante."
+        "ar": "يُحفظ في درجة الغرفة.",
+        "en": "Kept at room temperature.",
+        "fr": "Se conserve à température ambiante."
       },
       {
-        "ar": "سعر ألطف من العجوة بجودة قريبة.",
-        "en": "Softer price than Ajwa at near quality.",
-        "fr": "Prix plus doux que l'Ajwa à qualité proche."
+        "ar": "السعر عند الطلب.",
+        "en": "Price on request.",
+        "fr": "Prix sur demande."
       }
     ],
     "taste": {
@@ -724,9 +724,9 @@
       "fr": "Irak · Arabie saoudite"
     },
     "intro": {
-      "ar": "وريثة بساتين البصرة، عبرت البرحي القرن العشرين مع الهجرة العراقية: أُدخلت إلى كاليفورنيا عام 1913 وصارت любимة الجاليات الشامية. تفرّدها: تُؤكل طازجة مقرمشة في طور الخلّال كفاكهة بستان.",
-      "en": "Heir of the Basra orchards, Barhi (Barhee) crossed the 20th century with Iraqi emigration: introduced to California as early as 1913, it became the favourite of Levantine communities. Its singularity: eaten fresh and crunchy at the khalal stage, like an orchard fruit.",
-      "fr": "Héritière des vergers de Bassorah, la Barhi (Barhee) traverse le XXᵉ siècle avec l'émigration irakienne : introduite en Californie dès 1913, elle y devient la favorite des communautés du Levant. Sa singularité : se déguster fraîche, croquante, au stade khalal, comme un fruit de verger."
+      "ar": "وريثة البصرة، عبرت البرحي القرن العشرين مع الهجرة العراقية: أُدخلت إلى كاليفورنيا عام 1913 وعُرفت لدى الجاليات الشامية. تُؤكل طازجة مقرمشة في طور الخلّال.",
+      "en": "From Basra, Barhi (Barhee) crossed the 20th century with Iraqi emigration: introduced to California as early as 1913, it became known among Levantine communities. It is eaten fresh and crunchy at the khalal stage.",
+      "fr": "Originaire de Bassorah, la Barhi (Barhee) traverse le XXᵉ siècle avec l'émigration irakienne : introduite en Californie dès 1913, elle y est connue des communautés du Levant. Elle se déguste fraîche et croquante au stade khalal."
     },
     "timeline": [
       {
@@ -760,17 +760,17 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— أيقونة أسواق رمضان، طازجة بالعراجين.",
-          "en": "— Ramadan market icon, fresh in clusters.",
-          "fr": "— icône des marchés de Ramadan, fraîche en grappes."
+          "ar": "— حضور في أسواق رمضان، طازجة بالعراجين.",
+          "en": "— present in Ramadan markets, fresh in clusters.",
+          "fr": "— présente sur les marchés de Ramadan, fraîche en grappes."
         }
       }
     ],
     "strengths": [
       {
-        "ar": "الوحيدة الكبيرة المقرمشة طازجة.",
-        "en": "Only major crunchy-fresh variety.",
-        "fr": "Seule grande variété croquante fraîche."
+        "ar": "كبيرة ومقرمشة طازجة.",
+        "en": "Large and crunchy when fresh.",
+        "fr": "Grosse et croquante à l'état frais."
       },
       {
         "ar": "قشرة صفراء رقيقة ولحم عاجي.",
@@ -832,8 +832,8 @@
           "en": "Vitamin C (fresh)"
         },
         "value": {
-          "ar": "ملحوظ",
-          "en": "notable"
+          "ar": "قيد التحقق",
+          "en": "To be confirmed"
         }
       }
     ],
@@ -872,9 +872,9 @@
     "number": "06",
     "nameSearch": "sukkari sukkary sokari سكري",
     "title": {
-      "ar": "سكري — سكر الملوك",
-      "en": "Sukkari — the sugar of kings",
-      "fr": "Sukkari — le sucre des rois"
+      "ar": "سكري — تمرة حلوة",
+      "en": "Sukkari — a sweet date",
+      "fr": "Sukkari — une datte sucrée"
     },
     "caption": {
       "ar": "سكري — ذهبية ببلورات سكر طبيعية",
@@ -887,9 +887,9 @@
       "fr": "Arabie saoudite (Qassim)"
     },
     "intro": {
-      "ar": "اسمها يدل عليها: «سكري» أي شديدة الحلاوة. عُرفت قرونًا في نجد، وتعود شهرتها الحديثة إلى مزارع القصيم (بريدة) حيث تربتها الرملية ولياليها الباردة تركّز سكرياتها. صارت تمرة البلاط لدى العائلات الخليجية، وتُهدى اليوم في علب «مفتل» فاخرة.",
-      "en": "Its name says it all: \"sukkari\" means \"sugary\". Renowned for centuries in Najd, it owes its modern fame to the Qassim groves (Buraydah), whose sandy soil and cool nights concentrate its sugars. A court date among Gulf royal families, it is now offered in luxury \"mofattal\" (twisted) boxes.",
-      "fr": "Son nom dit tout : « sukkari » signifie « sucrée ». Réputée depuis des siècles dans le Najd, elle doit sa renommée moderne aux palmeraies de Qassim (Buraydah), dont le terroir sablonneux et les nuits fraîches concentrent ses sucres. Devenue datte de cour auprès des familles royales du Golfe, elle s'offre aujourd'hui en coffrets « mofattal » (torsadés) de luxe."
+      "ar": "اسمها يدل عليها: «سكري» أي شديدة الحلاوة. عُرفت قرونًا في نجد، وتعود شهرتها إلى القصيم (بريدة). تُهدى اليوم في علب «مفتل».",
+      "en": "Its name says it all: \"sukkari\" means \"sugary\". Known for centuries in Najd, it owes its fame to Qassim (Buraydah). It is now offered in \"mofattal\" (twisted) boxes.",
+      "fr": "Son nom dit tout : « sukkari » signifie « sucrée ». Connue depuis des siècles dans le Najd, elle doit sa renommée au Qassim (Buraydah). Elle s'offre aujourd'hui en coffrets « mofattal » (torsadés)."
     },
     "timeline": [
       {
@@ -911,9 +911,9 @@
           "fr": "XX s."
         },
         "text": {
-          "ar": "— القصيم عاصمة لا تُنازع للسكري.",
-          "en": "— Qassim becomes the undisputed capital of Sukkari.",
-          "fr": "— Qassim s'impose comme capitale incontestée de la Sukkari."
+          "ar": "— القصيم مدينة معروفة بالسكري.",
+          "en": "— Qassim is known for Sukkari.",
+          "fr": "— Qassim est connue pour la Sukkari."
         }
       },
       {
@@ -923,9 +923,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— علب رمضان الفاخرة؛ تسمية مكانية «سكري القصيم».",
-          "en": "— premium Ramadan boxes; de-facto GI \"Sukkari Al-Qassim\".",
-          "fr": "— coffrets premium de Ramadan ; indication géographique de fait « Sukkari Al-Qassim »."
+          "ar": "— علب رمضان؛ اسم «سكري القصيم».",
+          "en": "— Ramadan boxes; the name \"Sukkari Al-Qassim\".",
+          "fr": "— coffrets de Ramadan ; le nom « Sukkari Al-Qassim »."
         }
       }
     ],
@@ -1001,12 +1001,12 @@
       },
       {
         "label": {
-          "ar": "المؤشر الغلايسيمي",
-          "en": "Glycaemic index"
+          "ar": "معلومات إضافية",
+          "en": "Additional information"
         },
         "value": {
-          "ar": "≈ 54 (متوسط)",
-          "en": "≈ 54 (moderate)"
+          "ar": "قيد التحقق",
+          "en": "To be confirmed"
         }
       }
     ],
@@ -1021,9 +1021,9 @@
       },
       {
         "label": {
-          "ar": "📹 فيديوهات — حصاد القصيم",
-          "en": "📹 Videos — Qassim harvest",
-          "fr": "📹 Vidéos — récolte à Qassim"
+          "ar": "📹 فيديوهات — القصيم",
+          "en": "📹 Videos — Qassim",
+          "fr": "📹 Vidéos — Qassim"
         },
         "href": "https://www.youtube.com/results?search_query=sukkari+dates+qassim+harvest"
       }
@@ -1062,9 +1062,9 @@
       "fr": "Irak"
     },
     "intro": {
-      "ar": "«زهدي» من الزهد والقناعة: تمرة متواضعة الاسم، ملكية الصلابة. أكثر الأصناف زراعة في العراق، حملت وحدها العصر الذهبي للتمور العراقية — حتى 75% من التجارة العالمية منتصف القرن العشرين — وما تزال ملكة تمور التصنيع (الدبس، سكر التمر، الطحين).",
-      "en": "\"Zahidi\" means \"the ascetic\", \"the sober one\": a date humble in name, royal in endurance. Iraq's most planted cultivar, it single-handedly carried the Iraqi date golden age — up to 75% of world trade mid-20th century — and remains the queen of processing dates (syrups, date sugar, flour).",
-      "fr": "« Zahidi » signifie « l'ascète », « la sobre » : une datte humble par le nom, royale par l'endurance. Cultivar le plus planté d'Irak, elle a porté à elle seule l'âge d'or phoenicole irakien — jusqu'à 75 % du commerce mondial au milieu du XXᵉ siècle — et reste la reine des dattes de transformation (sirops, sucre de datte, farine)."
+      "ar": "«زهدي» من الزهد والقناعة: تمرة متواضعة الاسم، صلبة القوام. تُعرف في العراق، وكانت حاضرة في تجارة التمور العراقية في القرن العشرين، وتُستخدم في التصنيع (الدبس، سكر التمر، الطحين).",
+      "en": "\"Zahidi\" means \"the ascetic\", \"the sober one\": a date humble in name and firm in texture. Known in Iraq, it was present in Iraqi date trade in the 20th century and is used for processing (syrups, date sugar, flour).",
+      "fr": "« Zahidi » signifie « l'ascète », « la sobre » : une datte humble par le nom et ferme en texture. Connue en Irak, elle était présente dans le commerce irakien au XXᵉ siècle et sert en transformation (sirops, sucre de datte, farine)."
     },
     "timeline": [
       {
@@ -1086,9 +1086,9 @@
           "fr": "1950–70"
         },
         "text": {
-          "ar": "— عماد الصادرات العراقية (البصرة أول ميناء تمور).",
-          "en": "— pillar of Iraqi exports (Basra, world's first date port).",
-          "fr": "— pilier de l'export irakien (Bassorah, premier port dattier du monde)."
+          "ar": "— حضور في الصادرات العراقية (البصرة).",
+          "en": "— present in Iraqi exports (Basra).",
+          "fr": "— présente dans l'export irakien (Bassorah)."
         }
       },
       {
@@ -1111,9 +1111,9 @@
         "fr": "Fruit blond doré, peau parcheminée fine."
       },
       {
-        "ar": "لحم صلب: مثالي للطبخ والخفق والحشو.",
-        "en": "Firm flesh: ideal for cooking, blending, stuffing.",
-        "fr": "Chair ferme : idéale cuisson, mixage, farce."
+        "ar": "لحم صلب: يُستخدم في الطبخ والخفق والحشو.",
+        "en": "Firm flesh: used for cooking, blending, stuffing.",
+        "fr": "Chair ferme : utilisée en cuisson, mixage, farce."
       },
       {
         "ar": "حفظ طويل ونقل سهل.",
@@ -1121,9 +1121,9 @@
         "fr": "Très longue conservation, transport facile."
       },
       {
-        "ar": "إنتاجية صناعية استثنائية.",
-        "en": "Outstanding industrial yield.",
-        "fr": "Rendement industriel exceptionnel."
+        "ar": "تُستخدم في التصنيع.",
+        "en": "Used for processing.",
+        "fr": "Utilisée en transformation."
       }
     ],
     "taste": {
@@ -1237,9 +1237,9 @@
           "fr": "Époque ottomane"
         },
         "text": {
-          "ar": "— البصرة «مدينة النخيل» تصدّر حلاويها.",
-          "en": "— Basra, \"city of palms\", exports its Hallawi.",
-          "fr": "— Bassorah, « ville des palmiers », exporte sa Hallawi."
+          "ar": "— البصرة «مدينة النخيل».",
+          "en": "— Basra, \"city of palms\".",
+          "fr": "— Bassorah, « ville des palmiers »."
         }
       },
       {
@@ -1261,9 +1261,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— نهضة مدعومة (الفاو، OCOP)؛ أيقونة التراث العراقي.",
-          "en": "— assisted revival (FAO, OCOP); icon of Iraqi heritage.",
-          "fr": "— renaissance assistée (FAO, OCOP) ; icône du patrimoine irakien."
+          "ar": "— جهود إعادة غرس (الفاو، OCOP).",
+          "en": "— replanting efforts (FAO, OCOP).",
+          "fr": "— efforts de replantation (FAO, OCOP)."
         }
       }
     ],
@@ -1284,15 +1284,15 @@
         "fr": "Peau fine qui se mange sans effort."
       },
       {
-        "ar": "عبير زهر النخيل الفريد.",
-        "en": "Unique palm-blossom floral scent.",
-        "fr": "Parfum floral unique de fleur de palmier."
+        "ar": "عبير زهر النخيل.",
+        "en": "Palm-blossom floral scent.",
+        "fr": "Parfum floral de fleur de palmier."
       }
     ],
     "taste": {
-      "ar": "عسل زهر البرتقال ومربى مشمش وزبدة حلوة؛ دسامة كاملة ونهاية تمرة طازجة قُطفت فجرًا.",
-      "en": "Orange-blossom honey, apricot jam and sweet butter; total unctuousness, finish of a fresh date picked at dawn.",
-      "fr": "Miel de fleur d'oranger, confiture d'abricot et beurre doux ; onctuosité totale, finale de datte fraîche cueillie à l'aube."
+      "ar": "عسل زهر البرتقال ومربى مشمش وزبدة حلوة؛ دسامة كاملة ونهاية تمرة طازجة.",
+      "en": "Orange-blossom honey, apricot jam and sweet butter; total unctuousness, fresh-date finish.",
+      "fr": "Miel de fleur d'oranger, confiture d'abricot et beurre doux ; onctuosité totale, finale de datte fraîche."
     },
     "region": "mashriq",
     "texture": "soft",
@@ -1388,9 +1388,9 @@
       "fr": "Irak · Californie"
     },
     "intro": {
-      "ar": "«خضراوي» من الخضرة: ثمرتها خضراء يافعة ثم تنقلب عنبرًا داكنًا عند النضج. موطنها البصرة، عبرت الأطلسي مطلع القرن العشرين واستقرت في حدائق كوتشيلا الحرفية (كاليفورنيا) حيث تدللها عائلات التمور بدفعات صغيرة.",
-      "en": "\"Khadrawy\" comes from \"khadr\", the green: young, its fruit is greenish before turning dark amber at ripeness. Native to Basra, it crossed the Atlantic in the early 20th century and established itself in the artisan gardens of Coachella Valley (California), where date families pamper it in small batches.",
-      "fr": "« Khadrawy » vient de « khadr », le vert : jeune, son fruit verdoie avant de virer à l'ambre sombre à maturité. Originaire de Bassorah, elle a traversé l'Atlantique au début du XXᵉ siècle et s'est imposée dans les jardins artisanaux de Coachella Valley (Californie), où les familles dattières la chouchoutent en petites séries."
+      "ar": "«خضراوي» من الخضرة: ثمرتها خضراء يافعة ثم تنقلب عنبرًا داكنًا عند النضج. موطنها البصرة، عبرت الأطلسي مطلع القرن العشرين وتُعرف في كوتشيلا (كاليفورنيا).",
+      "en": "\"Khadrawy\" comes from \"khadr\", the green: young, its fruit is greenish before turning dark amber at ripeness. Native to Basra, it crossed the Atlantic in the early 20th century and is known in Coachella Valley (California).",
+      "fr": "« Khadrawy » vient de « khadr », le vert : jeune, son fruit verdoie avant de virer à l'ambre sombre à maturité. Originaire de Bassorah, elle a traversé l'Atlantique au début du XXᵉ siècle et est connue à Coachella Valley (Californie)."
     },
     "timeline": [
       {
@@ -1424,9 +1424,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— صنف «بوتيك» في حدائق التمور الأمريكية.",
-          "en": "— \"boutique\" cultivar of American date gardens.",
-          "fr": "— cultivar « boutique » des date gardens américains."
+          "ar": "— صنف معروف في أسواق كاليفورنيا.",
+          "en": "— a cultivar known in Californian markets.",
+          "fr": "— un cultivar connu sur les marchés californiens."
         }
       }
     ],
@@ -1551,9 +1551,9 @@
       "fr": "Arabie saoudite"
     },
     "intro": {
-      "ar": "تُعرف من بين جميع التمور بلونها الثنائي — طرف أشقر مصفر وقاعدة عنبرية بنية — والصقعي توقيع أسواق الحجاز والقصيم. تمرة موائد رمضان الكبرى، اجتذبت بيوت الفخامة السعودية فجعلتها قطعة علبها المميزة.",
-      "en": "Recognisable above all by its bicolor robe — honey-blonde tip, amber-brown base — Sagai (Segai) is the signature of Hejaz and Qassim souks. A date of the great Ramadan tables, it won over Saudi luxury houses that make it a signature-box piece.",
-      "fr": "Reconnaissable entre toutes grâce à sa robe bicolore — pointe blond miel, base ambur brune — la Sagai (Segai) est la signature des souks du Hedjaz et de Qassim. Datte des grandes tables de Ramadan, elle a conquis les maisons de luxe saoudiennes qui en font une pièce de coffrets signature."
+      "ar": "تُعرف بلونها الثنائي — طرف أشقر مصفر وقاعدة عنبرية بنية — والصقعي من تمور أسواق الحجاز والقصيم. تمرة من تمور موائد رمضان، وتُعرض في علب الهدايا.",
+      "en": "Recognisable by its bicolor robe — honey-blonde tip, amber-brown base — Sagai (Segai) is known in the souks of Hejaz and Qassim. A date of Ramadan tables, it is offered in gift boxes.",
+      "fr": "Reconnaissable à sa robe bicolore — pointe blond miel, base ambrée brune — la Sagai (Segai) est connue sur les marchés du Hedjaz et de Qassim. Datte des tables de Ramadan, elle est proposée en coffrets cadeaux."
     },
     "timeline": [
       {
@@ -1587,17 +1587,17 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— قطعة رئيسية في العلب الفاخرة (باتيل صقعي).",
-          "en": "— centrepiece of premium boxes (Bateel Segai).",
-          "fr": "— pièce maîtresse des coffrets premium (Bateel Segai)."
+          "ar": "— تُعرض في العلب (باتيل صقعي).",
+          "en": "— offered in boxes (Bateel Segai).",
+          "fr": "— proposée en coffrets (Bateel Segai)."
         }
       }
     ],
     "strengths": [
       {
-        "ar": "ثنائية لون فريدة جذابة للتصوير.",
-        "en": "Unique, highly photogenic bicoloration.",
-        "fr": "Bicoloration unique, très photogénique."
+        "ar": "ثنائية لون واضحة.",
+        "en": "Clear bicoloration.",
+        "fr": "Bicoloration nette."
       },
       {
         "ar": "لحم نصف طري بتوازن سكر/حموضة.",
@@ -1610,15 +1610,15 @@
         "fr": "Forme allongée régulière, calibrage facile."
       },
       {
-        "ar": "ثبات ممتاز عند الحشو (لوز، جوز).",
-        "en": "Excellent behaviour when stuffed (almond, walnut).",
-        "fr": "Excellente tenue à la farce (amande, noix)."
+        "ar": "تُحشى باللوز والجوز.",
+        "en": "Stuffed with almond and walnut.",
+        "fr": "Se farcit avec des amandes et des noix."
       }
     ],
     "taste": {
-      "ar": "كرامل فاتح وقشطة ولمسة قشر حمضيات؛ نهاية نظيفة قليلة الالتصاق، مثالية للتذوق المقارن.",
-      "en": "Light caramel, fresh cream and a zest hint; clean, low-stick finish, ideal for comparative tastings.",
-      "fr": "Caramel clair, crème fraîche et pointe de zeste ; finale nette et peu collante, idéale en dégustation comparée."
+      "ar": "كرامل فاتح وقشطة ولمسة قشر حمضيات؛ نهاية نظيفة قليلة الالتصاق، تُستخدم في التذوق المقارن.",
+      "en": "Light caramel, fresh cream and a zest hint; clean, low-stick finish, used in comparative tastings.",
+      "fr": "Caramel clair, crème fraîche et pointe de zeste ; finale nette et peu collante, utilisée en dégustation comparée."
     },
     "region": "gulf",
     "texture": "semi-soft",
@@ -1701,9 +1701,9 @@
     "number": "11",
     "nameSearch": "khalas khlas خلاص",
     "title": {
-      "ar": "خلاص — خلاصة الإمارات",
-      "en": "Khalas — the quintessence of the Emirates",
-      "fr": "Khalas — la quintessence des Émirats"
+      "ar": "خلاص — تمرة الإمارات",
+      "en": "Khalas — a date of the Emirates",
+      "fr": "Khalas — une datte des Émirats"
     },
     "caption": {
       "ar": "خلاص — عنبر زبدي بقشرة حريرية",
@@ -1716,9 +1716,9 @@
       "fr": "EAU · Arabie saoudite"
     },
     "intro": {
-      "ar": "«خلاص» أي الخالصة الصفوة. وُلدت في واحتي ليوا والعين بالإمارات، فصارت تمرة الدولة الوطنية تُقدَّم مع القهوة في المجالس. وتنتج بساتين القصيم والهفوف السعودية دفعات بالغة الطلب منها.",
-      "en": "\"Khalas\" means \"the pure one, the quintessence\". Born in the Liwa and Al-Ain oases of the Emirates, it became the national date of the country, served with gahwa in majlis. Saudi orchards in Qassim and Hofuf also produce highly sought-after lots.",
-      "fr": "« Khalas » signifie « la pure, la quintessence ». Née dans les oasis de Liwa et d'Al-Aïn, aux Émirats, elle s'est imposée comme la datte nationale du pays, servie avec le gahwa dans les majlis. Les vergers saoudiens de Qassim et de Hofuf en produisent également des lots très recherchés."
+      "ar": "«خلاص» أي الخالصة الصفوة. تُعرف في واحتي ليوا والعين بالإمارات، وتُقدَّم مع القهوة في المجالس. وتُعرف أيضاً في القصيم والهفوف بالسعودية.",
+      "en": "\"Khalas\" means \"the pure one\". Known in the Liwa and Al-Ain oases of the Emirates, it is served with gahwa in majlis. It is also known in Qassim and Hofuf in Saudi Arabia.",
+      "fr": "« Khalas » signifie « la pure ». Connue dans les oasis de Liwa et d'Al-Aïn, aux Émirats, elle se sert avec le gahwa dans les majlis. Elle est aussi connue au Qassim et à Hofuf, en Arabie saoudite."
     },
     "timeline": [
       {
@@ -1740,9 +1740,9 @@
           "fr": "1971→"
         },
         "text": {
-          "ar": "— تمرة ضيافة الدولة الإماراتية الناشئة.",
-          "en": "— hospitality date of the newborn Emirati state.",
-          "fr": "— datte d'hospitalité de l'État émirien naissant."
+          "ar": "— تمرة تُقدَّم في المجالس الإماراتية.",
+          "en": "— a date served in Emirati majlis.",
+          "fr": "— une datte servie dans les majlis émiriens."
         }
       },
       {
@@ -1752,9 +1752,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— تصدير عالمي عبر علامات «Date Crown» والعلب الفاخرة.",
-          "en": "— global export via \"Date Crown\" brands and premium boxes.",
-          "fr": "— exportation mondiale via les marques « Date Crown » et coffrets premium."
+          "ar": "— تُعرض عبر علامات «Date Crown» وفي علب الهدايا.",
+          "en": "— offered under \"Date Crown\" brands and in gift boxes.",
+          "fr": "— proposée sous les marques « Date Crown » et en coffrets cadeaux."
         }
       }
     ],
@@ -1770,14 +1770,14 @@
         "fr": "Chair beurrée, fondante, peu filandreuse."
       },
       {
-        "ar": "توازن سكر/حموضة لافت.",
-        "en": "Remarkable sugar/acidity balance.",
-        "fr": "Équilibre sucre/acidité remarquable."
+        "ar": "توازن سكر/حموضة.",
+        "en": "Sugar/acidity balance.",
+        "fr": "Équilibre sucre/acidité."
       },
       {
-        "ar": "رفيقة القهوة العربية الرسمية.",
-        "en": "Official companion of Arabic coffee.",
-        "fr": "Compagne officielle du café arabe."
+        "ar": "تُقدَّم مع القهوة العربية.",
+        "en": "Served with Arabic coffee.",
+        "fr": "Servie avec le café arabe."
       }
     ],
     "taste": {
@@ -1879,9 +1879,9 @@
       "fr": "Oman"
     },
     "intro": {
-      "ar": "من سهول الباطنة وأودية سمائل، الفرض هي التمرة التي عرّفت العالم بعمان: نواة صغيرة وغبار شمعي طبيعي يحميها، صمدت في الرحلات البحرية الطويلة إلى زنجبار — التابعة لعمان حتى 1964 — والهند.",
-      "en": "From the Batinah plains and Samail valleys, Fard (Fardh) is the date that made Oman known to the world: tiny seed, waxy bloom that naturally protects it, it withstood long sea voyages to Zanzibar — an Omani possession until 1964 — and the Indies.",
-      "fr": "Des plaines de la Batinah et des vallées de Samail, la Fard (Fardh) est la datte qui fit connaître Oman au monde : petite graine, peau pruineuse qui la protège naturellement, elle supportait les longues traversées maritimes vers Zanzibar — possession omanaise jusqu'en 1964 — et les Indes."
+      "ar": "من سهول الباطنة وأودية سمائل، الفرض تمرة عمانية معروفة: نواة صغيرة وغبار شمعي طبيعي، صمدت في الرحلات البحرية الطويلة إلى زنجبار — التابعة لعمان حتى 1964 — والهند.",
+      "en": "From the Batinah plains and Samail valleys, Fard (Fardh) is a well-known Omani date: tiny seed and natural waxy bloom; it withstood long sea voyages to Zanzibar — an Omani possession until 1964 — and the Indies.",
+      "fr": "Des plaines de la Batinah et des vallées de Samail, la Fard (Fardh) est une datte omanaise connue : petite graine et pruine naturelle ; elle supportait les longues traversées maritimes vers Zanzibar — possession omanaise jusqu'en 1964 — et les Indes."
     },
     "timeline": [
       {
@@ -1915,9 +1915,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— صنف شعار السلطنة معبأ في علب هدايا.",
-          "en": "— the Sultanate's emblem variety, packed in gift tins.",
-          "fr": "— variété-emblème du Sultanat, conditionnée en boîtes cadeaux."
+          "ar": "— صنف يُزرع في عُمان ويُقدَّم في علب.",
+          "en": "— a variety grown in Oman and presented in boxes.",
+          "fr": "— une variété cultivée à Oman et présentée en boîtes."
         }
       }
     ],
@@ -1928,19 +1928,19 @@
         "fr": "Brun chocolat mat, pruine cireuse naturelle."
       },
       {
-        "ar": "نواة ضئيلة: مردود لحم قياسي.",
-        "en": "Tiny pit: record flesh yield.",
-        "fr": "Noyau minuscule : rendement chair record."
+        "ar": "نواة صغيرة ونسبة لحم جيدة.",
+        "en": "Small pit and a good flesh-to-pit ratio.",
+        "fr": "Petit noyau et bon rendement en chair."
       },
       {
-        "ar": "لحم نصف رطب بثبات ممتاز.",
-        "en": "Semi-moist flesh, impeccable hold.",
-        "fr": "Chair semi-humide, tenue impeccable."
+        "ar": "لحم نصف رطب بقوام متماسك.",
+        "en": "Semi-moist flesh, firm texture.",
+        "fr": "Chair semi-humide, texture ferme."
       },
       {
-        "ar": "حفظ طويل دون إضافات.",
-        "en": "Long shelf life without additives.",
-        "fr": "Conservation longue sans additif."
+        "ar": "الحفظ بحسب ظروف التخزين.",
+        "en": "Shelf life depends on storage conditions.",
+        "fr": "La conservation dépend des conditions de stockage."
       }
     ],
     "taste": {
@@ -2042,9 +2042,9 @@
       "fr": "Égypte"
     },
     "intro": {
-      "ar": "في بساتين وادي النيل والدلتا، تضبط الحياني إيقاع الخريف المصري: من سبتمبر تغمر ثمارها الأرجوانية السوداء الممتلئة اللامعة أسواق القاهرة والإسكندرية. تمرة الموسم بامتياز، تُؤكل طازجة باليد كعنبة مائدة — وقلّما تُصدَّر، فيبقى سحرها خاصًا بأهلها.",
-      "en": "In the groves of the Nile valley and delta, Hayani sets the rhythm of the Egyptian autumn: from September, its black-purple, fleshy, glossy fruits flood the souks of Cairo and Alexandria. The seasonal date par excellence, it is eaten fresh, by hand, like a table grape — and is little exported, which keeps its confidential charm.",
-      "fr": "Dans les palmeraies de la vallée du Nil et du delta, la Hayani rythme l'automne égyptien : dès septembre, ses fruits pourpre noir, charnus et luisants, inondent les souks du Caire et d'Alexandrie. Datte de saison par excellence, elle se mange fraîche, à la main, comme un raisin de treille — et s'exporte peu, ce qui entretient son charme confidentiel."
+      "ar": "في بساتين وادي النيل والدلتا، تُنتج الحياني في الخريف المصري: من سبتمبر تُعرض ثمارها الأرجوانية السوداء الممتلئة اللامعة في أسواق القاهرة والإسكندرية. تُؤكل طازجة باليد كعنبة مائدة. يتوقف توفرها في الأسواق على الموسم والجهة.",
+      "en": "In the groves of the Nile valley and delta, Hayani is grown for the Egyptian autumn: from September, its black-purple, fleshy, glossy fruits appear in the souks of Cairo and Alexandria. It is eaten fresh, by hand, like a table grape. Availability in markets depends on the season and the source.",
+      "fr": "Dans les palmeraies de la vallée du Nil et du delta, la Hayani est cultivée pour l'automne égyptien : dès septembre, ses fruits pourpre noir, charnus et luisants apparaissent dans les souks du Caire et d'Alexandrie. Elle se mange fraîche, à la main, comme un raisin de treille. La disponibilité dépend de la saison et de la source."
     },
     "timeline": [
       {
@@ -2066,9 +2066,9 @@
           "fr": "XXᵉ s."
         },
         "text": {
-          "ar": "— نجمة أسواق الخريف القاهرية.",
-          "en": "— star of Cairo's autumn markets.",
-          "fr": "— star des marchés d'automne cairotes."
+          "ar": "— حضور في أسواق الخريف القاهرية.",
+          "en": "— present in Cairo's autumn markets.",
+          "fr": "— présente sur les marchés d'automne cairotes."
         }
       },
       {
@@ -2078,17 +2078,17 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— موسم طازج سبتمبر–نوفمبر؛ وإنتاج إسرائيلي مكمل.",
-          "en": "— fresh season Sept.–Nov.; complementary Israeli production.",
-          "fr": "— saison fraîche sept.–nov. ; production israélienne complémentaire."
+          "ar": "— موسم طازج سبتمبر–نوفمبر؛ والتوفر بحسب السوق.",
+          "en": "— fresh season Sept.–Nov.; availability varies by market.",
+          "fr": "— saison fraîche sept.–nov. ; disponibilité selon le marché."
         }
       }
     ],
     "strengths": [
       {
-        "ar": "ثمرة كبيرة ممدودة (15–30 جم) أرجوانية لامعة.",
-        "en": "Large elongated fruit (15–30 g), shiny black-purple.",
-        "fr": "Grand fruit allongé (15–30 g), pourpre noir brillant."
+        "ar": "ثمرة ممدودة بلون أرجواني. المقاس غير مؤكد.",
+        "en": "Elongated fruit with a purple colour. Size not confirmed.",
+        "fr": "Fruit allongé, de couleur pourpre. Taille non confirmée."
       },
       {
         "ar": "لحم طري عصيري عالي المحتوى المائي.",
@@ -2101,13 +2101,13 @@
         "fr": "Disponible toute l'année en conserves/surgelé."
       },
       {
-        "ar": "الأرخص بين كبار التمور الطازجة.",
-        "en": "Cheapest of the great fresh dates.",
-        "fr": "La moins chère des grandes dattes fraîches."
+        "ar": "السعر عند الطلب.",
+        "en": "Price on request.",
+        "fr": "Prix sur demande."
       }
     ],
     "taste": {
-      "ar": "طازجة: عنب مسقط ودبس خفيف ونسغ؛ حلاوة مائية منعشة وقشرة رقيقة kaum تُحس. (وقشرة رقيقة لا تُحس تقريبًا.)",
+      "ar": "طازجة: عنب مسقط ودبس خفيف ونسغ؛ حلاوة مائية منعشة وقشرة رقيقة.",
       "en": "Fresh: muscat grape, light molasses and sap; watery, refreshing sweetness, thin skin barely perceptible.",
       "fr": "Fraîche : raisin muscat, mélasse légère et sève ; douceur aqueuse et rafraîchissante, peau fine à peine perceptible."
     },
@@ -2174,9 +2174,9 @@
       },
       {
         "label": {
-          "ar": "📹 فيديوهات — حصاد النيل",
-          "en": "📹 Videos — Nile harvest",
-          "fr": "📹 Vidéos — récolte du Nil"
+          "ar": "📹 فيديوهات — الحياني",
+          "en": "📹 Videos — Hayani",
+          "fr": "📹 Vidéos — Hayani"
         },
         "href": "https://www.youtube.com/results?search_query=hayani+dates+egypt+harvest"
       }
@@ -2205,9 +2205,9 @@
       "fr": "Irak · Californie"
     },
     "intro": {
-      "ar": "«أمير الحاج»: قُدّمت كما يُروى لأعيان قوافل مكة، وعبرت هذه التمرة العراقية الأطلسي في عشرينيات القرن الماضي لتضرب جذورها في كوتشيلا. حدائق كاليفورنيا الحرفية (سفينكس ديت رانش وغيرها) تحفظها اليوم في مواسم صغيرة بالغة الطلب.",
-      "en": "\"Amir Hajj\" — \"the prince of the pilgrimage\": reportedly offered to notables of Mecca caravans, this Iraqi date crossed the Atlantic in the 1920s to take root in Coachella Valley. Californian artisan gardens (Sphinx Date Ranch and peers) now perpetuate it in highly sought micro-harvests.",
-      "fr": "« Amir Hajj » — « le prince du pèlerinage » : offerte, dit-on, aux notables des caravanes de La Mecque, cette datte irakienne a traversé l'Atlantique dans les années 1920 pour s'enraciner à Coachella Valley. Les jardins artisanaux californiens (Sphinx Date Ranch et consorts) la perpétuent aujourd'hui en micro-récoltes très recherchées."
+      "ar": "«أمير الحاج»: تُروى حكايات عن ارتباطها بقوافل مكة. ذُكر وصول هذه التمرة إلى كاليفورنيا في عشرينيات القرن الماضي، وتُزرع اليوم في حدائق صغيرة هناك.",
+      "en": "\"Amir Hajj\" is linked in accounts to the pilgrimage caravans. Its arrival in California is reported in the 1920s, and it is grown today in small gardens there.",
+      "fr": "« Amir Hajj » est associée dans des récits aux caravanes du pèlerinage. Son arrivée en Californie est rapportée dans les années 1920 ; elle y est aujourd'hui cultivée dans de petits jardins."
     },
     "timeline": [
       {
@@ -2217,9 +2217,9 @@
           "fr": "XIXᵉ s."
         },
         "text": {
-          "ar": "— بساتين البصرة، تمرة شرف القوافل.",
-          "en": "— Basra orchards, honour date of caravans.",
-          "fr": "— vergers de Bassorah, datte d'honneur des caravanes."
+          "ar": "— بساتين البصرة، ارتباط بالقوافل.",
+          "en": "— Basra orchards, association with caravans.",
+          "fr": "— vergers de Bassorah, association avec les caravanes."
         }
       },
       {
@@ -2241,9 +2241,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— دفعات حرفية أمريكية + نهضة عراقية.",
-          "en": "— US artisan micro-cuvées + Iraqi revival.",
-          "fr": "— micro-cuvées artisanales USA + renaissance irakienne."
+          "ar": "— إنتاج محدود في الولايات المتحدة والعراق.",
+          "en": "— limited production in the USA and Iraq.",
+          "fr": "— production limitée aux USA et en Irak."
         }
       }
     ],
@@ -2264,9 +2264,9 @@
         "fr": "Sucrosité mesurée : datte de table élégante."
       },
       {
-        "ar": "ندرة تجارية: أثر «الاكتشاف».",
-        "en": "Commercial rarity: \"discovery\" effect.",
-        "fr": "Rareté commerciale : effet « découverte »."
+        "ar": "توفر محدود بحسب الموسم والجهة.",
+        "en": "Limited availability, depending on season and source.",
+        "fr": "Disponibilité limitée selon la saison et la source."
       }
     ],
     "taste": {
@@ -2353,14 +2353,14 @@
     "number": "15",
     "nameSearch": "anbara anbar عنبرة",
     "title": {
-      "ar": "عنبرة — عملاقة المدينة",
-      "en": "Anbara — the giant of Medina",
-      "fr": "Anbara — la géante de Médine"
+      "ar": "عنبرة — تمرة المدينة",
+      "en": "Anbara — a date of Medina",
+      "fr": "Anbara — une datte de Médine"
     },
     "caption": {
-      "ar": "عنبرة — عيار استثنائي ولون عنبري",
-      "en": "Anbara — exceptional calibre, amber robe",
-      "fr": "Anbara — calibre exceptionnel, robe ambrée"
+      "ar": "عنبرة — حجم كبير ولون عنبري",
+      "en": "Anbara — large fruit, amber robe",
+      "fr": "Anbara — grand fruit, robe ambrée"
     },
     "origin": {
       "ar": "السعودية (المدينة)",
@@ -2368,9 +2368,9 @@
       "fr": "Arabie saoudite (Médine)"
     },
     "intro": {
-      "ar": "ثاني أمجاد المدينة بعد العجوة، تُعرف العنبرة («العنبرية») بعيارها الخارج عن المألوف وشكلها المستطيل الممدود. تُقطف في ختام موسم الرطب (أغسطس–سبتمبر) وتبلغ أسعارًا قياسية في مزادات الحصاد بالمنطقة التي تواكبها الصحافة السعودية الرسمية.",
-      "en": "Second glory of Medina after Ajwa, Anbara (\"amber\") is recognisable by its outsize calibre and stretched rectangular shape. Harvested at the end of the rutab season (August–September), it reaches record prices at regional harvest auctions, relayed by official Saudi press.",
-      "fr": "Seconde gloire de Médine après l'Ajwa, l'Anbara (« ambrée ») se reconnaît à son gabarit hors norme et à sa forme rectangulaire étirée. Récoltée en fin de saison des rutab (août–septembre), elle atteint des prix records aux enchères de récolte de la région, que relaie la presse saoudienne officielle."
+      "ar": "تُعرف العنبرة («العنبرية») بحجمها الكبير وشكلها المستطيل الممدود. تُقطف في ختام موسم الرطب (أغسطس–سبتمبر). السعر عند الطلب.",
+      "en": "Anbara (\"amber\") is recognisable by its large size and stretched rectangular shape. It is harvested at the end of the rutab season (August–September). Price on request.",
+      "fr": "L'Anbara (« ambrée ») se reconnaît à sa grande taille et à sa forme rectangulaire étirée. Elle est récoltée en fin de saison des rutab (août–septembre). Prix sur demande."
     },
     "timeline": [
       {
@@ -2380,9 +2380,9 @@
           "fr": "Tradition médinoise"
         },
         "text": {
-          "ar": "— بساتين العالية وما حولها.",
-          "en": "— Al-Aliya orchards and surroundings.",
-          "fr": "— vergers d'Al-Aliya et environs."
+          "ar": "— منطقة المدينة وما حولها.",
+          "en": "— the Medina area and surroundings.",
+          "fr": "— la région de Médine et environs."
         }
       },
       {
@@ -2392,9 +2392,9 @@
           "fr": "Années 2010"
         },
         "text": {
-          "ar": "— تغطية مبيعات الرطب القياسية.",
-          "en": "— media coverage of record rutab sales.",
-          "fr": "— médiatisation des ventes record de rutab."
+          "ar": "— موسم الرطب وتوفره بحسب السوق.",
+          "en": "— rutab season, availability varies by market.",
+          "fr": "— saison des rutab, disponibilité selon le marché."
         }
       },
       {
@@ -2404,17 +2404,17 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— قطعة هيبة في علب المدينة.",
-          "en": "— prestige piece of Medina gift boxes.",
-          "fr": "— pièce de prestige des coffrets de Médine."
+          "ar": "— تُقدَّم في علب الهدايا.",
+          "en": "— presented in gift boxes.",
+          "fr": "— présentée dans des coffrets cadeaux."
         }
       }
     ],
     "strengths": [
       {
-        "ar": "ثمرة كبيرة جدًا مستطيلة (من الأكبر).",
-        "en": "Very large oblong fruit (among the biggest).",
-        "fr": "Très grand fruit oblong (parmi les plus gros)."
+        "ar": "ثمرة كبيرة مستطيلة.",
+        "en": "Large oblong fruit.",
+        "fr": "Grand fruit oblong."
       },
       {
         "ar": "لون أحمر عنبري ولحم طري كريمي.",
@@ -2427,9 +2427,9 @@
         "fr": "Noyau proportionnellement minuscule."
       },
       {
-        "ar": "قيمة سوقية ورمزية عالية.",
-        "en": "High market and symbolic value.",
-        "fr": "Valeur marchande et symbolique élevée."
+        "ar": "تُستخدم في المناسبات والهدايا.",
+        "en": "Used for occasions and gifts.",
+        "fr": "Utilisée pour les occasions et les cadeaux."
       }
     ],
     "taste": {
@@ -2526,24 +2526,24 @@
     "number": "16",
     "nameSearch": "khidri khudri خضري",
     "title": {
-      "ar": "خضري — السّعودي الأصيل ",
-      "en": "Khodari — The authentic Saudi",
-      "fr": "Khodari — L'authentique Saoudien",
-      "ms": "Khodari — Saudi yang tulen",
-      "id": "Khodari - Saudi yang asli",
-      "ur": "خودی - مستند سعودی",
-      "bn": "খোদারী - খাঁটি সৌদি",
-      "tr": "Khodari — Otantik Suudi"
+      "ar": "خضري — تمر سعودي",
+      "en": "Khodari — a Saudi date",
+      "fr": "Khodari — une datte saoudienne",
+      "ms": "Khodari — Kurma Saudi",
+      "id": "Khodari — Kurma Saudi",
+      "ur": "خودی - سعودی کھجور",
+      "bn": "খোদারী - সৌদি খেজুর",
+      "tr": "Khodari — Suudi hurma"
     },
     "caption": {
-      "ar": "خضري — تمر سعودي بمذاق عالمي",
-      "en": "Khodari — Saudi dates with a global taste",
-      "fr": "Khodari — Dattes saoudiennes au goût international",
-      "tr": "Khodari — Dünya çapında bir lezzet sunan Suudi hurmaları",
-      "ur": "خداری - عالمی ذائقہ کے ساتھ سعودی کھجوریں۔",
-      "bn": "খোদারি — সৌদি খেজুর, যার স্বাদ বিশ্বজুড়ে সমাদৃত",
-      "ms": "Khodari — Kurma Saudi dengan citarasa global",
-      "id": "Khodari — Kurma Saudi dengan cita rasa dunia"
+      "ar": "خضري — تمر سعودي",
+      "en": "Khodari — Saudi dates",
+      "fr": "Khodari — Dattes saoudiennes",
+      "tr": "Khodari — Suudi hurmaları",
+      "ur": "خداری - سعودی کھجوریں",
+      "bn": "খোদারি — সৌদি খেজুর",
+      "ms": "Khodari — Kurma Saudi",
+      "id": "Khodari — Kurma Saudi"
     },
     "origin": {
       "ar": "السعودية · مصر",
@@ -2551,21 +2551,21 @@
       "fr": "Arabie saoudite · Égypte"
     },
     "intro": {
-      "ar": "موطنها مصر بحسب البيوت السعودية التي تبنّتها، وصارت الخضري تمرة البوردو على موائد الخليج الملكية. اشتهرت عبر علب باتيل العضوية، فصارت المرجع العالمي للتمور المحشوة: قشرتها المرنة تحتضن اللوز والجوز دون تمزق.",
-      "en": "Of Egyptian origin according to the Saudi houses that adopted it, Khidri (Khudri) established itself as the bordeaux date of Gulf royal tables. Made famous by Bateel's organic boxes, it became the world reference for stuffing dates: its elastic skin hugs almonds and walnuts without tearing.",
-      "fr": "D'origine égyptienne selon les maisons saoudiennes qui l'ont adoptée, la Khidri (Khudri) s'est imposée comme la datte bordeaux des tables royales du Golfe. Rendue célèbre par les coffrets biologiques de Bateel, elle est devenue la référence mondiale de la datte à farcir : sa peau élastique épouse amandes et noix sans se déchirer."
+      "ar": "تُزرع الخضري (خودري) في السعودية ومصر، وتُقدَّم على موائد الخليج. تُستخدم في التمور المحشوة: قشرتها المرنة تحتضن اللوز والجوز.",
+      "en": "Khidri (Khudri) is grown in Saudi Arabia and Egypt and served in the Gulf. It is used for stuffed dates: its elastic skin wraps almonds and walnuts.",
+      "fr": "La Khidri (Khudri) est cultivée en Arabie saoudite et en Égypte et servie dans le Golfe. Elle est utilisée pour les dattes farcies : sa peau élastique enveloppe amandes et noix."
     },
     "timeline": [
       {
         "label": {
-          "ar": "أصل مصري",
-          "en": "Egyptian origin",
-          "fr": "Origine égyptienne"
+          "ar": "مصر والسعودية",
+          "en": "Egypt and Saudi Arabia",
+          "fr": "Égypte et Arabie saoudite"
         },
         "text": {
-          "ar": "— تبنّتها بساتين السعودية.",
-          "en": "— adopted by Saudi groves.",
-          "fr": "— adoptée par les palmeraies saoudiennes."
+          "ar": "— تُزرع في السعودية ومصر.",
+          "en": "— grown in Saudi Arabia and Egypt.",
+          "fr": "— cultivée en Arabie saoudite et en Égypte."
         }
       },
       {
@@ -2575,9 +2575,9 @@
           "fr": "Années 2000"
         },
         "text": {
-          "ar": "— تتويج عبر العلب العضوية الفاخرة.",
-          "en": "— consecration via premium organic boxes.",
-          "fr": "— consécration via les coffrets bio premium."
+          "ar": "— حضور في علب الهدايا.",
+          "en": "— presence in gift boxes.",
+          "fr": "— présence dans les coffrets cadeaux."
         }
       },
       {
@@ -2587,9 +2587,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— نجمة عالمية للتمور المحشوة.",
-          "en": "— global star of the stuffed date.",
-          "fr": "— star mondiale de la datte farcie."
+          "ar": "— استخدام في التمور المحشوة.",
+          "en": "— used for stuffed dates.",
+          "fr": "— utilisée pour les dattes farcies."
         }
       }
     ],
@@ -2600,14 +2600,14 @@
         "fr": "Robe bordeaux sombre, plis réguliers."
       },
       {
-        "ar": "قشرة مرنة: مثالية للحشو.",
-        "en": "Elastic skin: ideal for stuffing.",
-        "fr": "Peau élastique : idéale à farcir."
+        "ar": "قشرة مرنة: مناسبة للحشو.",
+        "en": "Elastic skin: suitable for stuffing.",
+        "fr": "Peau élastique : adaptée à farcir."
       },
       {
-        "ar": "مضغ طويل رافيه.",
-        "en": "Long, refined chewy bite.",
-        "fr": "Mâche chewy longue et raffinée."
+        "ar": "مضغ طويل.",
+        "en": "Long chewy bite.",
+        "fr": "Mâche longue."
       },
       {
         "ar": "حلاوة متزنة بنوتات زبيب.",
@@ -2616,9 +2616,9 @@
       }
     ],
     "taste": {
-      "ar": "زبيب كورنثي ودبس ولمسة كاكاو؛ قوام كثيف يتمدد، مثالي مع جبن صلب.",
-      "en": "Corinth raisin, molasses and cocoa nib; dense stretching texture, perfect with hard cheese.",
-      "fr": "Raisin de Corinthe, mélasse et éclat de cacao ; texture dense qui s'étire, parfaite avec un fromage à pâte dure."
+      "ar": "زبيب كورنثي ودبس ولمسة كاكاو؛ قوام كثيف يتمدد، ويُقدَّم مع جبن صلب.",
+      "en": "Corinth raisin, molasses and cocoa nib; dense stretching texture, served with hard cheese.",
+      "fr": "Raisin de Corinthe, mélasse et éclat de cacao ; texture dense qui s'étire, servie avec un fromage à pâte dure."
     },
     "region": "gulf",
     "texture": "semi-soft",
@@ -2696,9 +2696,9 @@
       "fr": "Shishi — le caramel d'Al-Ahsa"
     },
     "caption": {
-      "ar": "شيشي رطب — صناديق الواحة الذهبية",
-      "en": "Shishi rutab — golden crates of the oasis",
-      "fr": "Shishi rutab — caisses dorées de l'oasis"
+      "ar": "شيشي رطب — من الأحساء",
+      "en": "Shishi rutab — from Al-Ahsa",
+      "fr": "Shishi rutab — d'Al-Ahsa"
     },
     "origin": {
       "ar": "السعودية · قطر",
@@ -2706,9 +2706,9 @@
       "fr": "Arabie saoudite · Qatar"
     },
     "intro": {
-      "ar": "ابنة الأحساء، أكبر واحة مزروعة في العالم (مسجلة في اليونسكو)، وتسيطر الشيشي أيضًا على مجالس قطر المجاورة. قشرتها الخضراء الصفراء المائلة إلى البني ولحمها اللاصق قليلاً يجعلانها تمرة الكرامل بامتياز على سواحل الخليج.",
-      "en": "Daughter of Al-Ahsa, the largest cultivated oasis in the world (UNESCO-listed), Shishi also reigns over the majlis of neighbouring Qatar. Its green-yellow skin turning brown and its slightly sticky flesh make it the quintessential caramel-date of the Gulf shores.",
-      "fr": "Fille d'Al-Ahsa, la plus grande oasis cultivée du monde (classée à l'UNESCO), la Shishi règne aussi sur les majlis du Qatar voisin. Sa peau vert-jaune virant au brun et sa chair légèrement collante en font la datte-caramel par excellence des rivages du Golfe."
+      "ar": "تُنسب الشيشي إلى الأحساء، وتُعرض كذلك في قطر. قشرتها الخضراء الصفراء المائلة إلى البني ولحمها اللاصق قليلاً يميزانها على سواحل الخليج.",
+      "en": "Shishi is associated with Al-Ahsa and is also sold in Qatar. Its green-yellow skin turning brown and slightly sticky flesh set it apart on the shores of the Gulf.",
+      "fr": "La Shishi est associée à Al-Ahsa et est également vendue au Qatar. Sa peau vert-jaune virant au brun et sa chair légèrement collante la distinguent sur les rivages du Golfe."
     },
     "timeline": [
       {
@@ -2718,9 +2718,9 @@
           "fr": "Oasis d'Al-Ahsa"
         },
         "text": {
-          "ar": "— تراث نخيل اليونسكو.",
-          "en": "— UNESCO date-palm heritage.",
-          "fr": "— patrimoine phoenicole UNESCO."
+          "ar": "— نخيل الأحساء.",
+          "en": "— date palms of Al-Ahsa.",
+          "fr": "— palmiers d'Al-Ahsa."
         }
       },
       {
@@ -2742,9 +2742,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— علب رطب فاخرة موسمية.",
-          "en": "— seasonal premium rutab boxes.",
-          "fr": "— coffrets rutab premium de saison."
+          "ar": "— علب رطب موسمية.",
+          "en": "— seasonal rutab boxes.",
+          "fr": "— coffrets rutab de saison."
         }
       }
     ],
@@ -2760,14 +2760,14 @@
         "fr": "Chair molle, légère stickiness agréable."
       },
       {
-        "ar": "8 جم ألياف / 100 جم: رقم قياسي في الدليل.",
-        "en": "8 g fibre / 100 g: guide record.",
-        "fr": "8 g de fibres / 100 g : record du guide."
+        "ar": "8 جم ألياف / 100 جم.",
+        "en": "8 g fibre / 100 g.",
+        "fr": "8 g de fibres / 100 g."
       },
       {
-        "ar": "ممتازة رطبًا طازجًا في موسمها.",
-        "en": "Excellent as seasonal fresh rutab.",
-        "fr": "Excellente en rutab frais de saison."
+        "ar": "تُؤكل رطبًا طازجًا في موسمها.",
+        "en": "Eaten fresh as seasonal rutab.",
+        "fr": "Se mange fraîche en rutab de saison."
       }
     ],
     "taste": {
@@ -2869,9 +2869,9 @@
       "fr": "Oman (Musandam)"
     },
     "intro": {
-      "ar": "تحمل اسم خصب، الميناء المحتضن في شبه جزيرة مسندم بين الفيوردات القاحلة ومضيق هرمز. زُرعت في مصاطب صغيرة تبللها رذاذ البحر، وسافرت هذه品种 العمانية النادرة مع المراكب الشراعية إلى الهند؛ وما تزال اليوم كنز أسواق محلية قلّما يُصدَّر.",
-      "en": "It bears the name of Khasab, an ensconced port of the Musandam peninsula, between arid fjords and the Strait of Hormuz. Grown on confidential terraces whipped by sea spray, this rare Omani variety travelled with dhows to the Indies; today it remains a local-market treasure, barely exported.",
-      "fr": "Elle porte le nom de Khasab, port enchâssé de la péninsule de Musandam, entre fjords arides et détroit d'Ormuz. Cultivée en terrasses confidentielles fouettées par les embruns, cette variété omanaise rare voyageait avec les boutres vers les Indes ; elle reste aujourd'hui un trésor de marché local, à peine exporté."
+      "ar": "تحمل اسم خصب، الميناء الواقع في شبه جزيرة مسندم بين الفيوردات القاحلة ومضيق هرمز. زُرعت في مصاطب صغيرة، وتُعرض اليوم في أسواق محلية محدودة.",
+      "en": "It bears the name of Khasab, a port of the Musandam peninsula between arid fjords and the Strait of Hormuz. It is grown on small terraces and sold in a limited number of local markets.",
+      "fr": "Elle porte le nom de Khasab, port de la péninsule de Musandam entre fjords arides et détroit d'Ormuz. Elle est cultivée sur de petites terrasses et vendue dans un nombre limité de marchés locaux."
     },
     "timeline": [
       {
@@ -2893,9 +2893,9 @@
           "fr": "Ère des boutres"
         },
         "text": {
-          "ar": "— تصدير بحري نحو الهند.",
-          "en": "— maritime export to India.",
-          "fr": "— export maritime vers l'Inde."
+          "ar": "— حضور في أسواق المنطقة.",
+          "en": "— presence in regional markets.",
+          "fr": "— présence sur les marchés de la région."
         }
       },
       {
@@ -2905,9 +2905,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— ندرة محلية في أسواق سمائل وخصب.",
-          "en": "— local rarity, Samail and Khasab souk sales.",
-          "fr": "— rareté locale, ventes de souks de Samail et Khasab."
+          "ar": "— توفر محدود في أسواق سمائل وخصب.",
+          "en": "— limited availability in Samail and Khasab souks.",
+          "fr": "— disponibilité limitée sur les souks de Samail et Khasab."
         }
       }
     ],
@@ -2923,20 +2923,20 @@
         "fr": "Chair tendre, sucrosité douce et nette."
       },
       {
-        "ar": "صنف نادر: أصالة مضمونة.",
-        "en": "Rare variety: guaranteed authenticity.",
-        "fr": "Variété rare : authenticité garantie."
+        "ar": "صنف محدود التوفر.",
+        "en": "Variety with limited availability.",
+        "fr": "Variété à disponibilité limitée."
       },
       {
-        "ar": "مثالية لتذوق «الأرض».",
-        "en": "Perfect for \"terroir\" tastings.",
-        "fr": "Parfaite en dégustation « terroir »."
+        "ar": "تُستخدم في التذوق.",
+        "en": "Used in tastings.",
+        "fr": "Utilisée en dégustation."
       }
     ],
     "taste": {
-      "ar": "عسل خفيف ومشمش مجفف ولوز حلو؛ قوام طري ونهاية معدنية مالحة من رذاذ البحر.",
-      "en": "Light honey, dried apricot and sweet almond; tender texture, mineral saline finish inherited from sea spray.",
-      "fr": "Miel léger, abricot sec et amande douce ; texture tendre, finale saline minérale héritée des embruns."
+      "ar": "عسل خفيف ومشمش مجفف ولوز حلو؛ قوام طري ونهاية معدنية مالحة.",
+      "en": "Light honey, dried apricot and sweet almond; tender texture, mineral saline finish.",
+      "fr": "Miel léger, abricot sec et amande douce ; texture tendre, finale saline minérale."
     },
     "region": "oman",
     "texture": "semi-soft",
@@ -3017,19 +3017,19 @@
     "number": "19",
     "nameSearch": "khadrawi khadrawi خضراوي كاليفورنيا",
     "title": {
-      "ar": "خضراوي — حريرية المختبرات",
-      "en": "Khadrawi — the silky one of laboratories",
-      "fr": "Khadrawi — la soyeuse des laboratoires"
+      "ar": "خضراوي — قوام حريري",
+      "en": "Khadrawi — a silky texture",
+      "fr": "Khadrawi — une texture soyeuse"
     },
     "caption": {
-      "ar": "تمر الخضراوي - من أعرق وأجود أصناف التمور العراقية التقليدية",
-      "en": "Al-Khadrawi dates - one of the oldest and finest varieties of traditional Iraqi dates",
-      "fr": "Dattes Al-Khadrawi - une des plus anciennes et des plus fines variétés de dattes traditionnelles irakiennes",
-      "tr": "El-Khadrawi hurması - geleneksel Irak hurmalarının en eski ve en kaliteli çeşitlerinden biri.",
-      "ur": "الخدروی کھجوریں - روایتی عراقی کھجوروں کی قدیم ترین اور بہترین اقسام میں سے ایک",
-      "bn": "আল-খাদরাউই খেজুর - ঐতিহ্যবাহী ইরাকি খেজুরের অন্যতম প্রাচীন ও উৎকৃষ্ট জাতগুলোর একটি।",
-      "ms": "كورما الخضراوي - ساله ساتو جنيس كورما تراديسيونال عراق يڠ ترتوا دان ترباءيق",
-      "id": "Kurma Al-Khadrawi - salah satu varietas kurma tradisional Irak tertua dan terbaik."
+      "ar": "تمر الخضراوي - صنف تقليدي عراقي",
+      "en": "Al-Khadrawi dates - a traditional Iraqi date variety",
+      "fr": "Dattes Al-Khadrawi - une variété traditionnelle irakienne",
+      "tr": "El-Khadrawi hurması - geleneksel bir Irak hurması çeşidi.",
+      "ur": "الخدروی کھجوریں - روایتی عراقی کھجوروں کی ایک قسم",
+      "bn": "আল-খাদরাউই খেজুর - একটি ঐতিহ্যবাহী ইরাকি খেজুরের জাত।",
+      "ms": "كورما الخضراوي - جنيس كورما تراديسيونال عراق",
+      "id": "Kurma Al-Khadrawi - varietas kurma tradisional Irak."
     },
     "origin": {
       "ar": "العراق · أمريكا",
@@ -3037,16 +3037,16 @@
       "fr": "Irak · USA"
     },
     "intro": {
-      "ar": "من عائلة الخضراوي، تُشبهها في الملمس والطعم لكنها أشد لزوجة ورطوبة.\nتحتفظ بقوامها عند الطهي بفضل السكريات المحوّلة، ما يجعلها مرغوبة لدى الحلوانيين لملامحها الواضحة.",
-      "en": "From the Khadrawy family, close in texture and taste yet extra-gooey and moist. Invert sugars keep it pliant through baking, which made it a favourite with bakers for its well-defined features.",
-      "fr": "De la famille de la Khadrawy, proche en texture et en goût mais extra-fondante et humide. Les sucres inversés la gardent moelleuse à la cuisson, ce qui en fait une favorite des pâtissiers pour ses arêtes bien dessinées."
+      "ar": "من عائلة الخضراوي، قريبة منها في الملمس والطعم، ذات قوام لزج ورطب.\nتُستخدم في الحلويات لملامحها الواضحة.",
+      "en": "From the Khadrawy family, close in texture and taste, with a sticky, moist flesh. Used in pastries for its well-defined shape.",
+      "fr": "De la famille de la Khadrawy, proche en texture et en goût, avec une chair collante et humide. Utilisée en pâtisserie pour sa forme bien dessinée."
     },
     "timeline": [
       {
         "label": {
-          "ar": "أصل عراقي",
-          "en": "Iraqi origin",
-          "fr": "Origine irakienne"
+          "ar": "العراق",
+          "en": "Iraq",
+          "fr": "Irak"
         },
         "text": {
           "ar": "— حوض البصرة.",
@@ -3073,9 +3073,9 @@
           "fr": "Aujourd'hui"
         },
         "text": {
-          "ar": "— مرجع للحلوانيين والمنتجين.",
-          "en": "— baking and grower reference.",
-          "fr": "— référence des pâtissiers et des producteurs."
+          "ar": "— استخدام في الحلويات.",
+          "en": "— used in pastries.",
+          "fr": "— utilisée en pâtisserie."
         }
       }
     ],
