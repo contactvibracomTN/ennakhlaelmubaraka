@@ -367,7 +367,7 @@
   },
   "announcement": {
     "label": "Delivery offers announcement",
-    "text": "Free delivery within Madinah for orders over 200 SAR"
+    "text": "Free delivery within Madinah for orders over {threshold} SAR"
   },
   "ajwa": {
     "eyebrow": "Our flagship date",

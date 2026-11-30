@@ -367,7 +367,7 @@
   },
   "announcement": {
     "label": "Publicité pour les offres de livraison",
-    "text": "Livraison gratuite � M�dine pour toute commande sup�rieure � 200 SAR"
+    "text": "Livraison gratuite à Médine pour toute commande supérieure à {threshold} SAR"
   },
   "ajwa": {
     "eyebrow": "La star de la gamme",

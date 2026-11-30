@@ -367,7 +367,7 @@
   },
   "announcement": {
     "label": "Iklan Penawaran Pengiriman",
-    "text": "Pengiriman gratis di dalam Madinah untuk pemesanan satu karton atau lebih."
+    "text": "Pengiriman gratis di dalam Madinah untuk pesanan di atas {threshold} SAR."
   },
   "ajwa": {
     "eyebrow": "Bintang Koleksi",

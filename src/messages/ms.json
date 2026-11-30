@@ -367,7 +367,7 @@
   },
   "announcement": {
     "label": "Pengumuman tawaran penghantaran",
-    "text": "Penghantaran percuma di Medina untuk pesanan satu karton atau lebih"
+    "text": "Penghantaran percuma di Madinah untuk pesanan melebihi {threshold} SAR"
   },
   "ajwa": {
     "eyebrow": "Bintang Koleksi",

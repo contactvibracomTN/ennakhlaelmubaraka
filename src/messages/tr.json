@@ -367,7 +367,7 @@
   },
   "announcement": {
     "label": "Teslimat teklifleri duyurusu",
-    "text": "Medina içinde bir koli veya daha fazla sipariş verdiğinizde ücretsiz teslimat."
+    "text": "Medine içinde {threshold} SAR üzeri siparişlerde ücretsiz teslimat."
   },
   "ajwa": {
     "eyebrow": "Koleksiyonun Yıldızı",
