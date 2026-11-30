@@ -17,7 +17,8 @@ import {
   hasSiteUrl,
   siteConfig,
 } from "@/lib/config/site.config";
-import { formatMoney } from "@/types/money";
+import { formatMoney, knownAmount } from "@/types/money";
+import { isPreparation } from "@/lib/data/publication";
 
 /** Pre-render every gift product in every locale (SSG). */
 export async function generateStaticParams() {
@@ -79,11 +80,12 @@ export default async function GiftDetailPage({
     localeTyped,
   );
 
-  const isDemo = product.contentStatus === "demo";
+  const isDemo = isPreparation(product);
+  const price = knownAmount(product.price);
   const showCompareAt =
-    product.price.amount > 0 &&
+    price !== null &&
     product.compareAtPrice != null &&
-    product.compareAtPrice.amount > product.price.amount &&
+    product.compareAtPrice.amount > price &&
     !isDemo;
 
   const jsonLd = {
@@ -136,6 +138,11 @@ export default async function GiftDetailPage({
                   {tg(`occasions.${product.occasion}`)}
                 </span>
               ) : null}
+              {isDemo ? (
+                <span className="rounded-full bg-ivory-deep px-3 py-1 text-xs font-semibold text-forest">
+                  {t("preparation")}
+                </span>
+              ) : null}
             </div>
 
             <h1 className="mt-4 font-arabic-display text-3xl font-bold leading-tight text-forest sm:text-4xl">
@@ -156,8 +163,8 @@ export default async function GiftDetailPage({
             <div className="mt-8 rounded-2xl border border-line bg-white p-5 sm:p-6">
               <div className="flex flex-wrap items-baseline justify-between gap-3">
                 <p className="font-arabic-display text-3xl font-bold text-forest">
-                  {product.price.amount > 0
-                    ? formatMoney[localeTyped](product.price.amount)
+                  {price !== null
+                    ? formatMoney[localeTyped](price)
                     : t("priceOnRequest")}
                 </p>
                 {/* A crossed-out price states a fact — "this was SAR X" — and no promotion

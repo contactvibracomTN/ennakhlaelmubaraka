@@ -7,7 +7,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useCart } from "@/context/cart-context";
 import { getCatalogProduct } from "@/lib/data/client-catalog";
-import { formatMoney } from "@/types/money";
+import { formatOptionalMoney, knownAmount } from "@/types/money";
 import {
   dateLineGradeLabel,
   dateLineUnitPrice,
@@ -64,14 +64,27 @@ export function CartDrawer() {
     })
     .filter((row): row is NonNullable<typeof row> => row !== null);
 
-  const subtotal = rows.reduce((sum, row) => {
-    const product = row.product;
-    const unitPrice =
-      product.kind === "date"
-        ? dateLineUnitPrice(product, row.item.weightKgs, row.item.gradeId)
-        : product.price.amount;
-    return sum + unitPrice * row.item.quantity;
-  }, 0);
+  const unitPrices = rows.map((row) =>
+    knownAmount(
+      row.product.kind === "date"
+        ? {
+            amount: dateLineUnitPrice(
+              row.product,
+              row.item.weightKgs,
+              row.item.gradeId,
+            ),
+            currency: "SAR",
+          }
+        : row.product.price,
+    ),
+  );
+  const hasUnknownPrice = unitPrices.some((price) => price === null);
+  const subtotal = hasUnknownPrice
+    ? null
+    : rows.reduce(
+        (sum, row, index) => sum + (unitPrices[index] ?? 0) * row.item.quantity,
+        0,
+      );
 
   if (!isOpen) return null;
 
@@ -128,7 +141,7 @@ export function CartDrawer() {
         ) : (
           <>
             <ul className="flex-1 space-y-3 overflow-y-auto px-5 py-4" role="list">
-              {rows.map(({ item, product, name, key }) => {
+              {rows.map(({ item, product, name, key }, rowIndex) => {
                 const href =
                   product.kind === "date"
                     ? product.varietySlug === "ajwa"
@@ -143,11 +156,9 @@ export function CartDrawer() {
                   product.kind === "date" && item.gradeId != null
                     ? dateLineGradeLabel(product, item.gradeId, locale)
                     : null;
-                const unitPrice =
-                  product.kind === "date"
-                    ? dateLineUnitPrice(product, item.weightKgs, item.gradeId)
-                    : product.price.amount;
-                const lineTotal = unitPrice * item.quantity;
+                const unitPrice = unitPrices[rowIndex];
+                const lineTotal =
+                  unitPrice === null ? null : unitPrice * item.quantity;
                 return (
                   <li
                     key={key}
@@ -256,12 +267,20 @@ export function CartDrawer() {
                           </button>
                         </div>
                         <p className="text-xs font-semibold text-forest">
-                          {formatMoney[locale](unitPrice)}{" "}
+                          {formatOptionalMoney(
+                            locale,
+                            unitPrice,
+                            tp("priceOnRequest"),
+                          )}{" "}
                           <span className="text-muted/70">
                             × {item.quantity}
                           </span>
                           <span className="block text-[0.7rem] text-muted">
-                            {formatMoney[locale](lineTotal)}
+                            {formatOptionalMoney(
+                              locale,
+                              lineTotal,
+                              tp("priceOnRequest"),
+                            )}
                           </span>
                         </p>
                       </div>
@@ -275,7 +294,7 @@ export function CartDrawer() {
               <dl className="flex items-center justify-between text-sm">
                 <dt className="text-muted">{t("subtotal")}</dt>
                 <dd className="font-arabic-display text-lg font-bold text-forest">
-                  {formatMoney[locale](subtotal)}
+                  {formatOptionalMoney(locale, subtotal, tp("priceOnRequest"))}
                 </dd>
               </dl>
               <Link

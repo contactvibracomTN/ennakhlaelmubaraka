@@ -28,11 +28,12 @@ export interface Cart {
 export const emptyCart: Cart = { items: [], coupon: undefined };
 
 export interface CartTotals {
-  subtotal: number;
+  /** `null` while any line has no confirmed price — never print SAR 0. */
+  subtotal: number | null;
   currency: Currency;
   discount: number;
   shipping: number;
-  total: number;
+  total: number | null;
 }
 
 /** GA4-friendly item shape shared by the cart and analytics (brief §25). */

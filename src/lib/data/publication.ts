@@ -28,3 +28,8 @@ export function isPublicContent(
   const publishedAt = Date.parse(item.date);
   return !Number.isFinite(publishedAt) || publishedAt <= now.getTime();
 }
+
+/** Demo/draft products are visible as concepts but never sold as ready stock. */
+export function isPreparation(item: { contentStatus: string }): boolean {
+  return item.contentStatus === "demo" || item.contentStatus === "draft";
+}

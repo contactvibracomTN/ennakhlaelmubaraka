@@ -104,8 +104,7 @@ export const businessFacts = {
   delivery: {
     confirmed: true,
     madinahFreeThresholdSar: 200,
-    /** Approximate fee below the threshold: indicative, quoted in conversation. */
-    madinahFeeSar: 20,
+    /** No verified fee below the threshold: quoted in conversation only. */
     feeConfirmed: false,
     outsideMadinahConfirmed: false,
   },
@@ -132,12 +131,13 @@ export const businessFacts = {
 export const FREE_DELIVERY_MADINAH_MIN_INVOICE_SAR =
   businessFacts.delivery.madinahFreeThresholdSar;
 
-/** Approximate Madinah delivery fee below the threshold (~20 RS — PO). */
-export const MADINAH_DELIVERY_FEE_SAR = businessFacts.delivery.madinahFeeSar;
-
-/** True when the cart subtotal qualifies for free Madinah delivery. */
-export function isFreeDeliveryEligible(subtotal: number): boolean {
-  return subtotal > FREE_DELIVERY_MADINAH_MIN_INVOICE_SAR;
+/**
+ * True when the cart subtotal qualifies for free Madinah delivery.
+ * `null` means at least one line has no confirmed price, so no promise can be
+ * made about the delivery fee.
+ */
+export function isFreeDeliveryEligible(subtotal: number | null): boolean {
+  return subtotal !== null && subtotal > FREE_DELIVERY_MADINAH_MIN_INVOICE_SAR;
 }
 
 /** Bulk-discount rule — REMOVED at launch by PO decision. */

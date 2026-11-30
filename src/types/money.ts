@@ -9,6 +9,24 @@ export interface Money {
 }
 
 /**
+ * A price of `0` means "not provided", not "free". Missing prices must be
+ * rendered with the localized `priceOnRequest` label instead of a number.
+ */
+export function knownAmount(value?: Money | null): number | null {
+  if (!value || !Number.isFinite(value.amount) || value.amount <= 0) return null;
+  return value.amount;
+}
+
+/** Render an unknown amount with a human label instead of a fake zero. */
+export function formatOptionalMoney(
+  locale: Locale,
+  amount: number | null,
+  fallback: string,
+): string {
+  return amount === null ? fallback : formatMoney[locale](amount);
+}
+
+/**
  * Helpers for consistent price rendering (no rounding surprises).
  * `ar` renders "ر.س" (Arabic style); every other locale renders "SAR",
  * matching how the v2.1 site displayed prices on its non-Arabic pages.

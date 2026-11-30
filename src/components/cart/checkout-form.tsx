@@ -7,7 +7,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useCart } from "@/context/cart-context";
 import { isDateProduct, type Product } from "@/types/product";
 import type { DeliveryMode, OrderDraft, PaymentMethod } from "@/types/checkout";
-import { formatMoney } from "@/types/money";
+import { formatOptionalMoney, knownAmount } from "@/types/money";
 import { dateLineUnitPrice } from "@/lib/data/weight-price";
 import { isFreeDeliveryEligible } from "@/lib/config/promos";
 import type { Locale } from "@/lib/config/locales";
@@ -43,6 +43,7 @@ export function CheckoutForm({
   };
 }) {
   const t = useTranslations("checkout");
+  const tp = useTranslations("product");
   const router = useRouter();
   const locale = useLocale() as Locale;
   const { items, clear } = useCart();
@@ -69,18 +70,27 @@ export function CheckoutForm({
       .map((item) => {
         const product = byId.get(item.productId);
         if (!product) return null;
-        const unitPrice = isDateProduct(product)
-          ? dateLineUnitPrice(product, item.weightKgs, item.gradeId)
-          : product.price.amount;
+        const unitPrice = knownAmount(
+          isDateProduct(product)
+            ? {
+                amount: dateLineUnitPrice(
+                  product,
+                  item.weightKgs,
+                  item.gradeId,
+                ),
+                currency: "SAR",
+              }
+            : product.price,
+        );
         return { item, product, unitPrice };
       })
       .filter((row): row is NonNullable<typeof row> => row !== null);
   }, [items, byId]);
 
-  const subtotal = rows.reduce(
-    (sum, r) => sum + r.unitPrice * r.item.quantity,
-    0,
-  );
+  const hasUnknownPrice = rows.some((row) => row.unitPrice === null);
+  const subtotal = hasUnknownPrice
+    ? null
+    : rows.reduce((sum, r) => sum + (r.unitPrice ?? 0) * r.item.quantity, 0);
 
   if (success) {
     return (
@@ -376,14 +386,14 @@ export function CheckoutForm({
           <div className="flex items-center justify-between">
             <dt className="text-muted">{t("subtotal")}</dt>
             <dd className="font-semibold text-forest">
-              {formatMoney[locale](subtotal)}
+              {formatOptionalMoney(locale, subtotal, tp("priceOnRequest"))}
             </dd>
           </div>
           {delivery === "delivery" ? (
             <div className="flex items-center justify-between">
               <dt className="text-muted">{t("shipping")}</dt>
               <dd className="text-xs font-medium text-success">
-                {isFreeDeliveryEligible(subtotal)
+                {!hasUnknownPrice && isFreeDeliveryEligible(subtotal)
                   ? t("freeShipping")
                   : t("shippingToConfirm")}
               </dd>
@@ -392,7 +402,7 @@ export function CheckoutForm({
           <div className="flex items-center justify-between border-t border-line pt-3">
             <dt className="font-semibold text-forest">{t("total")}</dt>
             <dd className="font-arabic-display text-xl font-bold text-date-deep">
-              {formatMoney[locale](subtotal)}
+              {formatOptionalMoney(locale, subtotal, tp("priceOnRequest"))}
             </dd>
           </div>
         </dl>

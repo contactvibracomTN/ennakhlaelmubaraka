@@ -6,8 +6,9 @@ import { isDateProduct } from "@/types/product";
 import type { Product } from "@/types/product";
 import type { Locale } from "@/lib/config/locales";
 import { imageAlt, pick } from "@/lib/data";
-import { formatMoney } from "@/types/money";
+import { formatMoney, knownAmount } from "@/types/money";
 import { dateLineGradeLabel } from "@/lib/data/weight-price";
+import { isPreparation } from "@/lib/data/publication";
 
 /**
  * Product card (dates + gifts). Used on the homepage and in listings.
@@ -46,14 +47,24 @@ export async function ProductCard({
       : `/gifts/${product.slug}`;
 
   // Dates: the real per-kg range across grades (min–max); gifts: box price.
-  const shownPrice = isDateProduct(product)
-    ? product.grades && product.grades.length > 0
-      ? Math.min(...product.grades.map((g) => g.pricePerKg.amount))
-      : product.weightOptions.length > 0
-        ? Math.min(...product.weightOptions.map((w) => w.price.amount))
-        : product.price.amount
-    : product.price.amount;
-  const isDemo = product.contentStatus === "demo";
+  // A zero/negative amount means "not provided" — never display it as SAR 0.
+  const gradePrices = isDateProduct(product)
+    ? (product.grades ?? [])
+        .map((grade) => knownAmount(grade.pricePerKg))
+        .filter((amount): amount is number => amount !== null)
+    : [];
+  const weightPrices = isDateProduct(product)
+    ? product.weightOptions
+        .map((option) => knownAmount(option.price))
+        .filter((amount): amount is number => amount !== null)
+    : [];
+  const shownPrice =
+    gradePrices[0] !== undefined
+      ? Math.min(...gradePrices)
+      : weightPrices[0] !== undefined
+        ? Math.min(...weightPrices)
+        : knownAmount(product.price);
+  const isDemo = isPreparation(product);
 
   /**
    * The struck-through "was" price is only rendered for a REAL promotion.
@@ -66,28 +77,21 @@ export async function ProductCard({
    */
   const showCompareAt =
     !isDateProduct(product) &&
-    shownPrice > 0 &&
+    shownPrice !== null &&
     product.compareAtPrice != null &&
     product.compareAtPrice.amount > shownPrice &&
     !isDemo;
 
   // Multi-grade dates display the honest price range per kg (never "from").
-  // Single-grade dates show their exact per-kg price.
-  const gradePrices = isDateProduct(product)
-    ? product.grades && product.grades.length > 0
-      ? product.grades.map((g) => g.pricePerKg.amount)
-      : null
-    : null;
-
-  const priceText = isDateProduct(product)
-    ? gradePrices && gradePrices.length > 1
-      ? `${formatMoney[locale](Math.min(...gradePrices))}–${formatMoney[locale](Math.max(...gradePrices))}/${t("perKg")}`
-      : gradePrices
-        ? `${formatMoney[locale](gradePrices[0])}/${t("perKg")}`
-        : `${formatMoney[locale](shownPrice)}/${t("perKg")}`
-    : shownPrice > 0
-      ? formatMoney[locale](shownPrice)
-      : tp("priceOnRequest");
+  // Single-grade dates show their exact per-kg price. Missing prices are named.
+  const priceText =
+    shownPrice === null
+      ? tp("priceOnRequest")
+      : isDateProduct(product)
+        ? gradePrices.length > 1
+          ? `${formatMoney[locale](Math.min(...gradePrices))}–${formatMoney[locale](Math.max(...gradePrices))}/${t("perKg")}`
+          : `${formatMoney[locale](shownPrice)}/${t("perKg")}`
+        : formatMoney[locale](shownPrice);
 
   const grades = isDateProduct(product) ? product.grades ?? [] : [];
   const dateData = isDateProduct(product) ? product : null;
@@ -113,6 +117,13 @@ export async function ProductCard({
             {t("photoToConfirm")}
           </div>
         )}
+        {/* Concept products are labelled: no visitor should read them as
+            ready-to-ship stock just because they appear in the catalogue. */}
+        {isDemo ? (
+          <span className="absolute top-3 start-3 rounded-full bg-ivory px-2.5 py-1 text-[0.65rem] font-semibold text-forest shadow-sm">
+            {tp("preparation")}
+          </span>
+        ) : null}
         {/* Origin — visibly shown on every date card (PO 13/10/2026): Médine
             in forest/gold, Kingdom in bordeaux. Gifts don't carry it. */}
         {isDateProduct(product) ? (

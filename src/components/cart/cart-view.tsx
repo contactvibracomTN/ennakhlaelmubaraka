@@ -6,7 +6,7 @@ import { Minus, Plus, ShoppingCart, Trash2 } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useCart } from "@/context/cart-context";
 import { isDateProduct, type Product } from "@/types/product";
-import { formatMoney } from "@/types/money";
+import { formatOptionalMoney, knownAmount } from "@/types/money";
 import {
   dateLineGradeLabel,
   dateLineUnitPrice,
@@ -47,10 +47,12 @@ export function CartView({ products }: { products: Product[] }) {
         isDateProduct(product) && item.gradeId != null
           ? dateLineGradeLabel(product, item.gradeId, locale)
           : null;
-      const unitPrice = isDateProduct(product)
-        ? dateLineUnitPrice(product, item.weightKgs, item.gradeId)
-        : product.price.amount;
-      const lineTotal = unitPrice * item.quantity;
+      const unitPrice = knownAmount(
+        isDateProduct(product)
+          ? { amount: dateLineUnitPrice(product, item.weightKgs, item.gradeId), currency: "SAR" }
+          : product.price,
+      );
+      const lineTotal = unitPrice === null ? null : unitPrice * item.quantity;
       const href =
         product.kind === "date"
           ? product.varietySlug === "ajwa"
@@ -73,7 +75,10 @@ export function CartView({ products }: { products: Product[] }) {
     })
     .filter((row): row is NonNullable<typeof row> => row !== null);
 
-  const subtotal = rows.reduce((sum, r) => sum + r.lineTotal, 0);
+  const hasUnknownPrice = rows.some((row) => row.lineTotal === null);
+  const subtotal = hasUnknownPrice
+    ? null
+    : rows.reduce((sum, r) => sum + (r.lineTotal ?? 0), 0);
   const freeDelivery = isFreeDeliveryEligible(subtotal);
 
   if (items.length === 0 || rows.length === 0) {
@@ -176,7 +181,7 @@ export function CartView({ products }: { products: Product[] }) {
                   </div>
 
                   <p className="mt-1 text-xs text-muted">
-                    {formatMoney[locale](unitPrice)}{" "}
+                    {formatOptionalMoney(locale, unitPrice, tp("priceOnRequest"))}{" "}
                     <span className="opacity-60">× {item.quantity}</span>
                   </p>
 
@@ -220,7 +225,11 @@ export function CartView({ products }: { products: Product[] }) {
                       </button>
                     </div>
                     <p className="text-sm font-bold text-forest">
-                      {formatMoney[locale](lineTotal)}
+                      {formatOptionalMoney(
+                        locale,
+                        lineTotal,
+                        tp("priceOnRequest"),
+                      )}
                     </p>
                   </div>
                 </div>
@@ -238,13 +247,13 @@ export function CartView({ products }: { products: Product[] }) {
             <div className="flex items-center justify-between">
               <dt className="text-muted">{t("subtotal")}</dt>
               <dd className="font-semibold text-forest">
-                {formatMoney[locale](subtotal)}
+                {formatOptionalMoney(locale, subtotal, tp("priceOnRequest"))}
               </dd>
             </div>
             <div className="flex items-center justify-between">
               <dt className="text-muted">{t("shipping")}</dt>
               <dd className="text-xs font-medium text-success">
-                {freeDelivery
+                {freeDelivery && !hasUnknownPrice
                   ? t("freeShipping")
                   : t("shippingToConfirm")}
               </dd>
@@ -252,7 +261,7 @@ export function CartView({ products }: { products: Product[] }) {
             <div className="flex items-center justify-between border-t border-line pt-3">
               <dt className="font-semibold text-forest">{t("total")}</dt>
               <dd className="font-arabic-display text-xl font-bold text-date-deep">
-                {formatMoney[locale](subtotal)}
+                {formatOptionalMoney(locale, subtotal, tp("priceOnRequest"))}
               </dd>
             </div>
           </dl>

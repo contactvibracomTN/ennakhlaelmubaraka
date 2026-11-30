@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { ChevronDown, ShoppingCart } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { WhatsAppLogo } from "@/components/icons/whatsapp-logo";
-import { formatMoney } from "@/types/money";
+import { formatMoney, formatOptionalMoney, knownAmount } from "@/types/money";
 import { pick } from "@/lib/data";
 import { buildWhatsAppUrl } from "@/lib/config/site.config";
 import { useCart } from "@/context/cart-context";
@@ -31,9 +31,9 @@ const TIER_TONE: Record<GradeTier, string> = {
 /**
  * Order form (fiche produit dates — V3, PO 2026-09/10).
  *
- * Le client choisit d'abord le grade / calibre (prix réel PO au kilo — jamais
- * un descriptif inventé : le libellé du grade est son prix au kilo, sauf les
- * deux formes réelles du Soukari, مفتّل et رطب), puis saisit un poids en kg
+ * Le client choisit d'abord le grade / calibre (libellés descriptifs ; aucun
+ * prix n'est affiché tant que le propriétaire ne l'a pas validé), puis saisit
+ * un poids en kg
  * (champ éditable + emballages standard 0,5 · 1 · 3 · 7 · 20 kg). Le prix de
  * la ligne = prix du grade × kg, arrondi à la devise. Le grade choisi est
  * mémorisé par la ligne du panier (jamais de lignes séparées par grade).
@@ -69,8 +69,17 @@ export function WeightSelector({
   const wrapRef = useRef<HTMLDivElement>(null);
 
   const kg = parseWeightKg(raw);
-  const perKg = perKgFor(product, gradeId);
-  const price = kg != null ? dateLineUnitPrice(product, kg, gradeId) : null;
+  const perKg = knownAmount({
+    amount: perKgFor(product, gradeId),
+    currency: "SAR",
+  });
+  const price =
+    kg != null
+      ? knownAmount({
+          amount: dateLineUnitPrice(product, kg, gradeId),
+          currency: "SAR",
+        })
+      : null;
   const kgUnit = t("kg");
   const unavailable = product.availability === "out-of-stock";
   const selectedGrade = gradeFor(product, gradeId);
@@ -156,7 +165,11 @@ export function WeightSelector({
                   ) : null}
                   {pick(grade.label, locale)}
                   <span className="ms-1.5 opacity-70">
-                    {formatMoney[locale](grade.pricePerKg.amount)}
+                    {formatOptionalMoney(
+                      locale,
+                      knownAmount(grade.pricePerKg),
+                      t("priceOnRequest"),
+                    )}
                   </span>
                 </button>
               );
@@ -221,7 +234,14 @@ export function WeightSelector({
                       {formatWeightKg(locale, w, kgUnit)}
                     </span>
                     <span className="text-xs text-date-deep">
-                      {formatMoney[locale](dateLineUnitPrice(product, w, gradeId))}
+                      {formatOptionalMoney(
+                        locale,
+                        knownAmount({
+                          amount: dateLineUnitPrice(product, w, gradeId),
+                          currency: "SAR",
+                        }),
+                        t("priceOnRequest"),
+                      )}
                     </span>
                   </button>
                 </li>
@@ -240,19 +260,15 @@ export function WeightSelector({
       {/* Price */}
       <div className="mt-5">
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          {price != null ? (
-            <>
-              <span className="font-arabic-display text-3xl font-bold text-forest">
-                {formatMoney[locale](price)}
-              </span>
-              <span className="rounded-full bg-ivory-deep px-2.5 py-1 text-xs text-muted">
-                {formatWeightKg(locale, kg!, kgUnit)} · {t("pricePerKg")}{" "}
-                {formatMoney[locale](perKg)}
-              </span>
-            </>
-          ) : (
-            <span className="text-sm text-muted">—</span>
-          )}
+          <span className="font-arabic-display text-3xl font-bold text-forest">
+            {formatOptionalMoney(locale, price, t("priceOnRequest"))}
+          </span>
+          {perKg != null ? (
+            <span className="rounded-full bg-ivory-deep px-2.5 py-1 text-xs text-muted">
+              {formatWeightKg(locale, kg!, kgUnit)} · {t("pricePerKg")}{" "}
+              {formatMoney[locale](perKg)}
+            </span>
+          ) : null}
         </div>
       </div>
 
