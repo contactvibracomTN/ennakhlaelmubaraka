@@ -726,7 +726,7 @@
       "/media/uploads/1795607657114--600-.jpeg"
     ],
     "price": {
-      "amount": 0,
+      "amount": 25,
       "currency": "SAR"
     },
     "availability": "in-stock",
@@ -735,14 +735,14 @@
     "category": "sweets",
     "contents": [],
     "sizeLabel": {
-      "ar": "المقاس والسعر عند الطلب",
-      "en": "Size and price on request",
-      "fr": "Format et prix sur demande",
-      "tr": "Boyut ve fiyat talep üzerine",
-      "ur": "سائز اور قیمت درخواست پر",
-      "ms": "Saiz dan harga atas permintaan",
-      "bn": "আকার ও দাম অনুরোধে",
-      "id": "Ukuran dan harga sesuai permintaan"
+      "ar": "\t 600 جرام",
+      "en": "\t 600 grams",
+      "fr": "\t 600 grammes",
+      "tr": "\t 600 gram",
+      "ur": "\t 600 گرام",
+      "ms": "\t 600 gram",
+      "bn": "\t ৬০০ গ্রাম",
+      "id": "\t 600 gram"
     }
   },
   {
