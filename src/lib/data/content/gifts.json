@@ -1174,14 +1174,14 @@
       "id": "\t Kurma Sagai dengan Kacang Almond"
     },
     "teaser": {
-      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
-      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
-      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
-      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
-      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
-      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
-      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
-      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
+      "ar": "استمتعوا بمزيج رائع يجمع بين حلاوة تمر السكري الطبيعية وقرمشة اللوز الغني، ليمنحكم مذاقاً لا يُقاوم وقواماً مميزاً.",
+      "en": "\t\nEnjoy a wonderful blend of the natural sweetness of Sukkari dates and the rich crunch of almonds, offering an irresistible taste and a delightful texture",
+      "fr": "\t\nSavourez un délicieux mélange alliant la douceur naturelle des dattes Sukari au croquant des amandes, pour une saveur irrésistible et une texture exceptionnelle",
+      "tr": "Sukkari hurmalarının doğal tatlılığını bademin eşsiz kıtırlığıyla buluşturan bu harika karışımın karşı konulmaz lezzetinin ve özel dokusunun tadını çıkarın.",
+      "ur": "سکری کھجور کی قدرتی مٹھاس اور بادام کی خستگی کے بہترین امتزاج سے لطف اٹھائیں، جو آپ کو ایک لاجواب ذائقہ اور منفرد ساخت فراہم کرتا ہے۔",
+      "ms": "Nikmati gabungan istimewa kemanisan semula jadi kurma Sukari dengan kerangupan badam yang lazat, memberikan rasa yang tidak dapat ditolak dan tekstur yang istimewa.",
+      "bn": "সুক্কারি খেজুরের প্রাকৃতিক মিষ্টতা ও সুস্বাদু কাঠবাদামের মচমচে স্বাদের অপূর্ব মিশ্রণ উপভোগ করুন, যা এনে দেয় অসাধারণ স্বাদ ও অনন্য গঠন।",
+      "id": "Nikmati perpaduan istimewa antara manis alami kurma Sukari dan renyahnya kacang almond, menghadirkan cita rasa yang menggugah selera dan tekstur yang istimewa"
     },
     "description": {
       "ar": "اكتشفوا روعة تمر الصقعي باللوز، حيث تلتقي حلاوة التمر الطبيعية مع غنى اللوز في مزيج شهي يجمع بين المذاق الأصيل والجودة المميزة. يتميز بنكهته اللذيذة وقوامه الرائع، ليكون الخيار المثالي لتقديمه مع القهوة العربية وإثراء موائد الضيافة. شاركوا أحلى اللحظات مع الأهل والأحباب واستمتعوا بحلاوة لا تُقاوم في كل حبة.",
@@ -1197,7 +1197,7 @@
       "/media/uploads/1795616147545--.jpg"
     ],
     "price": {
-      "amount": 0,
+      "amount": 9,
       "currency": "SAR"
     },
     "availability": "in-stock",
