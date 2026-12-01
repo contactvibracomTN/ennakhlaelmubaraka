@@ -464,14 +464,25 @@
       "/media/uploads/1795536139391--2.webp"
     ],
     "price": {
-      "amount": 0,
+      "amount": 25,
       "currency": "SAR"
     },
     "availability": "in-stock",
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": [],
+    "contents": [
+      {
+        "ar": "500جرام",
+        "en": "500 grams",
+        "fr": "500 grammes",
+        "tr": "500 gram",
+        "ur": "500 گرام",
+        "ms": "500 gram",
+        "bn": "৫০০ গ্রাম",
+        "id": "500 gram"
+      }
+    ],
     "sizeLabel": {
       "ar": "المقاس والسعر عند الطلب",
       "en": "Size and price on request",
