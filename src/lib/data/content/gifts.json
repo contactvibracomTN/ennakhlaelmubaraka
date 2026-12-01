@@ -164,14 +164,14 @@
       "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
-      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
-      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
-      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
-      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
-      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
-      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
-      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
+      "ar": "زيت الحبة السوداء (أو زيت الكمون الأسود)، يُستخرج من بذور حبة البركة (Nigella sativa)، ويتميز بغناه بمركب الثيموكينون ومضادات الأكسدة. يُستخدم للعناية الخارجية بالبشرة والشعر، كما يمكن تناوله كمكمل غذائي مع مراعاة الاحتياطات الطبية اللازمة",
+      "en": "\nBlack seed oil (also known as black cumin oil) is extracted from Nigella sativa seeds and is rich in thymoquinone and antioxidants. It can be used externally for skin and hair care or taken as a dietary supplement, with appropriate medical precautions.",
+      "fr": "L'huile de nigelle (ou huile de cumin noir) est extraite des graines de Nigella sativa. Elle est riche en thymoquinone et en antioxydants. Elle s'utilise en application externe pour les soins de la peau et des cheveux, ou comme complément alimentaire, en respectant les précautions médicales nécessaires.",
+      "tr": "Çörek otu yağı (veya siyah kimyon yağı), Nigella sativa tohumlarından elde edilir ve timokinon ile antioksidanlar açısından zengindir. Cilt ve saç bakımında haricen kullanılabilir veya gerekli tıbbi önlemler alınarak gıda takviyesi olarak tüketilebilir.",
+      "ur": "کلونجی کا تیل (یا سیاہ زیرے کا تیل) Nigella sativa کے بیجوں سے حاصل کیا جاتا ہے اور تھائموقینون اور اینٹی آکسیڈنٹس سے بھرپور ہوتا ہے۔ اسے جلد اور بالوں کی بیرونی دیکھ بھال کے لیے استعمال کیا جا سکتا ہے یا طبی احتیاطی تدابیر کے ساتھ غذائی سپلیمنٹ کے طور پر لیا جا سکتا ہے۔",
+      "ms": "\n🇲🇾 Melayu\n\nMinyak habbatus sauda (atau minyak jintan hitam) diekstrak daripada biji Nigella sativa dan kaya dengan thymoquinone serta antioksidan. Ia boleh digunakan secara luaran untuk penjagaan kulit dan rambut atau diambil sebagai suplemen makanan dengan langkah berjaga-jaga perubatan yang sewajarnya.",
+      "bn": "কালোজিরার তেল (বা ব্ল্যাক কিউমিন অয়েল) Nigella sativa বীজ থেকে নিষ্কাশিত হয় এবং এতে থাইমোকুইনোন ও অ্যান্টিঅক্সিডেন্ট প্রচুর পরিমাণে রয়েছে। এটি ত্বক ও চুলের যত্নে বাহ্যিকভাবে ব্যবহার করা যায় অথবা প্রয়োজনীয় চিকিৎসাগত সতর্কতা মেনে খাদ্য-পরিপূরক হিসেবে গ্রহণ করা যায়।",
+      "id": "Minyak jintan hitam (atau minyak habbatussauda) diekstrak dari biji Nigella sativa dan kaya akan thymoquinone serta antioksidan. Minyak ini dapat digunakan secara luar untuk perawatan kulit dan rambut atau dikonsumsi sebagai suplemen makanan dengan memperhatikan tindakan pencegahan medis yang diperlukan."
     },
     "images": [
       "/media/uploads/1795614297568--.jpg",
@@ -179,7 +179,7 @@
       "/media/uploads/1795614309712-2-.webp"
     ],
     "price": {
-      "amount": 0,
+      "amount": 10,
       "currency": "SAR"
     },
     "availability": "preorder",
@@ -188,25 +188,25 @@
     "category": "oils",
     "contents": [
       {
-        "ar": "السعر عند الطلب",
-        "en": "Price on request",
-        "fr": "Prix sur demande",
-        "tr": "Fiyat talep üzerine",
-        "ur": "قیمت درخواست پر",
-        "ms": "Harga atas permintaan",
-        "bn": "দাম অনুরোধে জানানো হবে",
-        "id": "Harga sesuai permintaan"
+        "ar": "غير محمّص",
+        "en": "Unroasted",
+        "fr": "Non grillé",
+        "tr": "Kavrulmamış",
+        "ur": "بغیر بھنا ہوا",
+        "ms": "Tidak dipanggang",
+        "bn": "ভাজা নয়",
+        "id": "Tidak disangrai"
       }
     ],
     "sizeLabel": {
-      "ar": "المقاس والسعر عند الطلب",
-      "en": "Size and price on request",
-      "fr": "Format et prix sur demande",
-      "tr": "Boyut ve fiyat talep üzerine",
-      "ur": "سائز اور قیمت درخواست پر",
-      "ms": "Saiz dan harga atas permintaan",
-      "bn": "আকার ও দাম অনুরোধে",
-      "id": "Ukuran dan harga sesuai permintaan"
+      "ar": "125 مل",
+      "en": "\t 125 ml",
+      "fr": "125 ml",
+      "tr": "\t 125 ml",
+      "ur": "\t 125 ملی لیٹر",
+      "ms": "\t 125 ml",
+      "bn": "১২৫ মিলি",
+      "id": "\t 125 ml"
     },
     "isConceptual": true
   },
