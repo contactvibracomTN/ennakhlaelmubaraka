@@ -249,7 +249,7 @@
       "/media/uploads/1795536616152--300.jpg"
     ],
     "price": {
-      "amount": 20,
+      "amount": 0,
       "currency": "SAR"
     },
     "availability": "in-stock",
@@ -258,14 +258,24 @@
     "category": "sweets",
     "contents": [
       {
-        "ar": "150/300جرام",
-        "en": "150/300 grams",
-        "fr": "150/300 grammes",
-        "tr": "150/300 gram",
-        "ur": "150/300 گرام",
-        "ms": "150/300 gram",
-        "bn": "১৫০/৩০০ গ্রাম",
-        "id": "150/300 gram"
+        "ar": "السعر عند الطلب",
+        "en": "Price on request",
+        "fr": "Prix sur demande",
+        "tr": "Fiyat talep üzerine",
+        "ur": "قیمت درخواست پر",
+        "ms": "Harga atas permintaan",
+        "bn": "দাম অনুরোধে জানানো হবে",
+        "id": "Harga sesuai permintaan"
+      },
+      {
+        "ar": "السعر عند الطلب",
+        "en": "Price on request",
+        "fr": "Prix sur demande",
+        "tr": "Fiyat talep üzerine",
+        "ur": "قیمت درخواست پر",
+        "ms": "Harga atas permintaan",
+        "bn": "দাম অনুরোধে জানানো হবে",
+        "id": "Harga sesuai permintaan"
       }
     ],
     "sizeLabel": {
@@ -1224,7 +1234,7 @@
       "/media/uploads/1795616873366-whatsapp-image-2026-11-03-at-12.31.49-1-.jpeg"
     ],
     "price": {
-      "amount": 0,
+      "amount": 10,
       "currency": "SAR"
     },
     "availability": "in-stock",
