@@ -1110,14 +1110,25 @@
       "/media/uploads/1795615686192--400-.webp"
     ],
     "price": {
-      "amount": 0,
+      "amount": 7.5,
       "currency": "SAR"
     },
     "availability": "in-stock",
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": [],
+    "contents": [
+      {
+        "ar": "200/400/800جرام",
+        "en": "200/400/800 grams",
+        "fr": "200/400/800 grammes",
+        "tr": "200/400/800 gram",
+        "ur": "200/400/800 گرام",
+        "ms": "200/400/800 gram",
+        "bn": "২০০/৪০০/৮০০ গ্রাম",
+        "id": "200/400/800 gram"
+      }
+    ],
     "sizeLabel": {
       "ar": "200 / 400 / 800 غرام",
       "en": "200 / 400 / 800 Grams",
