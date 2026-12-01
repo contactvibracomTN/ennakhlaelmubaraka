@@ -898,31 +898,21 @@
       "id": "Maamoul Kurma Ajwa dengan Millet"
     },
     "teaser": {
-      "ar": "استمتعوا بمذاق الأصالة في كل قضمة",
-      "en": "Enjoy the taste of authenticity in every bite",
-      "fr": "Nikmati cita rasa autentik di setiap gigitan",
-      "tr": "Her lokmada geleneksel lezzetin tadını çıkarın",
-      "ur": "Nikmati keaslian rasa dalam setiap gigitan",
-      "ms": "Nikmati keaslian rasa dalam setiap gigitan",
-      "bn": "প্রতিটি কামড়ে উপভোগ করুন ঐতিহ্যের আসল স্বাদ!",
-      "id": "Nikmati cita rasa autentik di setiap gigitan!"
-    },
-    "description": {
-      "ar": "حلوى تقليدية لذيذة تجمع بين عجينة الدخن الغنية بالنكهة وحشوة عجوة التمر الطبيعية. يتميز بقوامه الهش ومذاقه الأصيل، حيث تمتزج حلاوة التمر مع النكهة المميزة للدخن لتمنحكم تجربة غنية ولذيذة في كل قضمة. ",
-      "en": "A delicious traditional pastry combining flavorful millet dough with a natural date paste filling. It stands out for its delicate texture and authentic taste, where the sweetness of dates blends perfectly with the unique flavor of millet, offering you a rich and delightful experience with every bite.",
-      "fr": "Une délicieuse pâtisserie traditionnelle qui associe une pâte de millet riche en saveurs à une garniture naturelle de pâte de dattes. Elle se distingue par sa texture fondante et son goût authentique, où la douceur des dattes se marie harmonieusement avec la saveur unique du millet pour vous offrir une expérience gourmande à chaque bouchée.",
-      "tr": "Lezzetli ve geleneksel bir tatlı olan bu maamoul, aroması zengin darı hamuru ve doğal hurma ezmesi dolgusu ile hazırlanır. Yumuşak dokusu ve otantik lezzetiyle hurmanın tatlılığı, darının kendine özgü aromasıyla mükemmel bir uyum yakalar ve her lokmada eşsiz bir lezzet sunar.",
-      "ur": "ایک مزیدار روایتی مٹھائی، جو ذائقے سے بھرپور باجرے کے آٹے اور قدرتی کھجور کے پیسٹ سے تیار کی جاتی ہے۔ اس کی نرم ساخت اور منفرد ذائقے میں کھجور کی مٹھاس اور باجرے کا خاص ذائقہ مل کر ہر لقمے کو مزیدار اور یادگار بنا دیتے ہیں۔",
-      "ms": "Kuih tradisional yang lazat, menggabungkan doh millet yang kaya dengan rasa bersama inti pes kurma semula jadi. Teksturnya yang lembut dan rasanya yang asli memadukan kemanisan kurma dengan rasa istimewa millet, memberikan pengalaman yang menyelerakan dalam setiap gigitan.",
-      "bn": "একটি সুস্বাদু ঐতিহ্যবাহী মিষ্টি, যা স্বাদে ভরপুর বাজরার আটা দিয়ে তৈরি এবং প্রাকৃতিক খেজুরের পুর দিয়ে ভরা। এর মচমচে গঠন ও আসল স্বাদে খেজুরের মিষ্টতা এবং বাজরার বিশেষ স্বাদ একসঙ্গে মিশে প্রতিটি কামড়ে এনে দেয় এক অনন্য তৃপ্তি।",
-      "id": "Kue tradisional yang lezat, memadukan adonan millet yang kaya rasa dengan isian pasta kurma alami. Memiliki tekstur lembut dan rasa autentik, perpaduan manisnya kurma dengan cita rasa khas millet memberikan pengalaman lezat di setiap gigitan."
+      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
+      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
+      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
+      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
+      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
+      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
+      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
+      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "images": [
       "/media/uploads/1795613554741--1.webp",
       "/media/uploads/1795613562219--.webp"
     ],
     "price": {
-      "amount": 15,
+      "amount": 0,
       "currency": "SAR"
     },
     "availability": "in-stock",
@@ -1264,14 +1254,14 @@
       "id": "Tamriya dengan Aneka Kacang"
     },
     "teaser": {
-      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
-      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
-      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
-      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
-      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
-      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
-      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
-      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
+      "ar": "",
+      "en": "",
+      "fr": "",
+      "tr": "",
+      "ur": "",
+      "ms": "",
+      "bn": "",
+      "id": ""
     },
     "images": [
       "/media/uploads/1795617251247--.webp"
