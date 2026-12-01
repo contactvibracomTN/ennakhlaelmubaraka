@@ -668,7 +668,7 @@
       "id": "Nikmati manisnya warisan tradisi dengan cita rasa yang tak tertahankan"
     },
     "description": {
-      "ar": "يعرض المت",
+      "ar": "",
       "en": "",
       "fr": "",
       "tr": "",
@@ -687,7 +687,7 @@
       "currency": "SAR"
     },
     "availability": "in-stock",
-    "contentStatus": "validated",
+    "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
     "contents": [],
@@ -700,7 +700,8 @@
       "ms": "\t 600 gram",
       "bn": "\t ৬০০ গ্রাম",
       "id": "\t 600 gram"
-    }
+    },
+    "isConceptual": true
   },
   {
     "id": "gift-mww51tmr",
