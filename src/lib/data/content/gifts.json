@@ -224,24 +224,24 @@
       "id": "Bubuk Kurma Ajwa"
     },
     "teaser": {
-      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
-      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
-      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
-      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
-      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
-      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
-      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
-      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
+      "ar": "\t\n",
+      "en": "\t\n",
+      "fr": "\t\n",
+      "tr": "\t\n",
+      "ur": "\t\n",
+      "ms": "\t\n",
+      "bn": "\t\n",
+      "id": "xxx"
     },
     "description": {
-      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
-      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
-      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
-      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
-      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
-      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
-      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
-      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
+      "ar": "\t\nمطحون نوى عجوة المدينة",
+      "en": "Ground Ajwa Date Seeds from Madinah",
+      "fr": "Noyaux de dattes Ajwa de Médine moulus",
+      "tr": "Öğütülmüş Medine Acve hurması çekirdeği",
+      "ur": "\t\nمدینہ عجوہ کھجور کی پسی ہوئی گٹھلیاں",
+      "ms": "Biji kurma Ajwa Madinah yang dikisar",
+      "bn": "মদিনার আজওয়া খেজুরের গুঁড়ো বিচি",
+      "id": "\t\nBiji kurma Ajwa Madinah yang dihaluskan"
     },
     "images": [
       "/media/uploads/1795536600152--150-.jpg",
@@ -249,44 +249,23 @@
       "/media/uploads/1795536616152--300.jpg"
     ],
     "price": {
-      "amount": 0,
+      "amount": 20,
       "currency": "SAR"
     },
     "availability": "in-stock",
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": [
-      {
-        "ar": "السعر عند الطلب",
-        "en": "Price on request",
-        "fr": "Prix sur demande",
-        "tr": "Fiyat talep üzerine",
-        "ur": "قیمت درخواست پر",
-        "ms": "Harga atas permintaan",
-        "bn": "দাম অনুরোধে জানানো হবে",
-        "id": "Harga sesuai permintaan"
-      },
-      {
-        "ar": "السعر عند الطلب",
-        "en": "Price on request",
-        "fr": "Prix sur demande",
-        "tr": "Fiyat talep üzerine",
-        "ur": "قیمت درخواست پر",
-        "ms": "Harga atas permintaan",
-        "bn": "দাম অনুরোধে জানানো হবে",
-        "id": "Harga sesuai permintaan"
-      }
-    ],
+    "contents": [],
     "sizeLabel": {
-      "ar": "المقاس والسعر عند الطلب",
-      "en": "Size and price on request",
-      "fr": "Format et prix sur demande",
-      "tr": "Boyut ve fiyat talep üzerine",
-      "ur": "سائز اور قیمت درخواست پر",
-      "ms": "Saiz dan harga atas permintaan",
-      "bn": "আকার ও দাম অনুরোধে",
-      "id": "Ukuran dan harga sesuai permintaan"
+      "ar": "150/300 جرام",
+      "en": "150/300 grams",
+      "fr": "150/300 grammes",
+      "tr": "150/300 gram",
+      "ur": "150/300 گرام",
+      "ms": "150/300 gram",
+      "bn": "১৫০/৩০০ গ্রাম",
+      "id": "150/300 gram"
     }
   },
   {
