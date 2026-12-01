@@ -33,11 +33,20 @@ export function buildPageMetadata(opts: {
     localesMeta.map((m) => [m.bcp47, `/${m.code}${suffix}`]),
   );
 
+  const base = siteConfig.siteUrl.replace(/\/$/, "");
   const absoluteImages =
     siteConfig.siteUrl.length > 0
-      ? images.map((src) => `${siteConfig.siteUrl}${src}`)
+      ? images.map((src) => `${base}${src}`)
       : undefined;
-  const hasImages = absoluteImages != null && absoluteImages.length > 0;
+  // The locale-level `opengraph-image` file covers every page under this
+  // locale, so a page without a bespoke hero still gets a real social image
+  // and the large-card treatment — never a localhost URL.
+  const resolvedImages =
+    absoluteImages != null && absoluteImages.length > 0
+      ? absoluteImages
+      : siteConfig.siteUrl.length > 0
+        ? [`${base}/${localeCode}/opengraph-image`]
+        : [];
 
   return {
     title,
@@ -50,11 +59,11 @@ export function buildPageMetadata(opts: {
       title,
       description,
       url: path,
-      ...(hasImages ? { images: absoluteImages } : {}),
+      ...(resolvedImages.length > 0 ? { images: resolvedImages } : {}),
     },
     twitter: {
-      card: hasImages ? "summary_large_image" : "summary",
-      ...(hasImages ? { images: absoluteImages } : {}),
+      card: resolvedImages.length > 0 ? "summary_large_image" : "summary",
+      ...(resolvedImages.length > 0 ? { images: resolvedImages } : {}),
     },
   };
 }

@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { buildPageMetadata } from "@/lib/seo";
+import { getBrandName, siteConfig } from "@/lib/config/site.config";
+import { jsonLd as serializeJsonLd } from "@/lib/json-ld";
+import type { Locale } from "@/lib/config/locales";
 import { Hero } from "@/components/home/hero";
 import { Categories } from "@/components/home/categories";
 import { AjwaShowcase } from "@/components/home/ajwa-showcase";
@@ -25,6 +28,25 @@ export default async function HomePage({
   const { locale } = await params;
   setRequestLocale(locale);
 
+  // Only confirmed facts enter structured data: name, address, WhatsApp and
+  // social profiles. No opening hours, price range or rating — none of those
+  // has been validated by the owner, so inventing them here would be worse
+  // than omitting them.
+  const localBusinessJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    name: getBrandName(locale as Locale),
+    url: siteConfig.siteUrl,
+    telephone: siteConfig.phoneDisplay,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: siteConfig.address.en,
+      addressLocality: "Madinah",
+      addressCountry: "SA",
+    },
+    sameAs: Object.values(siteConfig.socials).map((social) => social.url),
+  };
+
   return (
     <>
       <Hero />
@@ -36,6 +58,12 @@ export default async function HomePage({
       <GuideTeaser />
       <Testimonials />
       <StoryBand />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(localBusinessJsonLd),
+        }}
+      />
     </>
   );
 }

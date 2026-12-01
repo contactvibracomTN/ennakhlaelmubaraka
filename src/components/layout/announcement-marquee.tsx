@@ -1,5 +1,6 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { getDirection, routing } from "@/i18n/routing";
+import { businessFacts } from "@/config/site";
 import { Truck } from "lucide-react";
 
 /**
@@ -24,7 +25,13 @@ async function getLocalizedPromos(): Promise<Promo[]> {
   return Promise.all(
     routing.locales.map(async (locale) => {
       const t = await getTranslations({ locale, namespace: "announcement" });
-      return { locale, dir: getDirection(locale), text: t("text") };
+      return {
+        locale,
+        dir: getDirection(locale),
+        text: t("text", {
+          threshold: businessFacts.delivery.madinahFreeThresholdSar,
+        }),
+      };
     }),
   );
 }
@@ -85,7 +92,11 @@ export async function AnnouncementMarquee() {
     >
       {/* Assistive tech gets the visitor's own language once; the visual ribbon
           scrolls the offer through every language on purpose. */}
-      <span className="sr-only">{t("text")}</span>
+      <span className="sr-only">
+        {t("text", {
+          threshold: businessFacts.delivery.madinahFreeThresholdSar,
+        })}
+      </span>
       <div
         data-dir={dir}
         aria-hidden

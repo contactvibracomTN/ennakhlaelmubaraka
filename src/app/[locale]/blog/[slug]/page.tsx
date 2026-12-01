@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { getDirection, routing } from "@/i18n/routing";
 import { pick, staticBlogRepository } from "@/lib/data";
 import { buildPageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, jsonLd as serializeJsonLd } from "@/lib/json-ld";
 import { ProductCta } from "@/components/blog/product-cta";
 import { WhatsAppLogo } from "@/components/icons/whatsapp-logo";
 import { buildWhatsAppUrl } from "@/lib/config/site.config";
@@ -160,6 +161,7 @@ export default async function BlogArticlePage({
   setRequestLocale(locale);
 
   const t = await getTranslations("blog");
+  const tn = await getTranslations("nav");
   const localeTyped = locale as Locale;
   const post = await staticBlogRepository.getPost(slug);
   if (!post) notFound();
@@ -275,13 +277,13 @@ export default async function BlogArticlePage({
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(articleJsonLd) }}
       />
       {hasFaq ? (
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
+            __html: serializeJsonLd({
               "@context": "https://schema.org",
               "@type": "FAQPage",
               mainEntity: faq.map((entry) => ({
@@ -296,6 +298,21 @@ export default async function BlogArticlePage({
           }}
         />
       ) : null}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(
+            breadcrumbJsonLd([
+              { name: tn("home"), path: `/${locale}` },
+              { name: tn("blog"), path: `/${locale}/blog` },
+              {
+                name: pick(post.title, localeTyped),
+                path: `/${locale}/blog/${slug}`,
+              },
+            ]),
+          ),
+        }}
+      />
     </>
   );
 }

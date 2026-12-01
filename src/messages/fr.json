@@ -2,7 +2,7 @@
   "metadata": {
     "titleTemplate": "%s | Al Nakhlah Al Mubarakah — Dattes premium de Médine",
     "defaultTitle": "Al Nakhlah Al Mubarakah — Dattes premium de Médine",
-    "description": "Les plus belles dattes de Médine, sélections premium et coffrets cadeaux — dans l'esprit de l'hospitalité saoudienne."
+    "description": "Dattes et coffrets de la boutique Al Nakhlah Al Mubarakah au Marché central des dattes de Médine — renseignez-vous sur WhatsApp sur les variétés et les quantités."
   },
   "common": {
     "brand": "Al Nakhlah Al Mubarakah",
@@ -46,7 +46,7 @@
     "eyebrow": "Les dattes de Médine, un goût inoubliable",
     "titleLine1": "Dattes premium",
     "titleLine2": "du cœur de Médine",
-    "subtitle": "Une sélection choisie des plus belles dattes et des coffrets de luxe du Marché central des dattes de Médine.",
+    "subtitle": "Une sélection de dattes et de coffrets du Marché central des dattes de Médine.",
     "heroImageAlt": "Une sélection de dattes premium d'Al Nakhlah Al Mubarakah",
     "ctaOrderAjwaMedina": "Commander l'Ajwa de Médine",
     "ctaOrderAjwaAaliya": "Commander l'Ajwa Aaliya",
@@ -58,11 +58,11 @@
     "categoriesSubtitle": "Trois collections alliant authenticité et luxe, pour chaque occasion.",
     "reassuranceEyebrow": "Pourquoi Al Nakhlah Al Mubarakah",
     "reassuranceTitle": "Une qualité digne de l'hospitalité saoudienne",
-    "reassuranceSubtitle": "Nous sélectionnons nos variétés avec soin et gardons des prix transparents jusqu'à leur approbation finale.",
+    "reassuranceSubtitle": "Nous sélectionnons nos variétés avec soin, affichons les prix lorsqu'ils sont confirmés et vous pouvez vous renseigner sur WhatsApp.",
     "reassuranceItems": {
       "selection": {
         "title": "Variétés choisies",
-        "text": "Depuis le Marché central des dattes de Médine, nous sélectionnons les meilleures variétés saoudiennes."
+        "text": "Depuis le Marché central des dattes de Médine, nous proposons une sélection de variétés saoudiennes."
       },
       "gifting": {
         "title": "Des coffrets qui feront plaisir",
@@ -74,17 +74,17 @@
       },
       "transparency": {
         "title": "Transparence totale",
-        "text": "Nos prix sont les prix actuels de la boutique — chaque commande est confirmée avec vous dans la conversation."
+        "text": "Nous affichons les prix disponibles une fois confirmés, et chaque commande est confirmée avec vous dans la conversation."
       }
     },
     "stats": {
       "years": {
-        "value": "+25",
-        "label": "années d'expérience"
+        "value": "—",
+        "label": "années d’expérience (non disponibles)"
       },
       "clients": {
-        "value": "+2000",
-        "label": "clients satisfaits"
+        "value": "—",
+        "label": "clients satisfaits (non disponibles)"
       },
       "varieties": {
         "value": "19",
@@ -97,15 +97,15 @@
     },
     "demoPricesCta": "Contactez-nous pour confirmer les spécifications",
     "featuredEyebrow": "Nos coups de cœur",
-    "featuredTitle": "Meilleures ventes",
-    "featuredSubtitle": "Une sélection de nos dattes et coffrets les plus demandés.",
+    "featuredTitle": "Dans notre sélection",
+    "featuredSubtitle": "Une sélection de dattes et de coffrets présentés dans la boutique.",
     "viewAll": "Tout voir",
     "explore": "Explorer",
     "countDates": "{count} variétés",
     "countGifts": "{count} produits",
     "aboutEyebrow": "Notre histoire",
     "aboutTitle": "Au cœur du marché des dattes de Médine",
-    "aboutText": "Une boutique de dattes de Médine, acteur du commerce des dattes premium depuis des générations. Sélection manuelle, qualité garantie et service honnête — nous choisissons chaque variété nous-mêmes au Marché central des dattes.",
+    "aboutText": "Al Nakhlah Al Mubarakah est une boutique de dattes à Médine. Nous proposons plusieurs variétés saoudiennes, choisissons avec soin ce que nous présentons et vous servons directement sur WhatsApp.",
     "aboutCta": "Découvrir notre histoire",
     "sweetsTitle": "Douceurs"
   },
@@ -204,7 +204,8 @@
     "ajwaFamilyTitle": "Ajwa",
     "bulkOrderText": "Pour les commandes importantes (plus de 1 000 SAR) ou pour demander un diagnostic de coffret ou des commandes institutionnelles",
     "bulkOrderLink": "click here",
-    "priceOnRequest": "Prix sur demande"
+    "priceOnRequest": "Prix sur demande",
+    "preparation": "En préparation"
   },
   "cart": {
     "title": "Votre panier",
@@ -220,7 +221,7 @@
     "decrease": "Diminuer la quantité",
     "remove": "Retirer du panier",
     "freeShipping": "Gratuite à Médine (commandes supérieures à 200 SAR)",
-    "shippingToConfirm": "À confirmer (~20 SAR à Médine)"
+    "shippingToConfirm": "15 SAR à Médine ; dès 40 SAR ailleurs"
   },
   "checkout": {
     "title": "Finaliser la commande",
@@ -257,7 +258,7 @@
     "bankPending": "Les coordonnées du compte sont en cours de confirmation — nous vous enverrons les détails du virement sur WhatsApp.",
     "shipping": "Livraison",
     "freeShipping": "Gratuite à Médine (commandes supérieures à 200 SAR)",
-    "shippingToConfirm": "À confirmer (~20 SAR à Médine)"
+    "shippingToConfirm": "15 SAR à Médine ; dès 40 SAR ailleurs"
   },
   "contact": {
     "title": "Contactez-nous",
@@ -268,7 +269,7 @@
     "address": "Adresse",
     "atTheStore": "En magasin",
     "hours": "Horaires d'ouverture",
-    "hoursNote": "Les horaires d'ouverture seront publiés après vérification.",
+    "hoursNote": "Du lundi au dimanche, de 06 h 30 à 23 h 59.",
     "followUs": "Suivez-nous",
     "formTitle": "Envoyer un message",
     "formName": "Votre nom",
@@ -279,9 +280,9 @@
   "story": {
     "eyebrow": "Notre histoire",
     "title": "Du marché de Médine… à votre table",
-    "lead": "Al Nakhlah Al Mubarakah est une boutique familiale de dattes premium au cœur du Marché central des dattes de Médine.",
-    "body1": "Nous sélectionnons à la main chaque variété parmi les plus belles récoltes et veillons à ce qu'elle vous parvienne fraîche et soigneusement emballée, dans l'esprit de l'hospitalité saoudienne.",
-    "body2": "Pour nous, les dattes sont une part d'identité et d'histoire — aussi, au-delà de la vente, nous tenons un guide expliquant les origines, la saveur et la conservation de chaque variété, pour que vous choisissiez en confiance et en connaissance.",
+    "lead": "Al Nakhlah Al Mubarakah est une boutique de dattes au cœur du Marché central des dattes de Médine.",
+    "body1": "Nous choisissons avec soin les variétés que nous présentons et confirmons chaque commande avec vous avant préparation.",
+    "body2": "Nous proposons un guide pour vous aider à découvrir les variétés et leurs modes de conservation, afin de choisir en confiance.",
     "valuesTitle": "Des valeurs qui nous sont chères",
     "cta": "Découvrir nos collections",
     "visitUs": "Visiter notre boutique",
@@ -294,24 +295,24 @@
     "cta": "Vous n'avez pas trouvé votre réponse ? Contactez-nous directement sur WhatsApp.",
     "items": [
       {
-        "q": "Où livrez-vous ?",
-        "a": "La livraison à Médine est gratuite pour les commandes supérieures à 200 SAR ; en dessous, les frais (~20 SAR) sont convenus dans la conversation. Hors de Médine, la livraison est organisée avec vous sur WhatsApp selon la destination. Les détails et les délais sont convenus dans la conversation."
+        "q": "Où effectuez-vous vos livraisons ?",
+        "a": "La livraison est gratuite à Médine pour toute commande supérieure à 200 SAR. En dessous ou à égalité, les frais sont de 15 SAR. Hors Médine, les frais commencent à 40 SAR selon la destination ; nous organisons la livraison avec vous sur WhatsApp. Les horaires sont convenus par message."
       },
       {
-        "q": "Comment commander ?",
-        "a": "Ajoutez ce que vous souhaitez au panier, puis finalisez : choisissez le mode de réception et le mode de paiement, et envoyez-nous la commande. Elle devient un message WhatsApp prêt qui nous parvient directement."
+        "q": "Comment commander via WhatsApp ?",
+        "a": "Ajoutez les articles souhaités à votre panier, puis finalisez votre commande : choisissez votre mode de livraison et de paiement, et envoyez-nous votre commande par message WhatsApp."
       },
       {
         "q": "Vos prix sont-ils définitifs ?",
-        "a": "Les prix affichés sont les prix actuels de la boutique au kilo. Votre commande ne devient définitive qu'après confirmation avec vous dans la conversation (WhatsApp). Pour un prix exact selon la quantité, le poids et le calibre, demandez via WhatsApp ou en boutique."
+        "a": "Nous affichons un prix lorsqu'il est confirmé, sinon il est sur demande. Votre commande est définitive une fois confirmée via WhatsApp. Pour connaître le prix exact en fonction de la quantité, du poids et de la qualité, veuillez nous contacter via WhatsApp ou vous rendre en magasin."
       },
       {
-        "q": "Proposez-vous un emballage cadeau ?",
-        "a": "Nous emballons les commandes dans un emballage pratique qui protège les dattes pendant le transport, adapté au type, à la quantité et à l'occasion de la commande."
+        "q": "Proposez-vous un service d'emballage cadeau ?",
+        "a": "Nous emballons les commandes avec des emballages pratiques, capables de résister au transport et de préserver les fruits, et nous adaptons l'emballage au type, à la quantité et à l'adéquation de la commande."
       },
       {
-        "q": "Quelle est la différence entre les variétés de dattes ?",
-        "a": "Chaque variété a une saveur et une texture uniques. Parcourez le « Guide des dattes » pour découvrir chacune : origine, histoire, saveur et valeur nutritionnelle."
+        "q": "Quelles sont les différences entre les variétés de dattes ?",
+        "a": "Chaque variété possède un goût et une texture uniques. Consultez le « Guide des dattes » pour en savoir plus sur chaque variété : son origine, son histoire, sa saveur et sa valeur nutritionnelle."
       }
     ]
   },
@@ -350,7 +351,8 @@
     "faqTitle": "Questions fréquentes",
     "privacy": "Politique de confidentialité",
     "terms": "Conditions d'utilisation",
-    "legal": "Mentions légales"
+    "legal": "Mentions légales",
+    "cookieSettings": "Paramètres des témoins"
   },
   "whatsapp": {
     "greeting": "Bonjour Al Nakhlah Al Mubarakah 👋 Je souhaite me renseigner sur vos produits.",
@@ -362,22 +364,22 @@
     "twitterHandle": "",
     "siteName": "Al Nakhlah Al Mubarakah — Dattes premium de Médine",
     "openGraphTitle": "Al Nakhlah Al Mubarakah — Dattes premium de Médine",
-    "openGraphDescription": "Une sélection des plus belles dattes de Médine et des coffrets de luxe, commandez directement sur WhatsApp."
+    "openGraphDescription": "Une sélection de dattes de Médine et de coffrets, commandez directement sur WhatsApp."
   },
   "announcement": {
     "label": "Publicité pour les offres de livraison",
-    "text": "Livraison gratuite � M�dine pour toute commande sup�rieure � 200 SAR"
+    "text": "Livraison gratuite à Médine pour toute commande supérieure à {threshold} SAR"
   },
   "ajwa": {
     "eyebrow": "La star de la gamme",
     "title": "Ajwa de Médine",
-    "lead": "La datte que le Prophète ﷺ a distinguée par son nom : cultivée dans les jardins de Quba aux portes de Médine, la seule que la tradition prophétique crédite de vertus protectrices. Une petite baie noire, à la chair dense et fondante, d'une richesse exceptionnelle en antioxydants.",
+    "lead": "L'Ajwa de Médine est une variété que nous proposons au magasin n° 49 du Marché central des dattes. Renseignez-vous sur WhatsApp sur la quantité et le prix avant de commander.",
     "bullets": [
-      "Une petite baie noire au reflet soyeux, à la peau lisse.",
-      "Une chair dense, peu fibreuse, fondante en bouche.",
-      "Une richesse exceptionnelle en polyphénols — idéale pour l'iftar et l'accueil."
+      "Proposée depuis notre magasin du Marché central des dattes.",
+      "La quantité et le prix sont précisés dans une conversation WhatsApp.",
+      "Votre commande est confirmée avec vous avant préparation."
     ],
-    "priceLabel": "15–45 SAR/kg — confirmé dans la conversation",
+    "priceLabel": "Prix sur demande",
     "ctaBuy": "Commander l'Ajwa de Médine",
     "readArticles": "Lire sur le blog"
   },
@@ -412,35 +414,9 @@
   },
   "privacy": {
     "title": "Politique de confidentialité",
-    "intro": "Un résumé court et direct de ce que le paiement collecte, pourquoi, et de ce que nous ne collectons jamais.",
     "metaTitle": "Politique de confidentialité — Al Nakhlah Al Mubarakah",
-    "metaDescription": "Ce que notre paiement collecte et pourquoi, et ce que nous ne faisons jamais : pas de paiement en ligne, pas de partage, pas d'analytique.",
-    "sections": [
-      {
-        "heading": "Ce que nous collectons lors d'une commande",
-        "body": "Lorsqu'une commande est passée, nous collectons le nom, le numéro mobile, l'e-mail et l'adresse (retrait ou livraison). Aucune donnée de carte bancaire n'est collectée : le site n'accepte pas le paiement en ligne."
-      },
-      {
-        "heading": "Pourquoi",
-        "body": "Préparer la commande, vous écrire sur WhatsApp (reçu du virement), organiser le retrait ou la livraison, et répondre à toute question par e-mail."
-      },
-      {
-        "heading": "Ce que nous ne faisons jamais",
-        "body": "Nous ne vendons ni ne partageons vos données avec des tiers, ne les envoyons à aucun service publicitaire ou d'analyse, et ne les stockons pas hors des conversations propres de la boutique (WhatsApp et e-mail)."
-      },
-      {
-        "heading": "Conservation",
-        "body": "Les conversations de commande sont conservées par la boutique et supprimées sur demande. Pas de base clients générale."
-      },
-      {
-        "heading": "Contact",
-        "body": "Pour toute demande concernant vos données : WhatsApp +966 59 610 1097 ou nakhla.mubaraka26@gmail.com"
-      },
-      {
-        "heading": "Entité légale",
-        "body": "مؤسسة النخلة المباركة للتجارة — Registre commercial 7043497630, Médine."
-      }
-    ]
+    "metaDescription": "Ce que collectent la commande, le contact, les demandes de cadeaux et les avis, pourquoi, qui le reçoit et combien de temps il est conservé.",
+    "contentsLabel": "Sommaire de la politique"
   },
   "terms": {
     "title": "Conditions d'utilisation",
@@ -450,7 +426,7 @@
     "sections": [
       {
         "heading": "Commandes",
-        "body": "Les prix affichés sur le catalogue sont les prix en vigueur. Aucune commande n'est définitive tant qu'elle n'est pas confirmée avec vous dans la conversation (WhatsApp)."
+        "body": "Nous affichons un prix lorsqu'il est confirmé ; sinon, le prix est sur demande. Aucune commande n'est définitive tant qu'elle n'est pas confirmée avec vous dans la conversation (WhatsApp)."
       },
       {
         "heading": "Paiement",
@@ -529,7 +505,7 @@
   "testimonials": {
     "eyebrow": "Avis clients",
     "title": "Ce que disent nos clients",
-    "subtitle": "Des expériences réelles à la boutique de Médine et auprès de nos clients en ligne.",
+    "subtitle": "Partagez votre expérience avec nous ; après validation, nous pourrons la publier sur le site.",
     "average": "Note moyenne",
     "countLabel": "{count, plural, one {# avis} other {# avis}}",
     "emptyTitle": "Soyez le premier à partager votre expérience",
@@ -574,6 +550,17 @@
     "privacy": "En envoyant votre avis, vous acceptez sa publication avec votre nom, votre profession et votre nationalité après modération. Votre numéro WhatsApp reste privé.",
     "verified": "Client vérifié",
     "publishedOn": "Publié le {date}",
-    "starLabel": "{value} sur 5"
+    "starLabel": "{value} sur 5",
+    "publishConsent": "J’autorise la publication de mon nom, de ma fonction et de mon pays avec mon avis.",
+    "googleTitle": "Avis Google",
+    "googleSummary": "{rating}/5 · {count} avis",
+    "googleLink": "Voir les avis sur Google"
+  },
+  "consent": {
+    "title": "Vos préférences de confidentialité",
+    "body": "Nous utilisons Google Tag Manager et des outils de mesure d’audience uniquement si vous les acceptez. Vous pouvez changer votre choix à tout moment depuis le pied de page.",
+    "privacyLink": "Politique de confidentialité",
+    "accept": "Accepter",
+    "reject": "Refuser"
   }
 }

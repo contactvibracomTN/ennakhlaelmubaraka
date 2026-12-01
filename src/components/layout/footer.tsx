@@ -3,6 +3,7 @@ import { MapPin, Mail, ExternalLink } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { SocialLinks } from "@/components/layout/social-links";
 import { FooterFaqAccordion } from "@/components/layout/footer-faq-accordion";
+import { ConsentSettings } from "@/components/layout/consent-settings";
 import { WhatsAppLogo } from "@/components/icons/whatsapp-logo";
 import {
   buildWhatsAppUrl,
@@ -37,16 +38,19 @@ export async function Footer() {
       href: buildWhatsAppUrl(tw("greeting")),
       external: true,
       title: tn("whatsapp"),
+      ltr: true,
     },
     {
       icon: <Mail className="h-4 w-4" aria-hidden="true" />,
       label: tl("email"),
       content: siteConfig.email,
+      ltr: false,
     },
     {
       icon: <MapPin className="h-4 w-4" aria-hidden="true" />,
       label: tl("address"),
       content: getAddress(locale),
+      ltr: false,
     },
   ];
 
@@ -120,7 +124,13 @@ export async function Footer() {
                   >
                     {row.icon}
                   </span>
-                  <span className="leading-relaxed">{row.content}</span>
+                  {row.ltr ? (
+                    <bdi dir="ltr" className="leading-relaxed">
+                      {row.content}
+                    </bdi>
+                  ) : (
+                    <span className="leading-relaxed">{row.content}</span>
+                  )}
                 </>
               );
               return (
@@ -187,6 +197,7 @@ export async function Footer() {
             <Link href="/terms" className="transition-colors hover:text-gold">
               {t("terms")}
             </Link>
+            <ConsentSettings />
           </nav>
           <p>{t("madeWith")}</p>
         </div>

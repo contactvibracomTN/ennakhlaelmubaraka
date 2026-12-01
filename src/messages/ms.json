@@ -2,7 +2,7 @@
   "metadata": {
     "titleTemplate": "%s | Al Nakhlah Al Mubarakah — Kurma premium dari Madinah",
     "defaultTitle": "Al Nakhlah Al Mubarakah — Kurma premium dari Madinah",
-    "description": "Kurma terbaik Madinah, pilihan premium dan kotak hadiah — dalam semangat layanan tetamu Arab Saudi."
+    "description": "Kurma dan hadiah dari kedai Al Nakhlah Al Mubarakah di Pasar Kurma Pusat Madinah — tanya varieti dan kuantiti melalui WhatsApp."
   },
   "common": {
     "brand": "Al Nakhlah Al Mubarakah",
@@ -46,7 +46,7 @@
     "eyebrow": "Kurma Madinah, rasa yang tidak dapat dilupakan",
     "titleLine1": "Kurma premium",
     "titleLine2": "dari jantung Madinah",
-    "subtitle": "Pilihan kurma terbaik dan kotak hadiah mewah dari Pasar Kurma Pusat Madinah.",
+    "subtitle": "Pilihan kurma dan kotak hadiah dari Pasar Kurma Pusat Madinah.",
     "heroImageAlt": "Pilihan kurma premium Al Nakhlah Al Mubarakah",
     "ctaOrderAjwaMedina": "Pesan Ajwa Madinah",
     "ctaOrderAjwaAaliya": "Pesan Ajwa Aaliya",
@@ -58,11 +58,11 @@
     "categoriesSubtitle": "Tiga koleksi yang menggabungkan keaslian dan kemewahan, untuk setiap majlis.",
     "reassuranceEyebrow": "Mengapa Al Nakhlah Al Mubarakah",
     "reassuranceTitle": "Kualiti yang setimpal dengan layanan tetamu Arab Saudi",
-    "reassuranceSubtitle": "Kami memilih varieti kami dengan teliti dan mengekalkan harga yang telus sehingga kelulusan.",
+    "reassuranceSubtitle": "Kami memilih varieti dengan teliti, menunjukkan harga apabila disahkan, dan anda boleh bertanya melalui WhatsApp.",
     "reassuranceItems": {
       "selection": {
         "title": "Varieti terpilih",
-        "text": "Dari Pasar Kurma Pusat Madinah, kami memilih varieti Arab Saudi terbaik."
+        "text": "Dari Pasar Kurma Pusat Madinah, kami menawarkan pelbagai varieti Arab Saudi."
       },
       "gifting": {
         "title": "Kotak yang menggembirakan untuk dihadiah",
@@ -74,17 +74,17 @@
       },
       "transparency": {
         "title": "Ketelusan penuh",
-        "text": "Harga kami ialah harga semasa kedai — setiap pesanan disahkan dengan anda dalam perbualan."
+        "text": "Kami menunjukkan harga yang tersedia setelah disahkan, dan setiap tempahan disahkan dengan anda dalam perbualan."
       }
     },
     "stats": {
       "years": {
-        "value": "+25",
-        "label": "tahun pengalaman"
+        "value": "—",
+        "label": "tahun pengalaman (tidak tersedia)"
       },
       "clients": {
-        "value": "+2000",
-        "label": "pelanggan berpuas hati"
+        "value": "—",
+        "label": "pelanggan berpuas hati (tidak tersedia)"
       },
       "varieties": {
         "value": "19",
@@ -97,15 +97,15 @@
     },
     "demoPricesCta": "Hubungi kami untuk pengesahan spesifikasi",
     "featuredEyebrow": "Pilihan kami",
-    "featuredTitle": "Terlaris",
-    "featuredSubtitle": "Pilihan kurma dan kotak hadiah kami yang paling mendapat permintaan.",
+    "featuredTitle": "Dar koleksi kami",
+    "featuredSubtitle": "Pilihan kurma dan hadiah yang kami pamerkan di kedai.",
     "viewAll": "Lihat semua",
     "explore": "Terokai",
     "countDates": "{count} varieti",
     "countGifts": "{count} produk",
     "aboutEyebrow": "Kisah kami",
     "aboutTitle": "Di jantung pasar kurma Madinah",
-    "aboutText": "Kedai kurma Madinah yang bergiat dalam perdagangan kurma premium sejak turun-temurun. Pilihan tangan, kualiti terjamin dan perkhidmatan jujur — kami memilih sendiri setiap varieti di Pasar Kurma Pusat.",
+    "aboutText": "Al Nakhlah Al Mubarakah ialah kedai kurma di Madinah. Kami menawarkan pelbagai varieti Arab Saudi, memilih dengan teliti apa yang dipamerkan, dan berkhidmat terus melalui WhatsApp.",
     "aboutCta": "Ketahui kisah kami",
     "sweetsTitle": "Manisan"
   },
@@ -204,7 +204,8 @@
     "ajwaFamilyTitle": "Ajwa",
     "bulkOrderText": "For large orders (over 1,000 SAR) or to request box diagnosis or institutional orders",
     "bulkOrderLink": "click here",
-    "priceOnRequest": "Harga atas permintaan"
+    "priceOnRequest": "Harga atas permintaan",
+    "preparation": "Dalam penyediaan"
   },
   "cart": {
     "title": "Troli anda",
@@ -220,7 +221,7 @@
     "decrease": "Kurangkan kuantiti",
     "remove": "Keluarkan dari troli",
     "freeShipping": "Percuma di Madinah (invois melebihi SAR 200)",
-    "shippingToConfirm": "Sahkan dalam perbualan (~SAR 20 di Madinah)"
+    "shippingToConfirm": "15 SAR di Madinah; dari 40 SAR di luar"
   },
   "checkout": {
     "title": "Selesaikan pesanan",
@@ -257,7 +258,7 @@
     "bankPending": "Butiran akaun sedang disahkan — kami akan menghantar butiran pemindahan melalui WhatsApp.",
     "shipping": "Penghantaran",
     "freeShipping": "Percuma di Madinah (invois melebihi SAR 200)",
-    "shippingToConfirm": "Sahkan dalam perbualan (~SAR 20 di Madinah)"
+    "shippingToConfirm": "15 SAR di Madinah; dari 40 SAR di luar"
   },
   "contact": {
     "title": "Hubungi Kami",
@@ -268,7 +269,7 @@
     "address": "Alamat",
     "atTheStore": "Di kedai",
     "hours": "Waktu operasi",
-    "hoursNote": "Waktu operasi akan diterbitkan selepas pengesahan.",
+    "hoursNote": "Isnin–Ahad, 06.30–23.59.",
     "followUs": "Ikuti kami",
     "formTitle": "Hantar mesej",
     "formName": "Nama anda",
@@ -279,9 +280,9 @@
   "story": {
     "eyebrow": "Kisah kami",
     "title": "Dari pasar Madinah… ke meja anda",
-    "lead": "Al Nakhlah Al Mubarakah ialah kedai kurma premium milik keluarga di jantung Pasar Kurma Pusat Madinah.",
-    "body1": "Kami memilih sendiri setiap varieti daripada hasil terbaik dan memastikan ia sampai kepada anda segar serta dibungkus dengan teliti, dalam semangat layanan tetamu Arab Saudi.",
-    "body2": "Bagi kami, kurma adalah sebahagian daripada identiti dan sejarah — justeru di samping jualan, kami menyediakan panduan yang menerangkan asal, rasa dan penyimpanan setiap varieti, agar anda memilih dengan yakin dan berpengetahuan.",
+    "lead": "Al Nakhlah Al Mubarakah ialah kedai kurma di jantung Pasar Kurma Pusat Madinah.",
+    "body1": "Kami memilih dengan teliti varieti yang kami pamerkan dan mengesahkan setiap tempahan dengan anda sebelum disediakan.",
+    "body2": "Kami menyediakan panduan untuk membantu anda mengenali varieti dan cara penyimpanannya, agar anda boleh memilih dengan yakin.",
     "valuesTitle": "Nilai yang kami junjung",
     "cta": "Terokai koleksi kami",
     "visitUs": "Kunjungi kedai kami",
@@ -294,24 +295,24 @@
     "cta": "Tiada jawapan? Hubungi kami terus di WhatsApp.",
     "items": [
       {
-        "q": "Ke mana anda menghantar?",
-        "a": "Penghantaran di Madinah adalah percuma untuk invois melebihi SAR 200; di bawah itu, caj (~SAR 20) dipersetujui dalam perbualan. Di luar Madinah, penghantaran diatur dengan anda melalui WhatsApp mengikut destinasi. Butiran dan masa dipersetujui dalam perbualan."
+        "q": "Ke mana anda membuat penghantaran?",
+        "a": "Penghantaran dalam Madinah percuma untuk pesanan melebihi 200 SAR; untuk pesanan 200 SAR atau kurang, fi ialah 15 SAR. Di luar Madinah, fi bermula dari 40 SAR bergantung pada destinasi, dan kami mengatur penghantaran dengan anda melalui WhatsApp. Masa dipersetujui dalam perbualan."
       },
       {
-        "q": "Bagaimana cara.tempah?",
-        "a": "Tambah apa yang anda mahu ke dalam troli, kemudian lengkapkan pesanan: pilih cara anda menerima pesanan dan cara pembayaran, lalu hantarkan kepada kami. Pesanan menjadi mesej WhatsApp yang sedia dan terus sampai kepada kami."
+        "q": "Bagaimana saya boleh membuat pesanan melalui WhatsApp?",
+        "a": "Tambahkan barang yang anda inginkan ke dalam troli anda, kemudian lengkapkan pesanan anda: pilih kaedah penghantaran dan pembayaran anda, dan hantarkan pesanan anda kepada kami. Ia akan dihantar kepada kami sebagai mesej WhatsApp."
       },
       {
         "q": "Adakah harga anda muktamad?",
-        "a": "Harga yang dipaparkan ialah harga semasa kedai per kilogram. Pesanan anda menjadi muktamad setelah disahkan dengan anda dalam perbualan (WhatsApp). Untuk harga tepat mengikut kuantiti, berat dan gred, tanya melalui WhatsApp atau lawati kedai."
+        "a": "Harga ditunjukkan apabila telah disahkan; jika tidak, harga atas permintaan. Pesanan anda menjadi muktamad setelah disahkan melalui WhatsApp. Untuk harga yang tepat berdasarkan kuantiti, berat dan gred, sila bertanya melalui WhatsApp atau kunjungi kedai."
       },
       {
-        "q": "Adakah anda menyediakan pembungkusan hadiah?",
-        "a": "Kami membungkus pesanan dengan pembungkusan praktikal yang melindungi kurma semasa penghantaran, disesuaikan dengan jenis, kuantiti dan majlis pesanan."
+        "q": "Adakah anda menawarkan perkhidmatan pembalut hadiah?",
+        "a": "Kami membungkus pesanan dengan pembungkusan praktikal yang boleh menahan pengangkutan dan mengawet buah, dan kami menyelaras pembungkusan mengikut jenis, kuantiti dan kesesuaian pesanan."
       },
       {
-        "q": "Apakah perbezaan antara varieti kurma?",
-        "a": "Setiap varieti mempunyai rasa dan tekstur yang unik. Kenali setiap satu: asal, sejarah, rasa dan nilai nutrisi — diterangkan dalam « Panduan Kurma »."
+        "q": "Apakah perbezaan antara pelbagai jenis kurma?",
+        "a": "Setiap varieti mempunyai rasa dan tekstur yang tersendiri. Layari \"Panduan Kurma\" untuk mengetahui tentang setiap varieti: asal usul, kisah, rasanya dan nilai pemakanannya."
       }
     ]
   },
@@ -350,7 +351,8 @@
     "faqTitle": "Soalan Lazim",
     "privacy": "Dasar Privasi",
     "terms": "Syarat Penggunaan",
-    "legal": "Perundangan"
+    "legal": "Perundangan",
+    "cookieSettings": "Tetapan kuki"
   },
   "whatsapp": {
     "greeting": "Assalamualaikum Al Nakhlah Al Mubarakah 👋 Saya ingin bertanya tentang produk anda.",
@@ -362,22 +364,22 @@
     "twitterHandle": "",
     "siteName": "Al Nakhlah Al Mubarakah — Kurma premium dari Madinah",
     "openGraphTitle": "Al Nakhlah Al Mubarakah — Kurma premium dari Madinah",
-    "openGraphDescription": "Kurma terbaik Madinah dan kotak hadiah mewah — tempah terus melalui WhatsApp."
+    "openGraphDescription": "Kurma Madinah dan kotak hadiah — tempah terus melalui WhatsApp."
   },
   "announcement": {
     "label": "Pengumuman tawaran penghantaran",
-    "text": "Penghantaran percuma di Medina untuk pesanan satu karton atau lebih"
+    "text": "Penghantaran percuma di Madinah untuk pesanan melebihi {threshold} SAR"
   },
   "ajwa": {
     "eyebrow": "Bintang Koleksi",
     "title": "Ajwa Madinah",
-    "lead": "Kurma yang disebut khas oleh Nabi ﷺ: ditanam di kebun Quba di pintu Madinah, satu-satunya yang diriwayatkan memiliki kelebihan perlindungan. Buah hitam kecil; isi pekat yang meleleh dan kekayaan antioksidan yang luar biasa.",
+    "lead": "Ajwa Madinah ialah varieti yang kami tawarkan di kedai nombor 49, Pasar Kurma Pusat Madinah. Tanya jumlah dan harga melalui WhatsApp sebelum memesan.",
     "bullets": [
-      "Buah hitam kecil dengan kilau sutera dan kulit licin.",
-      "Isi pekat, kurang serat, meleleh di mulut.",
-      "Kekayaan polifenol yang luar biasa — sesuai untuk iftar dan jamuan."
+      "Ditawarkan dari kedai kami di Pasar Kurma Pusat.",
+      "Jumlah dan harga diterangkan dalam perbualan WhatsApp.",
+      "Tempahan disahkan dengan anda sebelum disediakan."
     ],
-    "priceLabel": "SAR 15–45/kg — disahkan dalam perbualan",
+    "priceLabel": "Harga atas permintaan",
     "ctaBuy": "Tempah Ajwa Madinah",
     "readArticles": "Lagi di blog"
   },
@@ -412,35 +414,9 @@
   },
   "privacy": {
     "title": "Dasar Privasi",
-    "intro": "Ringkasan ringkas yang jelas tentang data yang kami kumpul semasa pesanan, sebabnya, dan yang tidak pernah kami kumpul.",
     "metaTitle": "Dasar Privasi — Al Nakhlah Al Mubarakah",
-    "metaDescription": "Apa yang dikumpul oleh checkout kami dan mengapa, serta yang tidak pernah kami lakukan: tiada bayaran dalam talian, tiada perkongsian data, tiada analitik.",
-    "sections": [
-      {
-        "heading": "Data semasa pesanan",
-        "body": "Apabila pesanan dibuat kami mengumpul nama, nombor telefon, e-mel dan alamat (untuk ambil atau hantar). Tiada data kad kerana laman tidak menerima bayaran dalam talian."
-      },
-      {
-        "heading": "Sebabnya",
-        "body": "Menyediakan pesanan, menghubungi anda di WhatsApp (resit pindahan), mengatur ambilan/penghantaran dan membalas pertanyaan melalui e-mel."
-      },
-      {
-        "heading": "Yang tidak kami lakukan",
-        "body": "Kami tidak menjual atau berkongsi data dengan pihak ketiga, tidak menghantarnya ke perkhidmatan iklan/analitik, dan tidak menyimpannya di luar perbualan kedai (WhatsApp dan e-mel)."
-      },
-      {
-        "heading": "Penyimpanan",
-        "body": "Perbualan pesanan disimpan oleh kedai dan dipadam atas permintaan anda. Tiada pangkalan data pelanggan umum."
-      },
-      {
-        "heading": "Hubungi",
-        "body": "Untuk sebarang permintaan tentang data anda: WhatsApp +966 59 610 1097 atau nakhla.mubaraka26@gmail.com"
-      },
-      {
-        "heading": "Entiti sah",
-        "body": "مؤسسة النخلة المباركة للتجارة — Pendaftaran Komersial 7043497630, Madinah."
-      }
-    ]
+    "metaDescription": "Apa yang dikumpul oleh borang pesanan, hubungan, hadiah dan ulasan, mengapa, siapa menerimanya dan berapa lama disimpan.",
+    "contentsLabel": "Kandungan dasar"
   },
   "terms": {
     "title": "Syarat Penggunaan",
@@ -450,7 +426,7 @@
     "sections": [
       {
         "heading": "Pesanan",
-        "body": "Harga yang dipaparkan dalam katalog adalah harga semasa. Tiada pesanan muktamad sehingga disahkan dengan anda dalam perbualan (WhatsApp)."
+        "body": "Katalog menunjukkan harga yang telah disahkan; bagi produk lain, harga atas permintaan. Tiada pesanan muktamad sehingga disahkan dengan anda dalam perbualan (WhatsApp)."
       },
       {
         "heading": "Pembayaran",
@@ -529,7 +505,7 @@
   "testimonials": {
     "eyebrow": "Ulasan pelanggan",
     "title": "Apa kata pelanggan kami",
-    "subtitle": "Pengalaman sebenar di kedai kami di Madinah dan daripada pelanggan yang membeli dalam talian.",
+    "subtitle": "Kongsi pengalaman anda dengan kami; selepas semakan, kami mungkin mempamerkannya di laman web.",
     "average": "Purata penilaian",
     "countLabel": "{count, plural, one {# ulasan} other {# ulasan}}",
     "emptyTitle": "Jadilah yang pertama berkongsi pengalaman anda",
@@ -574,6 +550,17 @@
     "privacy": "Dengan menghantar ulasan, anda bersetuju ia diterbitkan bersama nama, pekerjaan dan kewarganegaraan anda selepas semakan. Nombor WhatsApp anda kekal peribadi.",
     "verified": "Pelanggan disahkan",
     "publishedOn": "Diterbitkan pada {date}",
-    "starLabel": "{value} daripada 5"
+    "starLabel": "{value} daripada 5",
+    "publishConsent": "Saya bersetuju nama, pekerjaan dan negara saya diterbitkan bersama ulasan saya.",
+    "googleTitle": "Ulasan Google",
+    "googleSummary": "{rating} daripada 5 · {count} ulasan",
+    "googleLink": "Lihat ulasan di Google"
+  },
+  "consent": {
+    "title": "Keutamaan privasi anda",
+    "body": "Kami menggunakan Google Tag Manager dan alat analitik hanya jika anda menerimanya. Anda boleh menukar pilihan bila-bila masa dari kaki laman.",
+    "privacyLink": "Dasar privasi",
+    "accept": "Terima",
+    "reject": "Tolak"
   }
 }

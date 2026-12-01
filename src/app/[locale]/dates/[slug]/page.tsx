@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { getDirection, routing } from "@/i18n/routing";
 import { hasSiteUrl, siteConfig } from "@/lib/config/site.config";
 import { buildPageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, jsonLd as serializeJsonLd } from "@/lib/json-ld";
 import {
   dateCategories,
   pick,
@@ -72,6 +73,7 @@ export default async function DateDetailPage({
   setRequestLocale(locale);
 
   const t = await getTranslations("product");
+  const tn = await getTranslations("nav");
   const localeTyped = locale as Locale;
 
   const product = await staticProductRepository.getProductBySlug(slug);
@@ -198,7 +200,19 @@ export default async function DateDetailPage({
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(
+            breadcrumbJsonLd([
+              { name: tn("home"), path: `/${locale}` },
+              { name: tn("dates"), path: `/${locale}/dates` },
+              { name, path: `/${locale}/dates/${slug}` },
+            ]),
+          ),
+        }}
       />
     </>
   );

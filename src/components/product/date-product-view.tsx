@@ -12,7 +12,7 @@
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { pick } from "@/lib/data/localize";
-import { formatMoney } from "@/types/money";
+import { formatOptionalMoney, knownAmount } from "@/types/money";
 import {
   dateLineGradeLabel,
   gradeFor,
@@ -99,7 +99,11 @@ export function DateProductView({
               {dateLineGradeLabel(product, selectedGrade.id, locale)}
             </span>
             <span className="text-date-deep">
-              {formatMoney[locale](selectedGrade.pricePerKg.amount)}
+              {formatOptionalMoney(
+                locale,
+                knownAmount(selectedGrade.pricePerKg),
+                t("priceOnRequest"),
+              )}
             </span>
           </p>
         ) : null}
@@ -226,7 +230,11 @@ export function DateProductView({
                       ) : null}
                       {dateLineGradeLabel(product, grade.id, locale)}
                       <span className="ms-1 opacity-70">
-                        {formatMoney[locale](grade.pricePerKg.amount)}
+                        {formatOptionalMoney(
+                          locale,
+                          knownAmount(grade.pricePerKg),
+                          t("priceOnRequest"),
+                        )}
                       </span>
                     </button>
                   ))}

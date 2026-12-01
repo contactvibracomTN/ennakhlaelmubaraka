@@ -4,7 +4,11 @@ import type { Locale } from "@/lib/config/locales";
 import { staticProductRepository } from "@/lib/data/product-repository";
 import { buildWhatsAppUrl } from "@/lib/config/site.config";
 import { bankTransferOrderLines } from "@/lib/config/bank";
-import { formatMoney } from "@/types/money";
+import { formatMoney, formatOptionalMoney, knownAmount } from "@/types/money";
+import {
+  FREE_DELIVERY_MADINAH_MIN_INVOICE_SAR,
+  businessFacts,
+} from "@/config/site";
 import { isDateProduct } from "@/types/product";
 import { pick } from "@/lib/data/localize";
 import {
@@ -24,9 +28,12 @@ import { isFreeDeliveryEligible } from "@/lib/config/promos";
 type OrderLabels = {
   prefix: string;
   subtotal: string;
+  priceOnRequest: string;
   deliveryFee: string;
   freeDelivery: string;
   shippingToConfirm: string;
+  madinahFee: string;
+  outsideFee: string;
   discount: string;
   total: string;
   customer: string;
@@ -46,9 +53,12 @@ const LABELS: Record<Locale, OrderLabels> = {
     // mirrors messages/ar.json whatsapp.orderPrefix
     prefix: "طلب جديد من موقع النخلة المباركة:",
     subtotal: "المجموع الفرعي",
+    priceOnRequest: "السعر عند الطلب",
     deliveryFee: "الشحن",
-    freeDelivery: "مجاني داخل المدينة المنورة (للفواتير أكثر من 200 ريال)",
-    shippingToConfirm: "يُؤكَّد في المحادثة (~20 ريال داخل المدينة)",
+    freeDelivery: "مجاني داخل المدينة المنورة (للفواتير أكثر من {threshold} ريال)",
+    shippingToConfirm: "يُؤكَّد في المحادثة",
+    madinahFee: "{fee} ريال داخل المدينة المنورة (للفواتير التي لا تتجاوز {threshold} ريال)",
+    outsideFee: "من {fee} ريال خارج المدينة المنورة حسب الجهة",
     discount: "الخصم",
     total: "الإجمالي",
     customer: "الاسم",
@@ -66,9 +76,12 @@ const LABELS: Record<Locale, OrderLabels> = {
     // mirrors messages/en.json whatsapp.orderPrefix
     prefix: "New order from Al Nakhlah Al Mubarakah website:",
     subtotal: "Subtotal",
+    priceOnRequest: "Price on request",
     deliveryFee: "Shipping",
-    freeDelivery: "Free within Madinah (invoices above SAR 200)",
-    shippingToConfirm: "To be confirmed in the conversation (~SAR 20 within Madinah)",
+    freeDelivery: "Free within Madinah (invoices above SAR {threshold})",
+    shippingToConfirm: "To be confirmed in conversation",
+    madinahFee: "{fee} SAR within Madinah (orders of SAR {threshold} or less)",
+    outsideFee: "From {fee} SAR outside Madinah, depending on destination",
     discount: "Discount",
     total: "Total",
     customer: "Name",
@@ -86,9 +99,12 @@ const LABELS: Record<Locale, OrderLabels> = {
     // mirrors messages/fr.json whatsapp.orderPrefix
     prefix: "Nouvelle commande depuis le site d'Al Nakhlah Al Mubarakah :",
     subtotal: "Sous-total",
+    priceOnRequest: "Prix sur demande",
     deliveryFee: "Livraison",
-    freeDelivery: "Gratuite à Médine (factures supérieures à 200 SAR)",
-    shippingToConfirm: "À confirmer dans la conversation (~20 SAR à Médine)",
+    freeDelivery: "Gratuite à Médine (factures supérieures à {threshold} SAR)",
+    shippingToConfirm: "À confirmer dans la conversation",
+    madinahFee: "{fee} SAR à Médine (commandes de {threshold} SAR ou moins)",
+    outsideFee: "À partir de {fee} SAR hors Médine, selon la destination",
     discount: "Remise",
     total: "Total",
     customer: "Nom",
@@ -106,9 +122,12 @@ const LABELS: Record<Locale, OrderLabels> = {
     // mirrors messages/tr.json whatsapp.orderPrefix
     prefix: "Al Nakhlah Al Mubarakah sitesinden yeni sipariş:",
     subtotal: "Ara toplam",
+    priceOnRequest: "Fiyat talep üzerine",
     deliveryFee: "Kargo",
-    freeDelivery: "Medine içinde ücretsiz (200 SAR üzeri faturalar)",
-    shippingToConfirm: "Sohbette onaylanacak (Medine içi ~20 SAR)",
+    freeDelivery: "Medine içinde ücretsiz ({threshold} SAR üzeri faturalar)",
+    shippingToConfirm: "Sohbette onaylanacak",
+    madinahFee: "Medine içinde {fee} SAR ({threshold} SAR ve altı siparişler)",
+    outsideFee: "Medine dışında destinasyona göre {fee} SAR'dan başlayan",
     discount: "İndirim",
     total: "Toplam",
     customer: "Ad",
@@ -126,9 +145,12 @@ const LABELS: Record<Locale, OrderLabels> = {
     // mirrors messages/ur.json whatsapp.orderPrefix
     prefix: "النخلۃ المبارکہ کی ویب سائٹ سے نیا آرڈر:",
     subtotal: "ذیلی کل",
+    priceOnRequest: "قیمت درخواست پر",
     deliveryFee: "شپنگ",
-    freeDelivery: "مدینہ میں مفت (200 ریال سے زیادہ کی انوائس)",
-    shippingToConfirm: "بات چیت میں تصدیق کی جائے گی (~20 ریال مدینہ)",
+    freeDelivery: "مدینہ میں مفت ({threshold} ریال سے زیادہ کی انوائس)",
+    shippingToConfirm: "بات چیت میں تصدیق کی جائے گی",
+    madinahFee: "مدینہ کے اندر {fee} ریال ({threshold} ریال یا اس سے کم انوائس)",
+    outsideFee: "مدینہ سے باہر منزل کے مطابق {fee} ریال سے",
     discount: "رعایت",
     total: "کل",
     customer: "نام",
@@ -146,9 +168,12 @@ const LABELS: Record<Locale, OrderLabels> = {
     // mirrors messages/id.json whatsapp.orderPrefix
     prefix: "Pesanan baru dari situs Al Nakhlah Al Mubarakah:",
     subtotal: "Subtotal",
+    priceOnRequest: "Harga sesuai permintaan",
     deliveryFee: "Pengiriman",
-    freeDelivery: "Gratis di Madinah (faktur di atas SAR 200)",
-    shippingToConfirm: "Dikonfirmasi dalam percakapan (~SAR 20 di Madinah)",
+    freeDelivery: "Gratis di Madinah (faktur di atas SAR {threshold})",
+    shippingToConfirm: "Dikonfirmasi dalam percakapan",
+    madinahFee: "{fee} SAR di Madinah (faktur {threshold} SAR atau kurang)",
+    outsideFee: "Mulai {fee} SAR di luar Madinah, tergantung tujuan",
     discount: "Diskon",
     total: "Total",
     customer: "Nama",
@@ -166,9 +191,12 @@ const LABELS: Record<Locale, OrderLabels> = {
     // mirrors messages/bn.json whatsapp.orderPrefix
     prefix: "আল নাখলাহ আল মুবারাকাহ ওয়েবসাইট থেকে নতুন অর্ডার:",
     subtotal: "সাবটোটাল",
+    priceOnRequest: "চাহিদা অনুযায়ী দাম",
     deliveryFee: "ডেলিভারি",
-    freeDelivery: "মদিনায় বিনামূল্যে (২০০ SAR-এর বেশি ইনভয়েস)",
-    shippingToConfirm: "কথোপকথনে নিশ্চিত করতে হবে (মদিনায় ~২০ SAR)",
+    freeDelivery: "মদিনায় বিনামূল্যে ({threshold} SAR-এর বেশি ইনভয়েস)",
+    shippingToConfirm: "কথোপকথনে নিশ্চিত করতে হবে",
+    madinahFee: "মদিনায় {fee} SAR ({threshold} SAR বা তার কম ইনভয়েস)",
+    outsideFee: "মদিনার বাইরে গন্তব্যের উপর নির্ভর করে {fee} SAR থেকে",
     discount: "ছাড়",
     total: "মোট",
     customer: "নাম",
@@ -186,9 +214,12 @@ const LABELS: Record<Locale, OrderLabels> = {
     // mirrors messages/ms.json whatsapp.orderPrefix
     prefix: "Pesanan baharu dari laman Al Nakhlah Al Mubarakah:",
     subtotal: "Subjumlah",
+    priceOnRequest: "Harga atas permintaan",
     deliveryFee: "Penghantaran",
-    freeDelivery: "Percuma di Madinah (invois melebihi SAR 200)",
-    shippingToConfirm: "Akan disahkan dalam perbualan (~SAR 20 di Madinah)",
+    freeDelivery: "Percuma di Madinah (invois melebihi SAR {threshold})",
+    shippingToConfirm: "Akan disahkan dalam perbualan",
+    madinahFee: "{fee} SAR dalam Madinah (invois {threshold} SAR atau kurang)",
+    outsideFee: "Dari {fee} SAR di luar Madinah, bergantung pada destinasi",
     discount: "Diskaun",
     total: "Jumlah",
     customer: "Nama",
@@ -203,6 +234,43 @@ const LABELS: Record<Locale, OrderLabels> = {
     kgUnit: "kg",
   },
 };
+
+/** True when the customer's city designates Madinah / المدينة المنورة. */
+function isMadinahCity(city?: string): boolean {
+  if (!city) return false;
+  return /المدينة|المدينه|medina|madinah/i.test(city.trim());
+}
+
+/**
+ * Delivery wording is built from the single source of truth in `src/config/site.ts`
+ * so a threshold or fee change never leaves a stale number in a WhatsApp message.
+ * Outside Madinah the confirmed figure is a floor, never a fixed quote.
+ */
+function deliveryCopy(locale: Locale, city?: string) {
+  const l = LABELS[locale];
+  const threshold = new Intl.NumberFormat(locale).format(
+    FREE_DELIVERY_MADINAH_MIN_INVOICE_SAR,
+  );
+  const madinahFee = new Intl.NumberFormat(locale).format(
+    businessFacts.delivery.madinahBelowThresholdFeeSar,
+  );
+  const outsideFee = new Intl.NumberFormat(locale).format(
+    businessFacts.delivery.outsideMadinahFromSar,
+  );
+
+  const shippingToConfirm = !city
+    ? l.shippingToConfirm
+    : isMadinahCity(city)
+      ? l.madinahFee
+          .replace("{fee}", madinahFee)
+          .replace("{threshold}", threshold)
+      : l.outsideFee.replace("{fee}", outsideFee);
+
+  return {
+    freeDelivery: l.freeDelivery.replace("{threshold}", threshold),
+    shippingToConfirm,
+  };
+}
 
 const DELIVERY: Record<Locale, { delivery: string; pickup: string }> = {
   ar: { delivery: "توصيل", pickup: "استلام من المتجر" },
@@ -280,6 +348,7 @@ export class MockCommerceProvider implements CommerceProvider {
     const { orderId, items, customer, delivery, payment, totals, locale } =
       draft;
     const l = LABELS[locale];
+    const deliveryText = deliveryCopy(locale, customer.city);
     const products = await this.getProducts();
     const byId = new Map(products.map((p) => [p.id, p]));
 
@@ -294,15 +363,18 @@ export class MockCommerceProvider implements CommerceProvider {
         product && isDateProduct(product) && item.gradeId != null
           ? dateLineGradeLabel(product, item.gradeId, locale)
           : "";
-      let unit = product?.price.amount ?? 0;
-      if (product && isDateProduct(product)) {
-        unit = dateLineUnitPrice(product, item.weightKgs, item.gradeId);
-      }
+      const unit = knownAmount(
+        product && isDateProduct(product)
+          ? { amount: dateLineUnitPrice(product, item.weightKgs, item.gradeId), currency: "SAR" }
+          : product?.price,
+      );
       const shownName = [name, weightLabel, gradeLabel]
         .filter(Boolean)
         .join(" ");
-      return `• ${shownName} × ${item.quantity} — ${formatMoney[locale](
-        unit * item.quantity,
+      return `• ${shownName} × ${item.quantity} — ${formatOptionalMoney(
+        locale,
+        unit === null ? null : unit * item.quantity,
+        l.priceOnRequest,
       )}`;
     });
 
@@ -312,21 +384,20 @@ export class MockCommerceProvider implements CommerceProvider {
       "",
       ...lines,
       "",
-      `${l.subtotal}: ${formatMoney[locale](totals.subtotal)}`,
-      /* Règle livraison (PO 2026-10) : gratuite à Médine quand la facture
-         dépasse 200 SAR ; sinon le tarif (~20 SAR) est confirmé dans la
-         conversation. Le retrait en magasin ne porte pas de ligne livraison. */
+      `${l.subtotal}: ${formatOptionalMoney(locale, totals.subtotal, l.priceOnRequest)}`,
+      /* Livraison gratuite à Médine seulement quand le sous-total est connu et
+         dépasse le seuil centralisé ; sinon le tarif est confirmé en conversation. */
       delivery === "delivery"
         ? isFreeDeliveryEligible(totals.subtotal)
-          ? `${l.deliveryFee}: ${l.freeDelivery}`
-          : `${l.deliveryFee}: ${l.shippingToConfirm}`
+          ? `${l.deliveryFee}: ${deliveryText.freeDelivery}`
+          : `${l.deliveryFee}: ${deliveryText.shippingToConfirm}`
         : "",
       /* La remise −10 % est retirée au lancement (PO 2026-10) — on n'imprime
          une ligne remise que si un montant y est réellement appliqué. */
       totals.discount > 0
         ? `${l.discount}: ${formatMoney[locale](totals.discount)}`
         : "",
-      `${l.total}: ${formatMoney[locale](totals.total)}`,
+      `${l.total}: ${formatOptionalMoney(locale, totals.total, l.priceOnRequest)}`,
       "",
       `${l.customer}: ${customer.name}`,
       `${l.phone}: ${customer.phone}`,

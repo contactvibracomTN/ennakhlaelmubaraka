@@ -2,7 +2,7 @@
   "metadata": {
     "titleTemplate": "%s | Al Nakhlah Al Mubarakah — Medine'den premium hurmalar",
     "defaultTitle": "Al Nakhlah Al Mubarakah — Medine'den premium hurmalar",
-    "description": "Medine'nin en seçkin hurmaları, premium seçkiler ve hediyelik kutular — Suudi misafirperverliği ruhuyla."
+    "description": "Medine Merkezi Hurma Pazarı'ndaki Al Nakhlah Al Mubarakah'dan hurma ve hediyeler — çeşitler ve miktarlar için WhatsApp'tan sorun."
   },
   "common": {
     "brand": "Al Nakhlah Al Mubarakah",
@@ -46,7 +46,7 @@
     "eyebrow": "Medine hurmaları, unutulmaz bir tat",
     "titleLine1": "Premium hurmalar",
     "titleLine2": "Medine'nin kalbinden",
-    "subtitle": "Medine Merkezi Hurma Pazarı'ndan özenle seçilmiş en iyi hurmalar ve lüks hediyelik kutular.",
+    "subtitle": "Medine Merkezi Hurma Pazarı'ndan hurmalar ve hediye kutuları.",
     "heroImageAlt": "Al Nakhlah Al Mubarakah premium hurma seçkisi",
     "ctaOrderAjwaMedina": "Medine Ajwa Sipariş Ver",
     "ctaOrderAjwaAaliya": "Ajwa Aaliya Sipariş Ver",
@@ -58,11 +58,11 @@
     "categoriesSubtitle": "Her durum için özgünlük ve lüksü bir araya getiren üç koleksiyon.",
     "reassuranceEyebrow": "Neden Al Nakhlah Al Mubarakah",
     "reassuranceTitle": "Suudi misafirperverliğine layık kalite",
-    "reassuranceSubtitle": "Çeşitlerimizi özenle seçiyor, fiyat onaylanana kadar şeffaf fiyatlar sunuyoruz.",
+    "reassuranceSubtitle": "Çeşitleri özenle seçiyor, fiyatları onaylandığında gösteriyor ve WhatsApp'tan soru alıyoruz.",
     "reassuranceItems": {
       "selection": {
         "title": "Özenle seçilmiş çeşitler",
-        "text": "Medine Merkez Hurma Pazarı'ndan en iyi Suudi çeşitlerini seçiyoruz."
+        "text": "Medine Merkez Hurma Pazarı'ndan çeşitli Suudi çeşitleri sunuyoruz."
       },
       "gifting": {
         "title": "Hediye etmesi keyifli kutular",
@@ -74,17 +74,17 @@
       },
       "transparency": {
         "title": "Tam şeffaflık",
-        "text": "Fiyatlarımız mağazanın güncel fiyatlarıdır — her sipariş sohbette sizinle onaylanır."
+        "text": "Fiyatları onaylandığında gösteriyor, her siparişi sohbette sizinle onaylıyoruz."
       }
     },
     "stats": {
       "years": {
-        "value": "+25",
-        "label": "yıllık deneyim"
+        "value": "—",
+        "label": "yıllık deneyim (mevcut değil)"
       },
       "clients": {
-        "value": "+2000",
-        "label": "memnun müşteri"
+        "value": "—",
+        "label": "memnun müşteri (mevcut değil)"
       },
       "varieties": {
         "value": "19",
@@ -97,15 +97,15 @@
     },
     "demoPricesCta": "Spesifikasyonları doğrulamak için iletişime geçin",
     "featuredEyebrow": "Öne çıkanlarımız",
-    "featuredTitle": "Çok satanlar",
-    "featuredSubtitle": "En çok talep edilen hurma ve hediyelik kutularımızdan bir seçki.",
+    "featuredTitle": "Koleksiyonumuzdan",
+    "featuredSubtitle": "Mağazamızda sunduğumuz hurma ve hediyelerden bir seçki.",
     "viewAll": "Tümünü gör",
     "explore": "Keşfet",
     "countDates": "{count} çeşit",
     "countGifts": "{count} ürün",
     "aboutEyebrow": "Hikayemiz",
     "aboutTitle": "Medine hurma pazarının kalbinde",
-    "aboutText": "Nesillerdir premium hurma ticaretiyle uğraşan bir Medine hurma dükkanı. Elle seçim, garantili kalite ve dürüst hizmet — her çeşidi Merkezi Hurma Pazarı'nda kendimiz seçiyoruz.",
+    "aboutText": "Al Nakhlah Al Mubarakah, Medine'de bir hurma dükkanıdır. Çeşitli Suudi çeşitleri sunar, sunduklarımızı özenle seçer ve doğrudan WhatsApp üzerinden hizmet veririz.",
     "aboutCta": "Hikayemizi keşfedin",
     "sweetsTitle": "Tatlılar"
   },
@@ -204,7 +204,8 @@
     "ajwaFamilyTitle": "Ajwa",
     "bulkOrderText": "For large orders (over 1,000 SAR) or to request box diagnosis or institutional orders",
     "bulkOrderLink": "click here",
-    "priceOnRequest": "Fiyat talep üzerine"
+    "priceOnRequest": "Fiyat talep üzerine",
+    "preparation": "Hazırlanıyor"
   },
   "cart": {
     "title": "Sepetiniz",
@@ -220,7 +221,7 @@
     "decrease": "Miktarı azalt",
     "remove": "Sepetten çıkar",
     "freeShipping": "Medine içinde ücretsiz (200 SAR üzeri faturalar)",
-    "shippingToConfirm": "Sohbette onaylanır (Medine içi ~20 SAR)"
+    "shippingToConfirm": "Medine'de 15 SAR; diğer yerlerde 40 SAR'dan başlayan"
   },
   "checkout": {
     "title": "Siparişi tamamla",
@@ -257,7 +258,7 @@
     "bankPending": "Hesap bilgileri doğrulanıyor — havale detaylarını WhatsApp üzerinden size göndereceğiz.",
     "shipping": "Kargo",
     "freeShipping": "Medine içinde ücretsiz (200 SAR üzeri faturalar)",
-    "shippingToConfirm": "Sohbette onaylanır (Medine içi ~20 SAR)"
+    "shippingToConfirm": "Medine'de 15 SAR; diğer yerlerde 40 SAR'dan başlayan"
   },
   "contact": {
     "title": "Bize Ulaşın",
@@ -268,7 +269,7 @@
     "address": "Adres",
     "atTheStore": "Mağazada",
     "hours": "Çalışma saatleri",
-    "hoursNote": "Çalışma saatleri doğrulandıktan sonra yayınlanacaktır.",
+    "hoursNote": "Pazartesi–Pazar, 06:30–23:59.",
     "followUs": "Bizi takip edin",
     "formTitle": "Mesaj gönder",
     "formName": "Adınız",
@@ -279,9 +280,9 @@
   "story": {
     "eyebrow": "Hikayemiz",
     "title": "Medine pazarından… sofranıza",
-    "lead": "Al Nakhlah Al Mubarakah, Medine Merkezi Hurma Pazarı'nın kalbinde aile işletmesi bir premium hurma dükkanıdır.",
-    "body1": "Her çeşidi en güzel hasatlardan elle seçiyor ve Suudi misafirperverliği ruhuyla taze ve özenle paketlenmiş şekilde size ulaştırıyoruz.",
-    "body2": "Bizim için hurmalar bir kimlik ve tarih parçasıdır — bu yüzden satışın ötesinde, her çeşidin kökenini, tadını ve saklanmasını anlatan bir rehber tutuyoruz; böylece bilinçli ve güvenle seçim yaparsınız.",
+    "lead": "Al Nakhlah Al Mubarakah, Medine Merkezi Hurma Pazarı'nda bir hurma dükkanıdır.",
+    "body1": "Sunduğumuz çeşitleri özenle seçiyor ve hazırlıktan önce her siparişi sizinle onaylıyoruz.",
+    "body2": "Çeşitleri ve saklama yöntemlerini tanımanıza yardımcı olan bir rehber sunuyoruz; böylece güvenle seçim yaparsınız.",
     "valuesTitle": "Bizim için değerli olanlar",
     "cta": "Koleksiyonlarımızı keşfedin",
     "visitUs": "Mağazamızı ziyaret edin",
@@ -294,24 +295,24 @@
     "cta": "Sorunuzun yanıtını bulamadınız mı? WhatsApp üzerinden doğrudan bize ulaşın.",
     "items": [
       {
-        "q": "Nereye teslimat yapıyorsunuz?",
-        "a": "Medine içinde 200 SAR üzeri faturalarda teslimat ücretsizdir; altında ücret (~20 SAR) sohbette kararlaştırılır. Medine dışında teslimat, varış noktasına göre WhatsApp üzerinden sizinle ayarlanır. Detaylar ve zamanlama sohbette kararlaştırılır."
+        "q": "Teslimat adresiniz neresi?",
+        "a": "Medine içinde 200 SAR üzeri siparişlerde teslimat ücretsizdir; 200 SAR ve altı siparişlerde ücret 15 SAR'dır. Medine dışında ücretler destinasyona göre 40 SAR'dan başlar ve teslimatı WhatsApp üzerinden sizinle düzenleriz. Zamanlar sohbette kararlaştırılır."
       },
       {
-        "q": "Nasıl sipariş veririm?",
-        "a": "İstediklerinizi sepete ekleyin, ardından siparişi tamamlayın: teslim ve ödeme yönteminizi seçip bize gönderin. Sipariş bize doğrudan ulaşan hazır bir WhatsApp mesajına dönüşür."
+        "q": "WhatsApp üzerinden nasıl sipariş verebilirim?",
+        "a": "Sepetinize istediğiniz ürünleri ekleyin, ardından siparişinizi tamamlayın: teslimat ve ödeme yöntemlerinizi seçin ve siparişinizi bize gönderin. Siparişiniz bize WhatsApp mesajı olarak iletilecektir."
       },
       {
         "q": "Fiyatlarınız kesin mi?",
-        "a": "Gösterilen fiyatlar mağazanın kilo başına güncel fiyatlarıdır. Siparişiniz, sohbette (WhatsApp) sizinle onaylandığında kesinleşir. Miktar, ağırlık ve sınıfa göre tam fiyat için WhatsApp'tan sorun veya mağazayı ziyaret edin."
+        "a": "Bir fiyat onaylandığında gösterilir; aksi hâlde fiyat talep üzerinedir. Siparişiniz WhatsApp üzerinden onaylandıktan sonra kesinleşir. Miktar, ağırlık ve kaliteye göre kesin fiyat için lütfen WhatsApp üzerinden iletişime geçin veya mağazayı ziyaret edin."
       },
       {
-        "q": "Hediye paketi sunuyor musunuz?",
-        "a": "Siparişleri, taşınma sırasında hurmayı koruyan ve siparişin türüne, miktarına ve vesilesine göre uyarlanan pratik bir ambalajda hazırlarız."
+        "q": "Hediye paketleme hizmeti sunuyor musunuz?",
+        "a": "Siparişleri, taşımaya dayanıklı ve meyveleri koruyan pratik ambalajlarla paketliyoruz ve ambalajı siparişin türüne, miktarına ve uygunluğuna göre koordine ediyoruz."
       },
       {
-        "q": "Hurma çeşitleri arasındaki fark nedir?",
-        "a": "Her çeşidin benzersiz bir tadı ve dokusu vardır. Her birini tanıyın: köken, tarih, tat ve besin değeri — « Hurma Rehberi »nde açıklanmaktadır."
+        "q": "Hurma çeşitleri arasındaki farklar nelerdir?",
+        "a": "Her çeşidin kendine özgü bir tadı ve dokusu vardır. Her çeşidin kökeni, hikayesi, lezzeti ve besin değeri hakkında bilgi edinmek için \"Hurma Rehberi\"ne göz atın."
       }
     ]
   },
@@ -350,7 +351,8 @@
     "faqTitle": "Sıkça Sorulan Sorular",
     "privacy": "Gizlilik Politikası",
     "terms": "Kullanım Koşulları",
-    "legal": "Yasal"
+    "legal": "Yasal",
+    "cookieSettings": "Çerez ayarları"
   },
   "whatsapp": {
     "greeting": "Merhaba Al Nakhlah Al Mubarakah 👋 Ürünleriniz hakkında bilgi almak istiyorum.",
@@ -362,22 +364,22 @@
     "twitterHandle": "",
     "siteName": "Al Nakhlah Al Mubarakah — Medine'den premium hurmalar",
     "openGraphTitle": "Al Nakhlah Al Mubarakah — Medine'den premium hurmalar",
-    "openGraphDescription": "Medine'nin en seçkin hurmaları ve lüks hediyelik kutular — WhatsApp'tan doğrudan sipariş verin."
+    "openGraphDescription": "Medine hurmaları ve hediye kutuları — WhatsApp'tan doğrudan sipariş verin."
   },
   "announcement": {
     "label": "Teslimat teklifleri duyurusu",
-    "text": "Medina içinde bir koli veya daha fazla sipariş verdiğinizde ücretsiz teslimat."
+    "text": "Medine içinde {threshold} SAR üzeri siparişlerde ücretsiz teslimat."
   },
   "ajwa": {
     "eyebrow": "Koleksiyonun Yıldızı",
     "title": "Medine Ajwa",
-    "lead": "Peygamber (s.a.v.) tarafından adıyla anılan hurma: Medine'nin kapısındaki Kuba bahçelerinde yetişir ve koruyucu faziletleri rivayet edilen tek çeşittir. Küçük siyah bir meyve; yoğun, eriyen eti ve olağanüstü antioksidan zenginliği.",
+    "lead": "Medine Ajwa, Medine Merkez Hurma Pazarı'ndaki 49 numaralı dükkanımızda sunduğumuz bir çeşittir. Sipariş vermeden önce miktar ve fiyatı WhatsApp'tan sorun.",
     "bullets": [
-      "Küçük siyah bir meyve; ipeksi parlaklık ve pürüzsüz kabuk.",
-      "Ağızda eriyen yoğun, az lifli et.",
-      "Olağanüstü polifenol zenginliği — iftar ve misafir ağırlama için ideal."
+      "Dükkanımızdan sunulur.",
+      "Miktar ve fiyat WhatsApp sohbetinde belirtilir.",
+      "Hazırlıktan önce siparişiniz sizinle onaylanır."
     ],
-    "priceLabel": "15–45 SAR/kg — sohbette onaylanır",
+    "priceLabel": "Fiyat talep üzerine",
     "ctaBuy": "Medine Ajwa Sipariş Ver",
     "readArticles": "Blogda daha fazlası"
   },
@@ -412,35 +414,9 @@
   },
   "privacy": {
     "title": "Gizlilik Politikası",
-    "intro": "Sipariş sırasında ne topladığımızın, nedeninin ve asla toplamadıklarımızın kısa ve açık özeti — gizli koşul yok.",
     "metaTitle": "Gizlilik Politikası — Al Nakhlah Al Mubarakah",
-    "metaDescription": "Checkout işlemimiz ne toplar ve neden; asla yapmadıklarımız: çevrimiçi ödeme yok, veri paylaşımı yok, analitik yok.",
-    "sections": [
-      {
-        "heading": "Siparişte toplananlar",
-        "body": "Sipariş verildiğinde ad, cep telefonu, e-posta ve adres (teslim alma veya kargo için) toplanır. Sitede çevrimiçi ödeme olmadığından kart bilgisi alınmaz."
-      },
-      {
-        "heading": "Neden",
-        "body": "Siparişi hazırlamak, WhatsApp'tan havale dekontu istemek, teslim almayı/kargoyu ayarlamak ve soruları e-postayla yanıtlamak için."
-      },
-      {
-        "heading": "Asla yapmadıklarımız",
-        "body": "Verilerinizi satmayız, üçüncü taraflarla paylaşmayız, reklam/analiz hizmetlerine göndermeyiz ve mağazanın kendi yazışmaları (WhatsApp/e-posta) dışında saklamayız."
-      },
-      {
-        "heading": "Saklama",
-        "body": "Sipariş yazışmaları mağazada tutulur ve isteğiniz üzerine silinir. Genel bir müşteri veritabanı yoktur."
-      },
-      {
-        "heading": "İletişim",
-        "body": "Verilerinizle ilgili her talepte: WhatsApp +966 59 610 1097 veya nakhla.mubaraka26@gmail.com"
-      },
-      {
-        "heading": "Tüzel kişilik",
-        "body": "مؤسسة النخلة المباركة للتجارة — Ticari Sicil 7043497630, Medine."
-      }
-    ]
+    "metaDescription": "Sipariş, iletişim, hediye ve yorum formlarının ne topladığı, neden, kimin aldığı ve ne kadar saklandığı.",
+    "contentsLabel": "Politika içindekiler"
   },
   "terms": {
     "title": "Kullanım Koşulları",
@@ -450,7 +426,7 @@
     "sections": [
       {
         "heading": "Siparişler",
-        "body": "Katalogdaki fiyatlar geçerli fiyatlardır. Hiçbir sipariş, sizinle konuşmada (WhatsApp) doğrulanmadan kesinleşmez."
+        "body": "Katalogda onaylanmış fiyatlar gösterilir; diğer ürünlerde fiyat talep üzerinedir. Hiçbir sipariş, sizinle konuşmada (WhatsApp) doğrulanmadan kesinleşmez."
       },
       {
         "heading": "Ödeme",
@@ -529,7 +505,7 @@
   "testimonials": {
     "eyebrow": "Müşteri yorumları",
     "title": "Müşterilerimiz ne diyor?",
-    "subtitle": "Medine'deki mağazamızdan ve online sipariş veren müşterilerimizden gerçek deneyimler.",
+    "subtitle": "Deneyiminizi bizimle paylaşın; incelemeden sonra site de yayınlayabiliriz.",
     "average": "Ortalama puan",
     "countLabel": "{count, plural, one {# yorum} other {# yorum}}",
     "emptyTitle": "Deneyiminizi paylaşan ilk kişi olun",
@@ -574,6 +550,17 @@
     "privacy": "Yorumunuzu göndererek, incelemeden sonra adınız, mesleğiniz ve uyruğunuzla yayınlanmasını kabul edersiniz. WhatsApp numaranız gizli kalır.",
     "verified": "Doğrulanmış müşteri",
     "publishedOn": "{date} tarihinde yayınlandı",
-    "starLabel": "5 üzerinden {value}"
+    "starLabel": "5 üzerinden {value}",
+    "publishConsent": "Yorumumla birlikte adımın, mesleğimin ve ülkemin yayımlanmasını kabul ediyorum.",
+    "googleTitle": "Google yorumları",
+    "googleSummary": "5 üzerinden {rating} · {count} yorum",
+    "googleLink": "Google'da yorumları gör"
+  },
+  "consent": {
+    "title": "Gizlilik tercihleriniz",
+    "body": "Google Tag Manager ve analitik araçlarını yalnızca kabul ederseniz kullanırız. Kararınızı altbilgiden istediğiniz zaman değiştirebilirsiniz.",
+    "privacyLink": "Gizlilik politikası",
+    "accept": "Kabul et",
+    "reject": "Reddet"
   }
 }
