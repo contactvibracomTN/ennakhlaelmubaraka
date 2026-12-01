@@ -758,28 +758,38 @@
       "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
     },
     "description": {
-      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
-      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
-      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
-      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
-      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
-      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
-      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
-      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
+      "ar": "زعتر طيبة هو مزيج تقليدي من التوابل والأعشاب في الشرق الأوسط، وخاصة بلاد الشام، يتكون أساساً من الزعتر أو الأوريغانو، وبذور السمسم المحمصة، والسماق.",
+      "en": "taiba Zaatar is a traditional Middle Eastern blend of spices and herbs, particularly popular in the Levant. It is mainly made of thyme or oregano, roasted sesame seeds, and sumac.",
+      "fr": "Le Zaatar Taiba est un mélange traditionnel d’épices et d’herbes du Moyen-Orient, particulièrement répandu au Levant. Il se compose principalement de thym ou d’origan, de graines de sésame grillées et de sumac",
+      "tr": "Taiba Zaatar, özellikle Levant bölgesinde yaygın olan geleneksel bir Orta Doğu baharat ve ot karışımıdır.Temel olarak kekik veya oregano, kavrulmuş susam tohumları ve sumaktan oluşur",
+      "ur": "طیبہ زعتر مشرقِ وسطیٰ، خصوصاً بلادِ شام کا ایک روایتی مصالحوں اور جڑی بوٹیوں کا مرکب ہے۔ یہ بنیادی طور پر زعتر یا اوریگانو، بھنے ہوئے تل اور سماق پر مشتمل ہوتا ہے۔",
+      "ms": "Taiba Zaatar merupakan campuran rempah-ratus dan herba tradisional Timur Tengah, khususnya dari wilayah Levant. Ia terdiri terutamanya daripada thyme atau oregano, biji bijan yang dipanggang, serta sumac.",
+      "bn": "তাইবা জা'তার মধ্যপ্রাচ্যের, বিশেষ করে লেভান্ত অঞ্চলের একটি ঐতিহ্যবাহী মসলা ও ভেষজের মিশ্রণ। এটি মূলত থাইম বা অরিগানো, ভাজা তিল এবং সুমাক দিয়ে তৈরি।",
+      "id": "Taiba Zaatar adalah campuran rempah dan herba tradisional Timur Tengah, khususnya di kawasan Levant.Bahan utamanya terdiri dari thyme atau oregano, biji wijen sangrai, dan sumac"
     },
     "images": [
       "/media/uploads/1795612183656--.jpg",
       "/media/uploads/1795612192909--300-.png"
     ],
     "price": {
-      "amount": 0,
+      "amount": 10,
       "currency": "SAR"
     },
     "availability": "in-stock",
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": []
+    "contents": [],
+    "sizeLabel": {
+      "ar": "\t 10 جرام",
+      "en": "\t 10 grams",
+      "fr": "\t 10 grammes",
+      "tr": "\t 10 gram",
+      "ur": "\t 10 گرام",
+      "ms": "\t 10 gram",
+      "bn": "১০ গ্রাম",
+      "id": "\t 10 gram"
+    }
   },
   {
     "id": "gift-mww5eedh",
