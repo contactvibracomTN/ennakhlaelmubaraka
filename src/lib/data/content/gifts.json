@@ -294,33 +294,33 @@
     "slug": "dukka",
     "name": {
       "ar": "دقة",
-      "en": "accuracy",
-      "fr": "précision",
-      "tr": "kesinlik",
-      "ur": "درستگی",
-      "ms": "ketepatan",
-      "bn": "নির্ভুলতা",
-      "id": "ketepatan"
+      "en": "Dukka",
+      "fr": "Dukkah",
+      "tr": "",
+      "ur": "",
+      "ms": "",
+      "bn": "",
+      "id": ""
     },
     "teaser": {
       "ar": "نكهة من تراث المدينة... وأصالة في كل لقمة",
-      "en": "A taste of the city's heritage... and authenticity in every bite",
-      "fr": "Un avant-goût du patrimoine de la ville… et de l’authenticité à chaque bouchée",
-      "tr": "Şehrin mirasının tadı... ve her lokmada özgünlük.",
-      "ur": "شہر کے ورثے کا ایک ذائقہ... اور ہر کاٹنے میں صداقت",
-      "ms": "Rasa warisan bandar... dan keaslian dalam setiap gigitan",
-      "bn": "শহরের ঐতিহ্যের স্বাদ... আর প্রতিটি কামড়ে খাঁটিত্বের ছোঁয়া।",
-      "id": "Cita rasa warisan kota... dan keaslian dalam setiap gigitan."
+      "en": "A taste of Madinah’s heritage… and authenticity in every bite",
+      "fr": "\t\nUne saveur issue du patrimoine de Médine… et une authenticité dans chaque bouchée",
+      "tr": "\t\nMedine'nin mirasından gelen bir lezzet… Her lokmada eşsiz bir gelenek",
+      "ur": "\t\t\nمدینہ کی ثقافت کا ذائقہ... اور ہر لقمے میں اصلیت",
+      "ms": "\nRasa warisan Madinah… keaslian dalam setiap suapan",
+      "bn": "\t\t\nমদিনার ঐতিহ্যের স্বাদ... প্রতিটি কামড়ে খাঁটি স্বাদ\n",
+      "id": "Cita rasa warisan Madinah… keaslian dalam setiap gigitan\n\n\n"
     },
     "description": {
-      "en": "Experience the heritage of Medina with authentic \"Daqqa,\" a unique spice blend that is an integral part of the cultural heritage and is traditionally served at Iftar and Suhoor. This blend consists of a balanced mix of roasted coriander, cumin, black pepper, and distinctive Medina salt, giving you a rich, aromatic flavor with an unparalleled, authentic character.",
+      "en": "Enjoy the heritage of Madinah with authentic “Dugga”, a unique blend of spices that is an essential part of the region’s cultural heritage, traditionally served at Iftar and Suhoor. This blend combines roasted coriander, cumin, black pepper, and distinctive Madinah salt in perfect balance, offering a rich, aromatic, and truly authentic flavor",
       "ar": "استمتع بتراث المدينة المنورة مع \"الدقة\" الأصلية؛ فهي مزيج توابل فريد يُعد جزءاً أساسياً من الموروث الثقافي، ويُقدم تقليدياً على مائدتي الإفطار والسحور. تتكون هذه الخلطة من مزيج متوازن من الكزبرة المحمصة، والكمون، والفلفل الأسود، وملح المدينة المنورة المميز، لتمنحك نكهة غنية وعطرية ذات طابع أصيل لا يُضاهى.",
-      "fr": "Découvrez le patrimoine de Médine avec l'authentique « Daqqa », un mélange d'épices unique, partie intégrante du patrimoine culturel et traditionnellement servi à l'Iftar et au Suhoor. Ce mélange se compose d'un équilibre parfait de coriandre grillée, de cumin, de poivre noir et du sel spécifique de Médine, offrant une saveur riche et aromatique au caractère authentique incomparable.",
-      "tr": "Medine'nin kültürel mirasının ayrılmaz bir parçası olan ve geleneksel olarak iftar ve sahurda sunulan eşsiz bir baharat karışımı olan otantik \"Daqqa\" ile Medine'nin mirasını deneyimleyin. Bu karışım, kavrulmuş kişniş, kimyon, karabiber ve kendine özgü Medine tuzunun dengeli bir karışımından oluşarak, eşsiz ve otantik bir karaktere sahip zengin ve aromatik bir lezzet sunar.",
-      "ur": "مستند \"دقّہ\" کے ساتھ مدینہ کے ورثے کا تجربہ کریں، ایک منفرد مصالحہ جات جو ثقافتی ورثے کا ایک لازمی حصہ ہے اور روایتی طور پر افطار اور سحری میں پیش کیا جاتا ہے۔ یہ مرکب بھنا ہوا دھنیا، زیرہ، کالی مرچ، اور مخصوص مدینہ نمک کے متوازن مکس پر مشتمل ہے، جو آپ کو بے مثال، مستند کردار کے ساتھ ایک بھرپور، خوشبودار ذائقہ فراہم کرتا ہے۔",
-      "ms": "Alami warisan Madinah dengan \"Daqqa\" yang asli, campuran rempah ratus unik yang merupakan sebahagian daripada warisan budaya dan secara tradisinya dihidangkan semasa berbuka puasa dan sahur. Campuran ini terdiri daripada campuran seimbang ketumbar panggang, jintan manis, lada hitam dan garam Madinah yang tersendiri, memberikan anda rasa yang kaya dan aromatik dengan karakter asli yang tiada tandingan.",
-      "bn": "খাঁটি 'দাক্কা'-র সাথে মদিনার ঐতিহ্যের অভিজ্ঞতা নিন। এটি একটি অনন্য মশলার মিশ্রণ যা সাংস্কৃতিক ঐতিহ্যের এক অবিচ্ছেদ্য অংশ এবং ঐতিহ্যগতভাবে ইফতার ও সাহুরে পরিবেশন করা হয়। এই মিশ্রণটিতে ভাজা ধনে, জিরা, গোলমরিচ এবং মদিনার স্বতন্ত্র লবণের একটি সুষম মিশ্রণ রয়েছে, যা আপনাকে এক অতুলনীয় ও খাঁটি বৈশিষ্ট্যসহ সমৃদ্ধ ও সুগন্ধময় স্বাদ প্রদান করে।",
-      "id": "Rasakan warisan Madinah dengan \"Daqqa\" otentik, campuran rempah unik yang merupakan bagian integral dari warisan budaya dan secara tradisional disajikan saat berbuka puasa dan sahur. Campuran ini terdiri dari perpaduan seimbang antara ketumbar panggang, jintan, lada hitam, dan garam Madinah yang khas, memberikan Anda cita rasa yang kaya dan aromatik dengan karakter otentik yang tak tertandingi."
+      "fr": "\t\nDécouvrez le patrimoine de Médine avec la « Dugga » authentique, un mélange d’épices unique qui fait partie intégrante du patrimoine culturel de la région et qui est traditionnellement servi lors de l’Iftar et du Suhoor. Ce mélange associe harmonieusement de la coriandre grillée, du cumin, du poivre noir et le sel caractéristique de Médine, pour offrir une saveur riche, parfumée et authentique incomparable.\n",
+      "tr": "\t\nMedine'nin kültürel mirasının bir parçası olan özgün «Dugga» ile Medine'nin geleneksel lezzetini keşfedin. İftar ve sahur sofralarında geleneksel olarak sunulan bu eşsiz baharat karışımı; kavrulmuş kişniş, kimyon, karabiber ve Medine'ye özgü tuzun dengeli birleşiminden oluşur. Zengin, aromatik ve eşsiz bir geleneksel lezzet sunar",
+      "ur": "\nمدینہ منورہ کی ثقافت اور ورثے کا لطف مستند «دقہ» کے ساتھ اٹھائیں۔ یہ منفرد مصالحوں کا امتزاج ہے جو ثقافتی ورثے کا ایک اہم حصہ ہے اور روایتی طور پر افطار اور سحری کے دسترخوان پر پیش کیا جاتا ہے۔ اس میں بھنا ہوا دھنیا، زیرہ، کالی مرچ اور مدینہ کا مخصوص نمک متوازن مقدار میں شامل ہیں، جو اسے بھرپور، خوشبودار اور منفرد روایتی ذائقہ عطا کرتے ہیں۔",
+      "ms": "\t\nNikmati warisan Madinah dengan “Dugga” asli, campuran rempah unik yang merupakan sebahagian penting daripada warisan budaya dan secara tradisinya dihidangkan ketika berbuka puasa dan sahur. Campuran ini menggabungkan ketumbar panggang, jintan putih, lada hitam dan garam istimewa Madinah dalam keseimbangan sempurna, menghasilkan rasa yang kaya, harum dan autentik.",
+      "bn": "\nআসল “দুগ্গা”-এর মাধ্যমে মদিনার ঐতিহ্য উপভোগ করুন। এটি একটি অনন্য মসলার মিশ্রণ, যা সাংস্কৃতিক ঐতিহ্যের গুরুত্বপূর্ণ অংশ এবং ঐতিহ্যগতভাবে ইফতার ও সাহরির সময় পরিবেশন করা হয়। এতে রয়েছে ভাজা ধনিয়া, জিরা, গোলমরিচ এবং মদিনার বিশেষ লবণের সুষম মিশ্রণ, যা সমৃদ্ধ, সুগন্ধি ও অনন্য স্বাদ প্রদান করে।\n",
+      "id": "\t\nNikmati warisan budaya Madinah dengan “Dugga” asli, perpaduan rempah unik yang menjadi bagian penting dari warisan budaya dan secara tradisional disajikan saat berbuka puasa dan sahur. Racikan ini terdiri dari ketumbar sangrai, jintan, lada hitam, dan garam khas Madinah yang berpadu sempurna, menghadirkan cita rasa kaya, harum, dan autentik."
     },
     "images": [
       "/media/uploads/1795606165167--90.jpg",
@@ -339,13 +339,13 @@
     "contents": [],
     "sizeLabel": {
       "ar": "متوفر حجم كبير وحجم صغير",
-      "en": "Available in large and small sizes",
-      "fr": "Disponible en grandes et petites tailles",
-      "tr": "Büyük ve küçük boyutlarda mevcuttur.",
-      "ur": "بڑے اور چھوٹے سائز میں دستیاب ہے۔",
-      "ms": "Terdapat dalam saiz besar dan kecil",
-      "bn": "বড় এবং ছোট আকারে পাওয়া যায়",
-      "id": "Tersedia dalam ukuran besar dan kecil."
+      "en": "\t Available in large and small sizes",
+      "fr": "Disponible en grand et petit format",
+      "tr": "Büyük ve küçük boy mevcut",
+      "ur": "بڑا اور چھوٹا سائز دستیاب ہے",
+      "ms": "\t Tersedia dalam saiz besar dan kecil",
+      "bn": "\t বড় ও ছোট সাইজ পাওয়া যায়",
+      "id": "\t Tersedia ukuran besar dan kecil"
     }
   },
   {
