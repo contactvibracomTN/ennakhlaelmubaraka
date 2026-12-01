@@ -657,7 +657,7 @@
       "/media/uploads/1795606981912--.jpg"
     ],
     "price": {
-      "amount": 0,
+      "amount": 7,
       "currency": "SAR"
     },
     "availability": "in-stock",
@@ -677,14 +677,14 @@
       }
     ],
     "sizeLabel": {
-      "ar": "المقاس والسعر عند الطلب",
-      "en": "Size and price on request",
-      "fr": "Format et prix sur demande",
-      "tr": "Boyut ve fiyat talep üzerine",
-      "ur": "سائز اور قیمت درخواست پر",
-      "ms": "Saiz dan harga atas permintaan",
-      "bn": "আকার ও দাম অনুরোধে",
-      "id": "Ukuran dan harga sesuai permintaan"
+      "ar": "150/300جرام",
+      "en": "\t 150/300 grams",
+      "fr": "150/300 grammes",
+      "tr": "\t 150/300 gram",
+      "ur": "\t 150/300 گرام",
+      "ms": "\t 150/300 gram",
+      "bn": "\t ১৫০/৩০০ গ্রাম",
+      "id": "\t 150/300 gram"
     }
   },
   {
