@@ -746,39 +746,46 @@
         "at": "2026-11-24T11:33:14.003Z"
       },
       "en": {
-        "status": "validated",
-        "by": "catalogue existant",
-        "at": "2026-11-24T11:33:14.003Z"
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-12-01T08:53:02.557Z",
+        "machine": true
       },
       "fr": {
-        "status": "validated",
-        "by": "catalogue existant",
-        "at": "2026-11-24T11:33:14.003Z"
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-12-01T08:53:02.558Z",
+        "machine": true
       },
       "tr": {
-        "status": "validated",
-        "by": "catalogue existant",
-        "at": "2026-11-24T16:10:25.525Z"
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-12-01T08:53:02.558Z",
+        "machine": true
       },
       "ur": {
-        "status": "validated",
-        "by": "catalogue existant",
-        "at": "2026-11-24T16:10:25.525Z"
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-12-01T08:53:02.559Z",
+        "machine": true
       },
       "ms": {
-        "status": "validated",
-        "by": "catalogue existant",
-        "at": "2026-11-24T16:10:25.525Z"
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-12-01T08:53:02.559Z",
+        "machine": true
       },
       "bn": {
-        "status": "validated",
-        "by": "catalogue existant",
-        "at": "2026-11-24T16:10:25.525Z"
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-12-01T08:53:02.560Z",
+        "machine": true
       },
       "id": {
-        "status": "validated",
-        "by": "catalogue existant",
-        "at": "2026-11-24T16:10:25.525Z"
+        "status": "machine",
+        "by": "traduction Google",
+        "at": "2026-12-01T08:53:02.560Z",
+        "machine": true
       }
     },
     "gift:huile-d-olive": {

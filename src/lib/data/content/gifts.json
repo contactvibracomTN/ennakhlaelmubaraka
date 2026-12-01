@@ -294,33 +294,33 @@
     "slug": "dukka",
     "name": {
       "ar": "دقة",
-      "en": "Dukka",
-      "fr": "Dukkah",
-      "tr": "",
-      "ur": "",
-      "ms": "",
-      "bn": "",
-      "id": ""
+      "en": "accuracy",
+      "fr": "précision",
+      "tr": "kesinlik",
+      "ur": "درستگی",
+      "ms": "ketepatan",
+      "bn": "নির্ভুলতা",
+      "id": "ketepatan"
     },
     "teaser": {
-      "ar": "منتج يعرضه المتجر. السعر عند الطلب، وتُؤكد التفاصيل مع المتجر.",
-      "en": "A product offered by the store. Price on request; details to be confirmed with the store.",
-      "fr": "Produit proposé par la boutique. Prix sur demande ; détails à confirmer auprès de la boutique.",
-      "tr": "Mağazanın sunduğu bir ürün. Fiyat talep üzerine; detaylar mağazayla doğrulanır.",
-      "ur": "دکان کی پیش کردہ چیز۔ قیمت درخواست پر؛ تفصیلات دکان سے طے ہوتی ہیں۔",
-      "ms": "Produk yang ditawarkan oleh kedai. Harga atas permintaan; butiran disahkan dengan kedai.",
-      "bn": "দোকানের পণ্য। দাম অনুরোধে জানানো হবে; বিশদ দোকান থেকে নিশ্চিত করা হয়।",
-      "id": "Produk yang ditawarkan toko. Harga sesuai permintaan; detail dikonfirmasi dengan toko."
+      "ar": "نكهة من تراث المدينة... وأصالة في كل لقمة",
+      "en": "A taste of the city's heritage... and authenticity in every bite",
+      "fr": "Un avant-goût du patrimoine de la ville… et de l’authenticité à chaque bouchée",
+      "tr": "Şehrin mirasının tadı... ve her lokmada özgünlük.",
+      "ur": "شہر کے ورثے کا ایک ذائقہ... اور ہر کاٹنے میں صداقت",
+      "ms": "Rasa warisan bandar... dan keaslian dalam setiap gigitan",
+      "bn": "শহরের ঐতিহ্যের স্বাদ... আর প্রতিটি কামড়ে খাঁটিত্বের ছোঁয়া।",
+      "id": "Cita rasa warisan kota... dan keaslian dalam setiap gigitan."
     },
     "description": {
-      "en": "The store offers this product. Price on request; you can ask about the details before ordering.",
-      "ar": "يعرض المتجر هذا المنتج. السعر عند الطلب، ويمكنكم الاستفسار عن التفاصيل قبل الطلب.",
-      "fr": "La boutique propose ce produit. Prix sur demande ; vous pouvez vous renseigner sur les détails avant de commander.",
-      "tr": "Mağaza bu ürünü sunuyor. Fiyat talep üzerine; sipariş vermeden önce detayları sorabilirsiniz.",
-      "ur": "دکان یہ چیز پیش کرتی ہے۔ قیمت درخواست پر؛ آپ آرڈر سے پہلے تفصیلات پوچھ سکتے ہیں۔",
-      "ms": "Kedai menawarkan produk ini. Harga atas permintaan; anda boleh bertanya butiran sebelum membuat pesanan.",
-      "bn": "দোকান এই পণ্যের বিশদ জানায়। দাম অনুরোধে জানানো হবে; অর্ডারের আগে বিশদ জিজ্ঞাসা করতে পারেন।",
-      "id": "Toko menawarkan produk ini. Harga sesuai permintaan; Anda dapat menanyakan detail sebelum memesan."
+      "en": "Experience the heritage of Medina with authentic \"Daqqa,\" a unique spice blend that is an integral part of the cultural heritage and is traditionally served at Iftar and Suhoor. This blend consists of a balanced mix of roasted coriander, cumin, black pepper, and distinctive Medina salt, giving you a rich, aromatic flavor with an unparalleled, authentic character.",
+      "ar": "استمتع بتراث المدينة المنورة مع \"الدقة\" الأصلية؛ فهي مزيج توابل فريد يُعد جزءاً أساسياً من الموروث الثقافي، ويُقدم تقليدياً على مائدتي الإفطار والسحور. تتكون هذه الخلطة من مزيج متوازن من الكزبرة المحمصة، والكمون، والفلفل الأسود، وملح المدينة المنورة المميز، لتمنحك نكهة غنية وعطرية ذات طابع أصيل لا يُضاهى.",
+      "fr": "Découvrez le patrimoine de Médine avec l'authentique « Daqqa », un mélange d'épices unique, partie intégrante du patrimoine culturel et traditionnellement servi à l'Iftar et au Suhoor. Ce mélange se compose d'un équilibre parfait de coriandre grillée, de cumin, de poivre noir et du sel spécifique de Médine, offrant une saveur riche et aromatique au caractère authentique incomparable.",
+      "tr": "Medine'nin kültürel mirasının ayrılmaz bir parçası olan ve geleneksel olarak iftar ve sahurda sunulan eşsiz bir baharat karışımı olan otantik \"Daqqa\" ile Medine'nin mirasını deneyimleyin. Bu karışım, kavrulmuş kişniş, kimyon, karabiber ve kendine özgü Medine tuzunun dengeli bir karışımından oluşarak, eşsiz ve otantik bir karaktere sahip zengin ve aromatik bir lezzet sunar.",
+      "ur": "مستند \"دقّہ\" کے ساتھ مدینہ کے ورثے کا تجربہ کریں، ایک منفرد مصالحہ جات جو ثقافتی ورثے کا ایک لازمی حصہ ہے اور روایتی طور پر افطار اور سحری میں پیش کیا جاتا ہے۔ یہ مرکب بھنا ہوا دھنیا، زیرہ، کالی مرچ، اور مخصوص مدینہ نمک کے متوازن مکس پر مشتمل ہے، جو آپ کو بے مثال، مستند کردار کے ساتھ ایک بھرپور، خوشبودار ذائقہ فراہم کرتا ہے۔",
+      "ms": "Alami warisan Madinah dengan \"Daqqa\" yang asli, campuran rempah ratus unik yang merupakan sebahagian daripada warisan budaya dan secara tradisinya dihidangkan semasa berbuka puasa dan sahur. Campuran ini terdiri daripada campuran seimbang ketumbar panggang, jintan manis, lada hitam dan garam Madinah yang tersendiri, memberikan anda rasa yang kaya dan aromatik dengan karakter asli yang tiada tandingan.",
+      "bn": "খাঁটি 'দাক্কা'-র সাথে মদিনার ঐতিহ্যের অভিজ্ঞতা নিন। এটি একটি অনন্য মশলার মিশ্রণ যা সাংস্কৃতিক ঐতিহ্যের এক অবিচ্ছেদ্য অংশ এবং ঐতিহ্যগতভাবে ইফতার ও সাহুরে পরিবেশন করা হয়। এই মিশ্রণটিতে ভাজা ধনে, জিরা, গোলমরিচ এবং মদিনার স্বতন্ত্র লবণের একটি সুষম মিশ্রণ রয়েছে, যা আপনাকে এক অতুলনীয় ও খাঁটি বৈশিষ্ট্যসহ সমৃদ্ধ ও সুগন্ধময় স্বাদ প্রদান করে।",
+      "id": "Rasakan warisan Madinah dengan \"Daqqa\" otentik, campuran rempah unik yang merupakan bagian integral dari warisan budaya dan secara tradisional disajikan saat berbuka puasa dan sahur. Campuran ini terdiri dari perpaduan seimbang antara ketumbar panggang, jintan, lada hitam, dan garam Madinah yang khas, memberikan Anda cita rasa yang kaya dan aromatik dengan karakter otentik yang tak tertandingi."
     },
     "images": [
       "/media/uploads/1795606165167--90.jpg",
@@ -329,34 +329,23 @@
       "/media/uploads/1795606187418--.webp"
     ],
     "price": {
-      "amount": 0,
+      "amount": 10,
       "currency": "SAR"
     },
     "availability": "in-stock",
     "contentStatus": "demo",
     "kind": "gift",
     "category": "sweets",
-    "contents": [
-      {
-        "ar": "السعر عند الطلب",
-        "en": "Price on request",
-        "fr": "Prix sur demande",
-        "tr": "Fiyat talep üzerine",
-        "ur": "قیمت درخواست پر",
-        "ms": "Harga atas permintaan",
-        "bn": "দাম অনুরোধে জানানো হবে",
-        "id": "Harga sesuai permintaan"
-      }
-    ],
+    "contents": [],
     "sizeLabel": {
-      "ar": "المقاس والسعر عند الطلب",
-      "en": "Size and price on request",
-      "fr": "Format et prix sur demande",
-      "tr": "Boyut ve fiyat talep üzerine",
-      "ur": "سائز اور قیمت درخواست پر",
-      "ms": "Saiz dan harga atas permintaan",
-      "bn": "আকার ও দাম অনুরোধে",
-      "id": "Ukuran dan harga sesuai permintaan"
+      "ar": "متوفر حجم كبير وحجم صغير",
+      "en": "Available in large and small sizes",
+      "fr": "Disponible en grandes et petites tailles",
+      "tr": "Büyük ve küçük boyutlarda mevcuttur.",
+      "ur": "بڑے اور چھوٹے سائز میں دستیاب ہے۔",
+      "ms": "Terdapat dalam saiz besar dan kecil",
+      "bn": "বড় এবং ছোট আকারে পাওয়া যায়",
+      "id": "Tersedia dalam ukuran besar dan kecil."
     }
   },
   {
