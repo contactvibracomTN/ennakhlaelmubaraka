@@ -224,17 +224,17 @@
       "id": "Bubuk Kurma Ajwa"
     },
     "teaser": {
-      "ar": "\t\n",
-      "en": "\t\n",
-      "fr": "\t\n",
-      "tr": "\t\n",
-      "ur": "\t\n",
-      "ms": "\t\n",
-      "bn": "\t\n",
-      "id": "xxx"
+      "ar": "بذور عجوة أصلسّة محمّصة و مطحونة",
+      "en": "\tRoasted and ground Ajwa date seeds\n",
+      "fr": "\t\nGraines de dattes Ajwa grillées et moulues",
+      "tr": "\tKavrulmuş ve öğütülmüş Ajwa hurma çekirdekleri\n",
+      "ur": "\tبھنی ہوئی اور پسی ہوئی عجوہ کھجور کے بیج\n",
+      "ms": "\tبيجي كورما اجوا يڠ دڤڠڬڠ دان دڬيليڠ\n",
+      "bn": "ভাজা এবং গুঁড়ো করা আজওয়া খেজুরের বীজ\t\n",
+      "id": "Biji kurma Ajwa yang telah dipanggang dan digiling"
     },
     "description": {
-      "ar": "\t\nمطحون نوى عجوة المدينة",
+      "ar": "\tمطحون نوى عجوة المدينة",
       "en": "Ground Ajwa Date Seeds from Madinah",
       "fr": "Noyaux de dattes Ajwa de Médine moulus",
       "tr": "Öğütülmüş Medine Acve hurması çekirdeği",
@@ -258,14 +258,14 @@
     "category": "sweets",
     "contents": [],
     "sizeLabel": {
-      "ar": "150/300 جرام",
-      "en": "150/300 grams",
-      "fr": "150/300 grammes",
-      "tr": "150/300 gram",
-      "ur": "150/300 گرام",
-      "ms": "150/300 gram",
-      "bn": "১৫০/৩০০ গ্রাম",
-      "id": "150/300 gram"
+      "ar": "متوفّر بعبوات 150/300 جرام",
+      "en": "Available in 150/300 gram packs",
+      "fr": "Disponible en paquets de 150/300 grammes",
+      "tr": "150/300 gramlık paketler halinde mevcuttur.",
+      "ur": "150/300 گرام پیک میں دستیاب ہے۔",
+      "ms": "ترداڤت دالم ڤك 150/300 ڬرم",
+      "bn": "১৫০/৩০০ গ্রামের প্যাকেটে পাওয়া যায়",
+      "id": "Tersedia dalam kemasan 150/300 gram"
     }
   },
   {
