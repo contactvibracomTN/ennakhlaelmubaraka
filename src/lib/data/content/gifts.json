@@ -374,25 +374,25 @@
     "category": "sweets",
     "contents": [
       {
-        "ar": "زيت زيتون عظوي بكر ممتاز عصرة أولى على البارد",
-        "en": "Organic extra virgin olive oil, first cold-pressed.",
-        "fr": "Huile d’olive biologique extra vierge, première pression à froid.",
-        "tr": "Organik natürel sızma zeytinyağı, ilk soğuk sıkım.",
-        "ur": "نامیاتی خالص اعلیٰ معیار کا زیتون کا تیل، پہلی بار ٹھنڈے طریقے سے نکالا گیا۔",
-        "ms": "Minyak zaitun organik extra virgin, perahan sejuk pertama.",
-        "bn": "জৈব এক্সট্রা ভার্জিন অলিভ অয়েল, প্রথমবার ঠান্ডা পদ্ধতিতে নিষ্কাশিত।",
-        "id": "Minyak zaitun organik extra virgin, hasil perasan dingin pertama."
+        "ar": "زيت زيتون سعودي عضوي بكر ممتاز، عصرة أولى على البارد",
+        "en": "Saudi organic extra virgin olive oil, first cold pressed",
+        "fr": "Huile d'olive extra vierge biologique d'Arabie saoudite, première pression à froid",
+        "tr": "Suudi Arabistan organik sızma zeytinyağı, ilk soğuk presleme yöntemiyle üretilmiştir.",
+        "ur": "سعودی نامیاتی اضافی کنواری زیتون کا تیل، پہلے کولڈ پریسڈ",
+        "ms": "ميڽق زيتون ۏيرڬين ايكسترا اورڬانيك سعودي، ڤرتام كالي دڤركوس سجوق",
+        "bn": "সৌদি জৈব এক্সট্রা ভার্জিন অলিভ অয়েল, প্রথম কোল্ড প্রেসড",
+        "id": "Minyak zaitun extra virgin organik Saudi, perasan dingin pertama."
       }
     ],
     "sizeLabel": {
-      "ar": "\t 250/400 مل",
-      "en": "\t 250/400 ml",
-      "fr": "\t 250/400 ml",
-      "tr": "\t 250/400 ml",
+      "ar": "250/400 مل",
+      "en": "250/400 ml",
+      "fr": "250/400 ml",
+      "tr": "250/400 ml",
       "ur": "250/400 ملی لیٹر",
-      "ms": "\t 250/400 ml",
-      "bn": "\t ২৫০/৪০০ মিলি",
-      "id": "\t 250/400 ml"
+      "ms": "250/400 ml",
+      "bn": "২৫০/৪০০ মিলি",
+      "id": "250/400 ml"
     }
   },
   {
