@@ -88,8 +88,8 @@
       "amount": 50,
       "currency": "SAR"
     },
-    "availability": "preorder",
-    "contentStatus": "draft",
+    "availability": "in-stock",
+    "contentStatus": "validated",
     "kind": "gift",
     "category": "nuts",
     "sizeLabel": {
