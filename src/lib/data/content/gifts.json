@@ -396,62 +396,6 @@
     }
   },
   {
-    "id": "gift-mwuvm81j",
-    "slug": "batonnets-de-chocolat-a-la-pistache",
-    "name": {
-      "ar": "أصابع الشوكولاتة بالفستق",
-      "en": " Pistachio Chocolate Sticks",
-      "fr": "Bâtonnets de chocolat à la pistache",
-      "tr": "Antep Fıstıklı Çikolata Çubukları",
-      "ur": "پستے والی چاکلیٹ اسٹکس",
-      "ms": "Batang Coklat Pistachio",
-      "bn": "পেস্তা চকলেট স্টিকস",
-      "id": "Stik Cokelat Pistachio"
-    },
-    "teaser": {
-      "ar": " أصابع الشوكولاتة بالفستق... متعة لا تُقاوم في كل قضمة",
-      "en": "\t\nPistachio Chocolate Fingers… Irresistible Delight in Every Bite",
-      "fr": "\t\nBâtonnets de chocolat à la pistache… Un plaisir irrésistible à chaque bouchée",
-      "tr": "\t\nAntep Fıstıklı Çikolata Çubukları… Her Lokmada Karşı Konulmaz Bir Lezzet",
-      "ur": "\t\nپستے والی چاکلیٹ کی انگلیاں... ہر لقمے میں ناقابلِ مزاحمت لطف!",
-      "ms": "\t\nBatang Coklat Pistachio… Kenikmatan yang Tidak Dapat Ditolak dalam Setiap Gigitan",
-      "bn": "পেস্তা চকলেট স্টিকস... প্রতিটি কামড়ে অপূর্ব আনন্দ",
-      "id": "\t\nStik Cokelat Pistachio… Kenikmatan yang Tak Tertahankan di Setiap Gigitan"
-    },
-    "description": {
-      "ar": "استمتعوا بمذاق الشوكولاتة الغني مع نكهة الفستق المميزة، في مزيج شهي يجمع بين نعومة الشوكولاتة وغنى الفستق. أصابع لذيذة بقوام مميز ومذاق فاخر، مثالية لمشاركتها مع العائلة والأحباب أو للاستمتاع بلحظات حلوة في أي وقت",
-      "en": "\t\nEnjoy the rich taste of chocolate with the distinctive flavor of pistachio in a delicious blend of smooth chocolate and rich pistachios. Delicious chocolate fingers with a delightful texture and luxurious taste, perfect for sharing with family and loved ones or enjoying a sweet moment anytime.\n\n\n",
-      "fr": "\nSavourez le goût intense du chocolat associé à la saveur unique de la pistache, dans un délicieux mélange alliant la douceur du chocolat à la richesse de la pistache. De délicieux bâtonnets à la texture agréable et au goût raffiné, parfaits à partager en famille ou entre proches, ou pour savourer un instant gourmand à tout moment.",
-      "tr": "Çikolatanın zengin lezzetini, Antep fıstığının kendine özgü aromasıyla buluşturan bu nefis karışımın tadını çıkarın. Çikolatanın yumuşaklığı ve fıstığın zengin lezzetini bir araya getiren bu lezzetli çubuklar, özel dokusu ve eşsiz tadıyla ailenizle ve sevdiklerinizle paylaşmak veya günün her anında tatlı bir keyif yaşamak için idealdir.",
-      "ur": "چاکلیٹ کے بھرپور ذائقے اور پستے کی منفرد خوشبو کے مزیدار امتزاج سے لطف اٹھائیں۔ یہ لذیذ چاکلیٹ اسٹکس، چاکلیٹ کی نرمی اور پستے کی بھرپور لذت کو یکجا کرتی ہیں۔ اپنی خاص ساخت اور نفیس ذائقے کے ساتھ خاندان اور عزیزوں کے ساتھ بانٹنے یا کسی بھی وقت میٹھے لمحات سے لطف اندوز ہونے کے لیے بہترین ہیں۔",
-      "ms": "\nNikmati rasa coklat yang kaya dengan aroma istimewa pistachio dalam gabungan lazat yang menyatukan kelembutan coklat dan keenakan pistachio. Stik coklat yang lazat dengan tekstur istimewa dan rasa mewah, sesuai untuk dikongsi bersama keluarga dan insan tersayang atau dinikmati pada bila-bila masa.",
-      "bn": "পেস্তার অনন্য স্বাদের সঙ্গে সমৃদ্ধ চকলেটের অপূর্ব মিশ্রণ উপভোগ করুন। চকলেটের মসৃণতা ও পেস্তার সমৃদ্ধ স্বাদের সমন্বয়ে তৈরি এই সুস্বাদু স্টিকগুলো বিশেষ গঠন ও চমৎকার স্বাদে ভরপুর। পরিবার ও প্রিয়জনদের সঙ্গে ভাগ করে নেওয়ার কিংবা যেকোনো সময় মিষ্টি মুহূর্ত উপভোগ করার জন্য আদর্শ।",
-      "id": "Nikmati cita rasa cokelat yang kaya dengan sentuhan khas pistachio dalam perpaduan lezat yang menggabungkan kelembutan cokelat dan kelezatan pistachio. Stik cokelat yang lezat dengan tekstur istimewa dan rasa mewah, cocok untuk dinikmati bersama keluarga dan orang tersayang atau sebagai camilan manis kapan saja."
-    },
-    "images": [
-      "/media/uploads/1795536139391--2.webp"
-    ],
-    "price": {
-      "amount": 25,
-      "currency": "SAR"
-    },
-    "availability": "in-stock",
-    "contentStatus": "demo",
-    "kind": "gift",
-    "category": "sweets",
-    "contents": [],
-    "sizeLabel": {
-      "ar": "500جرام",
-      "en": "500 grams",
-      "fr": "500 grammes",
-      "tr": "500 gram",
-      "ur": "500 گرام",
-      "ms": "500 gram",
-      "bn": "৫০০ গ্রাম",
-      "id": "500 gram"
-    }
-  },
-  {
     "id": "gift-mww17vrw",
     "slug": "chocolat-de-dubai",
     "name": {
