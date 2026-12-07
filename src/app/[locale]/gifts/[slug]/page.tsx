@@ -140,11 +140,7 @@ export default async function GiftDetailPage({
                   {tg(`occasions.${product.occasion}`)}
                 </span>
               ) : null}
-              {isDemo ? (
-                <span className="rounded-full bg-ivory-deep px-3 py-1 text-xs font-semibold text-forest">
-                  {t("preparation")}
-                </span>
-              ) : null}
+
             </div>
 
             <h1 className="mt-4 font-arabic-display text-3xl font-bold leading-tight text-forest sm:text-4xl">

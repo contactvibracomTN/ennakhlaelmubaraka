@@ -119,7 +119,7 @@ export async function ProductCard({
         )}
         {/* Concept products are labelled: no visitor should read them as
             ready-to-ship stock just because they appear in the catalogue. */}
-        {isDemo ? (
+        {isDemo && product.kind !== "gift" ? (
           <span className="absolute top-3 start-3 rounded-full bg-ivory px-2.5 py-1 text-[0.65rem] font-semibold text-forest shadow-sm">
             {tp("preparation")}
           </span>
