@@ -1,0 +1,393 @@
+{
+  "name": "Nakhla — WA Sortant (Conseiller AR → Client langue d'origine)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "whatsapp-reply-ar",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-sortant",
+      "name": "Webhook réponse conseiller (AR)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [220, 320],
+      "webhookId": "nakhla-wa-sortant",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "gVofo6R4hlMYraKc",
+          "name": "Nakhla — x-nakhla-make-secret"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Payload attendu : { wa_number | to | from_client, advisor_text_ar | text_ar | message }\nconst first = $input.first().json || {};\nconst body = first.body ?? first;\nconst wa_number = (body.wa_number || body.to || body.from_client || body.from || '')\n  .toString()\n  .replace(/[^0-9]/g, '');\nconst advisor_text_ar = body.advisor_text_ar || body.text_ar || body.message || '';\n\nif (!wa_number) {\n  throw new Error('wa_number manquant (numéro WhatsApp du client, sans +)');\n}\nif (!advisor_text_ar || !String(advisor_text_ar).trim()) {\n  throw new Error('advisor_text_ar manquant');\n}\n\nreturn [{\n  json: {\n    wa_number,\n    advisor_text_ar: String(advisor_text_ar),\n    message_type: body.message_type || 'text',\n    client_profile_name: body.client_profile_name || body.profile_name || '',\n  },\n}];"
+      },
+      "id": "code-normalize-in",
+      "name": "Valider payload entrant",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [460, 320]
+    },
+    {
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nakhla_langues"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "wa_from",
+              "condition": "eq",
+              "keyValue": "={{ $('Valider payload entrant').item.json.wa_number }}"
+            }
+          ]
+        },
+        "returnAll": false,
+        "limit": 1,
+        "options": {}
+      },
+      "id": "dt-get-lang",
+      "name": "Récupérer langue client (Data table)",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [700, 320],
+      "alwaysOutputData": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Fusionne le payload validé avec la langue mémorisée (Data table nakhla_langues).\nconst payload = $('Valider payload entrant').first().json;\nconst row = $input.first().json || {};\nconst allowed = ['ar', 'fr', 'en', 'ur', 'tr', 'bn', 'id', 'ms', 'zh-CN'];\n\nlet clientLang = (row.lang || '').toString().trim().toLowerCase();\nlet source = 'memoire';\nif (!allowed.includes(clientLang)) {\n  clientLang = 'ar';\n  source = 'defaut_ar';\n}\n\nreturn [{\n  json: {\n    ...payload,\n    client_lang: clientLang,\n    client_lang_source: source,\n    lang_found: source === 'memoire',\n  },\n}];"
+      },
+      "id": "code-lookup-lang",
+      "name": "Déterminer langue cible",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [940, 320]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "cond-lang-not-ar",
+              "leftValue": "={{ $json.client_lang }}",
+              "rightValue": "ar",
+              "operator": {
+                "type": "string",
+                "operation": "notEquals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "if-lang-not-ar",
+      "name": "Langue ≠ ar ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1180, 320]
+    },
+    {
+      "parameters": {
+        "jsCode": "// AR → langue du client. Les règles métier sont rappelées pour ne pas altérer chiffres, poids, SAR, noms d'hôtels.\nconst j = $json;\nconst system = `Tu traduis du texte ARABE (rédigé par le conseiller de la boutique « النخلة المباركة للتمور الفاخرة », Médine) vers la langue du client : ${j.client_lang}.\nRÈGLES ABSOLUES :\n- PRÉSERVE SANS MODIFICATION : chiffres, nombres, poids (500 g, 1 kg, 3 kg, 7 kg, 20 kg…), noms d'hôtels, montants en SAR, noms propres.\n- Ton poli, clair, adapté au commerce de dattes premium.\n- Formats réels uniquement : vrac/au poids, boîtes 500 g / 1 kg, cartons 3 / 7 / 20 kg (aucun coffret en bois).\n- Respecte les mentions du texte (remises, livraison Médine, dépôt à l'hôtel, retrait boutique) sans en ajouter.\n- Retourne UNIQUEMENT le texte traduit, sans préfixe ni commentaire.`;\n\nreturn [{\n  json: {\n    ...j,\n    translation_system_prompt: system,\n    translation_user_text: j.advisor_text_ar,\n  },\n}];"
+      },
+      "id": "code-prompt-out",
+      "name": "Construire prompt AR → langue client",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1420, 460]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://translation.googleapis.com/language/translate/v2",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "key",
+              "value": "AIzaSyDV8uc9dez4tJbBkBw7Dxgs7DtNSwQTpMk"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ q: $('Déterminer langue cible').item.json.advisor_text_ar, source: 'ar', target: $('Déterminer langue cible').item.json.client_lang, format: 'text' }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "http-translate-out",
+      "name": "Google Translate → langue client",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1660, 460],
+      "onError": "continueRegularOutput",
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 2000
+    },
+    {
+      "parameters": {
+        "jsCode": "const base = $('Déterminer langue cible').item.json;\nconst res = $input.first()?.json || {};\n\nconst decode = (s) => String(s)\n  .replace(/&quot;/g, '\"')\n  .replace(/&#0?39;/g, \"'\")\n  .replace(/&apos;/g, \"'\")\n  .replace(/&lt;/g, '<')\n  .replace(/&gt;/g, '>')\n  .replace(/&amp;/g, '&');\n\nlet text = '';\nlet translated = false;\nconst raw = res?.data?.translations?.[0]?.translatedText;\nif (raw) {\n  text = decode(raw);\n  translated = true;\n}\nif (!translated) {\n  // Échec Google : on n'envoie pas du texte arabe à un client non arabophone.\n  throw new Error('Traduction AR → ' + base.client_lang + ' échouée : ' + JSON.stringify(res?.error || res).slice(0, 300));\n}\n\nreturn [{ json: { ...base, text_to_send: text, translated: true } }];"
+      },
+      "id": "code-normalize-out",
+      "name": "Normaliser traduction sortie",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1900, 460],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Client arabophone : aucun appel de traduction nécessaire.\nreturn [{ json: { ...$json, text_to_send: $json.advisor_text_ar, translated: false } }];"
+      },
+      "id": "code-no-translate",
+      "name": "Garder texte AR",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1420, 180]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://graph.facebook.com/v21.0/711380935382733/messages",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer ANCIEN_TOKEN_SYSTEM_USER_SUPPRIME"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ messaging_product: 'whatsapp', to: $('Déterminer langue cible').item.json.wa_number, type: 'text', text: { body: $json.text_to_send } }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "http-wa-send",
+      "name": "WhatsApp Cloud API — envoyer message",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1900, 320],
+      "onError": "continueErrorOutput",
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 3000
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: true, sent_to: $('Déterminer langue cible').item.json.wa_number, lang: $('Déterminer langue cible').item.json.client_lang, lang_source: $('Déterminer langue cible').item.json.client_lang_source, translated: $('Déterminer langue cible').item.json.client_lang !== 'ar' }) }}",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "id": "respond-ok-sortant",
+      "name": "Répondre 200 (envoyé)",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [2160, 320]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: false, step: 'whatsapp_send', to: $('Déterminer langue cible').item.json.wa_number, error: $json.error || $json }) }}",
+        "options": {
+          "responseCode": 502
+        }
+      },
+      "id": "respond-err-send",
+      "name": "Répondre 502 (échec envoi)",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [2160, 520]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: false, step: 'translation', lang: $('Déterminer langue cible').item.json.client_lang, error: $json.error?.message || $json.error || $json }) }}",
+        "options": {
+          "responseCode": 502
+        }
+      },
+      "id": "respond-err-translate",
+      "name": "Répondre 502 (échec traduction)",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [1900, 680]
+    }
+  ],
+  "connections": {
+    "Webhook réponse conseiller (AR)": {
+      "main": [
+        [
+          {
+            "node": "Valider payload entrant",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Valider payload entrant": {
+      "main": [
+        [
+          {
+            "node": "Récupérer langue client (Data table)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Récupérer langue client (Data table)": {
+      "main": [
+        [
+          {
+            "node": "Déterminer langue cible",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Déterminer langue cible": {
+      "main": [
+        [
+          {
+            "node": "Langue ≠ ar ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Langue ≠ ar ?": {
+      "main": [
+        [
+          {
+            "node": "Construire prompt AR → langue client",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Garder texte AR",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Construire prompt AR → langue client": {
+      "main": [
+        [
+          {
+            "node": "Google Translate → langue client",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Translate → langue client": {
+      "main": [
+        [
+          {
+            "node": "Normaliser traduction sortie",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normaliser traduction sortie": {
+      "main": [
+        [
+          {
+            "node": "WhatsApp Cloud API — envoyer message",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Répondre 502 (échec traduction)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Garder texte AR": {
+      "main": [
+        [
+          {
+            "node": "WhatsApp Cloud API — envoyer message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WhatsApp Cloud API — envoyer message": {
+      "main": [
+        [
+          {
+            "node": "Répondre 200 (envoyé)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Répondre 502 (échec envoi)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "tags": [],
+  "triggerCount": 1,
+  "active": false
+}

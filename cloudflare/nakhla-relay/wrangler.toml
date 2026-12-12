@@ -1,0 +1,21 @@
+# Relais Meta ⇄ n8n (Nakhla) — Cloudflare Worker
+# Déployé avec `npx wrangler deploy`. Les secrets (WA_SECRET, VERIFY_TOKEN,
+# APP_SECRET optionnel) sont posés via `npx wrangler secret put`.
+
+name = "nakhla-relay"
+main = "src/index.js"
+compatibility_date = "2026-12-11"
+
+# Rejeu de la file toutes les minutes (plan gratuit : cron autorisé, min 1 min)
+[triggers]
+crons = ["* * * * *"]
+
+# File d'attente quand le PC local (n8n) est éteint.
+# L'ID est renseigné après `npx wrangler kv namespace create NAKHLA_QUEUE`.
+[[kv_namespaces]]
+binding = "NAKHLA_QUEUE"
+id = "ced46c4ed40d4e8fbfca145b52cce04d"
+
+[vars]
+# URL publique n8n (ngrok → PC local). Modifiée si le domaine ngrok change.
+N8N_URL = "https://preseason-cognition-babied.ngrok-free.dev/webhook/whatsapp-nakhla"

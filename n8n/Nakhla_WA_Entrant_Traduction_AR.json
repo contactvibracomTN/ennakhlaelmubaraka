@@ -1,0 +1,461 @@
+{
+  "name": "Nakhla — WA Entrant (Client→AR) → Conseiller",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "whatsapp-nakhla",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "wh-in-post",
+      "name": "Webhook Meta (message entrant)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [-1400, 0],
+      "webhookId": "nakhla-wa-entrant"
+    },
+    {
+      "parameters": {
+        "httpMethod": "GET",
+        "path": "whatsapp-nakhla",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "wh-in-verify",
+      "name": "Webhook Meta (vérification)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [-1400, 360],
+      "webhookId": "nakhla-wa-verify"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "cond-verify-token",
+              "leftValue": "={{ $json.query['hub.verify_token'] }}",
+              "rightValue": "nakhla-verify-2026",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "if-verify-token",
+      "name": "Token de vérification OK ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [-1160, 360]
+    },
+    {
+      "parameters": {
+        "respondWith": "text",
+        "responseBody": "={{ $json.query['hub.challenge'] }}",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "id": "respond-challenge",
+      "name": "Répondre challenge Meta",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [-900, 240]
+    },
+    {
+      "parameters": {
+        "respondWith": "text",
+        "responseBody": "forbidden",
+        "options": {
+          "responseCode": 403
+        }
+      },
+      "id": "respond-forbidden",
+      "name": "Répondre 403 (token invalide)",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [-900, 480]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Parse WhatsApp Cloud API payload (Meta). Ignore les statuts (delivered/read/sent).\nconst body = $input.first().json.body ?? $input.first().json;\nconst entries = body.entry || [];\nconst out = [];\nfor (const entry of entries) {\n  for (const change of (entry.changes || [])) {\n    const value = change.value || {};\n    // Statuts uniquement\n    if (value.statuses && (!value.messages || value.messages.length === 0)) {\n      out.push({ skip: true, reason: 'status_update', statuses: value.statuses });\n      continue;\n    }\n    const contacts = value.contacts || [];\n    const messages = value.messages || [];\n    for (const msg of messages) {\n      const from = msg.from;\n      const profileName = (contacts[0] && contacts[0].profile && contacts[0].profile.name) || '';\n      let textBody = '';\n      if (msg.type === 'text' && msg.text && msg.text.body) textBody = msg.text.body;\n      else if (msg.type === 'interactive' && msg.interactive) {\n        const it = msg.interactive;\n        if (it.type === 'button_reply' && it.button_reply) textBody = it.button_reply.title || it.button_reply.id || '';\n        else if (it.type === 'list_reply' && it.list_reply) textBody = it.list_reply.title || it.list_reply.id || '';\n        else textBody = JSON.stringify(it);\n      } else if (msg.type === 'button' && msg.button) textBody = msg.button.text || '';\n      else if (msg.type === 'image' || msg.type === 'audio' || msg.type === 'video' || msg.type === 'document') {\n        textBody = `[media: ${msg.type}]` + (msg.caption ? ` ${msg.caption}` : '');\n      } else textBody = `[unsupported type: ${msg.type}]`;\n      out.push({\n        skip: false,\n        from,\n        profile_name: profileName,\n        msg_type: msg.type,\n        text_original: textBody,\n        wa_message_id: msg.id,\n        timestamp: msg.timestamp\n      });\n    }\n  }\n}\nif (out.length === 0) out.push({ skip: true, reason: 'empty_payload' });\nreturn out.map(o => ({ json: o }));"
+      },
+      "id": "code-parse",
+      "name": "Parse & filtrer (ignorer statuts)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [-1160, 0]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "cond-skip-true",
+              "leftValue": "={{ $json.skip }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "if-skip",
+      "name": "Si skip=true → ignorer",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [-920, 0]
+    },
+    {
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nakhla_langues"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "wa_from",
+              "condition": "eq",
+              "keyValue": "={{ $json.from }}"
+            }
+          ]
+        },
+        "returnAll": false,
+        "limit": 1,
+        "options": {}
+      },
+      "id": "dt-get-lang",
+      "name": "Langue mémorisée (Data table)",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [-660, 0],
+      "onError": "continueRegularOutput",
+      "alwaysOutputData": true,
+      "notes": "Table « nakhla_langues » : colonnes wa_from (string) + lang (string). Si la table manque, le nœud ne bloque pas le flux."
+    },
+    {
+      "parameters": {
+        "jsCode": "// Langue client : mémoire (Data table) -> détection -> défaut 'en'\nconst allowed = ['ar', 'fr', 'en', 'ur', 'tr', 'bn', 'id', 'ms', 'zh-CN'];\nconst prev = $('Parse & filtrer (ignorer statuts)').item.json;\nconst from = String(prev.from || '').replace(/[^0-9]/g, '');\nconst text = String(prev.text_original || '').trim();\n\n// 1) Langue mémorisée (Data table -> Get). Ignore les erreurs / lignes vides.\nlet stored = '';\ntry {\n  for (const item of $input.all()) {\n    const row = item.json || {};\n    if (row && !row.error && row.lang) stored = String(row.lang).toLowerCase().trim();\n  }\n} catch (e) { /* pas de table : on continue */ }\n\n// 2) Détection légère (remplacer par une API dédiée si besoin)\nlet lang = allowed.includes(stored) ? stored : '';\nlet source = lang ? 'memoire' : '';\nif (!lang) {\n  if (/[\\u0600-\\u06FF]/.test(text)) lang = 'ar';                        // arabe / ourdou (même alphabet)\n  else if (/[çàâêîôûëïüÿœ]/i.test(text) || /\\b(bonjour|bonsoir|salut|merci|je|vous|nous|dattes|livraison|prix|kg|combien)\\b/i.test(text)) lang = 'fr';\n  else if (/[ğışçöüİ]/i.test(text) || /\\b(merhaba|teşekkür|fiyat|kargo|hurma|kaç)\\b/i.test(text)) lang = 'tr';\n  else if (/[\\u0980-\\u09FF]/.test(text)) lang = 'bn';                    // bengali\n  else if (/\\b(saya|terima kasih|harga|kirim|kurma|berapa)\\b/i.test(text)) lang = 'id';\n  else lang = 'en';\n  source = 'heuristique';\n}\n\n// 3) Prompt de traduction (conservé pour un éventuel moteur LLM ; non utilisé par Google)\nconst translation_system_prompt = [\n  'Tu traduis vers l\\'arabe clair et poli pour le conseiller de la boutique « النخلة المباركة للتمور الفاخرة » (Médine).',\n  'PRÉSERVE sans modification : chiffres, poids (500 g, 1 kg, 3 kg, 7 kg, 20 kg), noms d\\'hôtels, montants en SAR.',\n  'Formats réels uniquement : vrac, boîtes 500 g / 1 kg, cartons 3 / 7 / 20 kg (aucun coffret bois).',\n  'Retourne uniquement la traduction, sans commentaire.'\n].join('\\n');\n\nreturn [{\n  json: {\n    ...prev,\n    from,\n    client_lang: lang,\n    client_lang_source: source,\n    client_lang_persist: !!from,\n    translation_user_text: text,\n    translation_system_prompt\n  }\n}];"
+      },
+      "id": "code-lang",
+      "name": "Langue client (mémoire + détection)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [-420, 0]
+    },
+    {
+      "parameters": {
+        "resource": "row",
+        "operation": "upsert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nakhla_langues"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "wa_from",
+              "condition": "eq",
+              "keyValue": "={{ $json.from }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "wa_from": "={{ $json.from }}",
+            "lang": "={{ $json.client_lang }}"
+          },
+          "matchingColumns": ["wa_from"],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "dt-set-lang",
+      "name": "Mémoriser langue (Data table)",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [-180, 0],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "cond-lang-not-ar",
+              "leftValue": "={{ $('Langue client (mémoire + détection)').item.json.client_lang }}",
+              "rightValue": "ar",
+              "operator": {
+                "type": "string",
+                "operation": "notEquals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "if-not-ar",
+      "name": "Langue ≠ ar ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [60, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://translation.googleapis.com/language/translate/v2",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "key",
+              "value": "AIzaSyDV8uc9dez4tJbBkBw7Dxgs7DtNSwQTpMk"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ q: $('Langue client (mémoire + détection)').item.json.translation_user_text, source: $('Langue client (mémoire + détection)').item.json.client_lang, target: 'ar', format: 'text' }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "http-translate-in",
+      "name": "Google Translate → AR",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [300, -160],
+      "onError": "continueRegularOutput",
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 2000
+    },
+    {
+      "parameters": {
+        "jsCode": "const lang = $('Langue client (mémoire + détection)').item.json;\nconst res = $input.first()?.json || {};\n\nconst decode = (s) => String(s)\n  .replace(/&quot;/g, '\"')\n  .replace(/&#0?39;/g, \"'\")\n  .replace(/&apos;/g, \"'\")\n  .replace(/&lt;/g, '<')\n  .replace(/&gt;/g, '>')\n  .replace(/&amp;/g, '&');\n\nlet translated = '';\nlet translationOk = false;\nconst raw = res?.data?.translations?.[0]?.translatedText;\nif (raw) {\n  translated = decode(raw);\n  translationOk = true;\n}\nif (!translationOk) {\n  // Branche « déjà en arabe » ou échec Google : on transmet le texte d'origine\n  translated = lang.translation_user_text;\n}\n\nreturn [{\n  json: {\n    channel: 'whatsapp_advisor',\n    client_from: lang.from,\n    client_profile_name: lang.profile_name,\n    client_lang: lang.client_lang,\n    client_lang_source: lang.client_lang_source,\n    original_text: lang.translation_user_text,\n    text_ar: translated,\n    translation_ok: translationOk,\n    wa_message_id: lang.wa_message_id,\n    received_at: lang.timestamp,\n    note: 'Répondre en AR au conseiller ; le flux sortant traduira vers la langue du client.',\n    reply_webhook: 'https://preseason-cognition-babied.ngrok-free.dev/webhook/whatsapp-reply-ar'\n  }\n}];"
+      },
+      "id": "code-advisor",
+      "name": "Préparer fiche conseiller (AR)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [560, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://hook.eu1.make.com/fdnujuyrmc996ixqqxa7zhtz4wm6c2bh",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "id": "http-advisor",
+      "name": "Envoyer fiche AR au conseiller",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [800, 0],
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "connections": {
+    "Webhook Meta (message entrant)": {
+      "main": [
+        [
+          {
+            "node": "Parse & filtrer (ignorer statuts)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook Meta (vérification)": {
+      "main": [
+        [
+          {
+            "node": "Token de vérification OK ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Token de vérification OK ?": {
+      "main": [
+        [
+          {
+            "node": "Répondre challenge Meta",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Répondre 403 (token invalide)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse & filtrer (ignorer statuts)": {
+      "main": [
+        [
+          {
+            "node": "Si skip=true → ignorer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Si skip=true → ignorer": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Langue mémorisée (Data table)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Langue mémorisée (Data table)": {
+      "main": [
+        [
+          {
+            "node": "Langue client (mémoire + détection)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Langue client (mémoire + détection)": {
+      "main": [
+        [
+          {
+            "node": "Mémoriser langue (Data table)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mémoriser langue (Data table)": {
+      "main": [
+        [
+          {
+            "node": "Langue ≠ ar ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Langue ≠ ar ?": {
+      "main": [
+        [
+          {
+            "node": "Google Translate → AR",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Préparer fiche conseiller (AR)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Translate → AR": {
+      "main": [
+        [
+          {
+            "node": "Préparer fiche conseiller (AR)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Préparer fiche conseiller (AR)": {
+      "main": [
+        [
+          {
+            "node": "Envoyer fiche AR au conseiller",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner",
+    "timezone": "Asia/Riyadh"
+  },
+  "staticData": null,
+  "pinData": {},
+  "tags": [],
+  "active": false
+}

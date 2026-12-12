@@ -7,7 +7,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 
-const FALLBACK_ROOT = "C:\\Users\\BY 4\\Desktop\\nakhla-v3";
+const FALLBACK_ROOT = "C:\\Users\\BY 4\\Desktop\\Projet Nakhla-V3\\nakhla-v3";
 
 export function projectRoot(): string {
   const cwd = process.cwd();

@@ -1,0 +1,171 @@
+════════════════════════════════════════════════════════════════════
+MODÈLES DE MESSAGE WHATSAPP — WABA PRODUCTION « النخلة المباركة »
+WABA 667256762891677 · numéro +966 59 610 1097
+Mis à jour le 12/12/2026 — textes exacts (source : compte de test validé)
+════════════════════════════════════════════════════════════════════
+
+À QUOI SERVENT CES MODÈLES ? (à lire une fois)
+--------------------------------------------------------------------
+WhatsApp interdit d'écrire librement à un client qui ne vous a pas
+écrit depuis plus de 24 h. La règle :
+
+  • Le client écrit → une « fenêtre » de 24 h s'ouvre → le magasin peut
+    lui envoyer AUTANT DE MESSAGES LIBRES qu'il veut (devis, photos,
+    réponses, négociation…). AUCUN modèle n'est nécessaire.
+  • La fenêtre est fermée → seul un MODÈLE pré-approuvé par Meta peut
+    être envoyé. C'est le seul but de ces 9 modèles.
+
+Dans Nakhla, 99 % des échanges sont des messages libres (le conseiller
+répond, l'IA suggère). Le seul cas où le magasin doit « rouvrir » la
+conversation tout seul, c'est quand un client a demandé un prix puis
+disparu plus de 24 h : le workflow envoie alors le modèle
+« nakhla_commande_prete » dans la langue du client. Le bouton du modèle
+est une réponse rapide : le client le touche → son clic est un nouveau
+message → la fenêtre de 24 h se rouvre → la conversation continue
+normalement (et le clic arrive traduit au conseiller).
+
+  • 9 modèles « nakhla_commande_prete » = LE MÊME message utilitaire
+    (commande prête à confirmer) traduit en 9 langues, pour que la
+    relance parte dans la langue du client.
+  • 1 modèle « salam » = message d'ouverture / prise de contact
+    (marketing), utilisé pour un premier contact ou une campagne.
+
+Ce ne sont PAS les messages de vente : ceux-ci restent libres et écrits
+par le conseiller (avec l'aide de l'IA).
+
+Où ils sont utilisés dans n8n :
+  • Workflow entrant  GDOiIq4ME3ehGXrW → nœud « Construire repli
+    template (131047) » (déclenché par un statut Meta failed/131047).
+  • Workflow sortant 8u1dTSGlNJ8VKhYy → nœuds « Analyser échec envoi
+    (fenêtre 24 h ?) » puis « WhatsApp Cloud API — template repli ».
+  • Le nom est choisi automatiquement : toutes les langues (ar inclus)
+    → nakhla_commande_prete_v2. Le nom « nakhla_commande_prete » est
+    abandonné (Meta bloque la langue ar : tombstone 2388023).
+
+RÈGLES D'ÉDITION
+--------------------------------------------------------------------
+  • {{1}} = nom du client (rempli par le workflow). Ne pas le supprimer.
+  • Toute modification d'un modèle le renvoie en examen Meta.
+  • Le texte est identique dans toutes les langues (même sens), seul le
+    bouton change de langue.
+  • Éditez ce fichier librement, puis dites-moi quoi appliquer : je
+    recrée les modèles sur Meta (l'édition directe d'un modèle approuvé
+    n'est pas possible par API, il faut le recréer).
+
+────────────────────────────────────────────────────────────────────
+1) nakhla_commande_prete_v2 — ar (arabe) · PENDING (12/12)
+   id 1167241782975745
+   (l'ancien nom « nakhla_commande_prete » est bloqué par Meta —
+    tombstone 2388023 : recréé sous le nom v2, toutes langues unifiées)
+────────────────────────────────────────────────────────────────────
+EN-TÊTE : النخلة المباركة للتمور الفاخرة
+CORPS   : حيّاكم الله {{1}}، طلبيّتكم جاهزة. اضغطوا على الزر أدناه الآن
+          لتأكيدها.
+PIED    : المدينة المنورة
+BOUTON  : [ تأكيد الطلب ]        ← corrigé (ancien : استلام الفصيلة)
+
+────────────────────────────────────────────────────────────────────
+2) nakhla_commande_prete_v2 — fr (français) · PENDING
+   id 1630177351769668
+────────────────────────────────────────────────────────────────────
+EN-TÊTE : Nakhla Al Mubarakah — Dattes de Médine
+CORPS   : Bonjour {{1}}, votre commande est prête. Appuyez sur le bouton
+          ci-dessous pour la confirmer.
+PIED    : Médine
+BOUTON  : [ Confirmer ma commande ]
+
+────────────────────────────────────────────────────────────────────
+3) nakhla_commande_prete_v2 — en (anglais) · ✅ APPROVED
+   id 1836714270912303
+────────────────────────────────────────────────────────────────────
+EN-TÊTE : Nakhla Al Mubarakah — Medina Dates
+CORPS   : Hello {{1}}, your order is ready. Tap the button below to
+          confirm it.
+PIED    : Medina
+BOUTON  : [ Confirm my order ]
+
+────────────────────────────────────────────────────────────────────
+4) nakhla_commande_prete_v2 — tr (turc) · ✅ APPROVED
+   id 4439499866302975
+────────────────────────────────────────────────────────────────────
+EN-TÊTE : Nakhla Al Mubarakah — Medine Hurmaları
+CORPS   : Merhaba {{1}}, siparişiniz hazır. Onaylamak için aşağıdaki
+          düğmeye dokunun.
+PIED    : Medine
+BOUTON  : [ Siparişimi onayla ]
+
+────────────────────────────────────────────────────────────────────
+5) nakhla_commande_prete_v2 — ur (ourdou) · ✅ APPROVED
+   id 1152861774388492
+────────────────────────────────────────────────────────────────────
+EN-TÊTE : نخلہ مبارکہ — مدینہ کے کھجور
+CORPS   : خوش آمدید {{1}}، آپ کا آرڈر تیار ہے۔ تصدیق کے لیے نیچے دیے گئے
+          بٹن پر دبائیں۔
+PIED    : مدینہ منورہ
+BOUTON  : [ آرڈر کی تصدیق کریں ]
+
+────────────────────────────────────────────────────────────────────
+6) nakhla_commande_prete_v2 — bn (bengali) · PENDING
+   id 1167853579167436
+────────────────────────────────────────────────────────────────────
+EN-TÊTE : নাখলা আল মুবারাকাহ — মদিনার খেজুর
+CORPS   : স্বাগতম {{1}}, আপনার অর্ডার প্রস্তুত। নিশ্চিত করতে নিচের
+          বোতামে ট্যাপ করুন।
+PIED    : মদিনা
+BOUTON  : [ অর্ডার নিশ্চিত করুন ]
+
+────────────────────────────────────────────────────────────────────
+7) nakhla_commande_prete_v2 — id (indonésien) · PENDING
+   id 1679111287339741
+────────────────────────────────────────────────────────────────────
+EN-TÊTE : Nakhla Al Mubarakah — Kurma Madinah
+CORPS   : Halo {{1}}, pesanan Anda sudah siap. Ketuk tombol di bawah
+          untuk mengonfirmasinya.
+PIED    : Madinah
+BOUTON  : [ Konfirmasi pesanan ]
+
+────────────────────────────────────────────────────────────────────
+8) nakhla_commande_prete_v2 — ms (malais) · ✅ APPROVED
+   id 1746976036989245
+────────────────────────────────────────────────────────────────────
+EN-TÊTE : Nakhla Al Mubarakah — Kurma Madinah
+CORPS   : Hai {{1}}, pesanan anda sudah sedia. Tekan butang di bawah
+          untuk mengesahkannya.
+PIED    : Madinah
+BOUTON  : [ Sahkan pesanan ]
+
+────────────────────────────────────────────────────────────────────
+9) nakhla_commande_prete_v2 — zh_CN (chinois) · PENDING
+   id 2277285363226504
+────────────────────────────────────────────────────────────────────
+EN-TÊTE : 纳赫拉·穆巴拉克 — 麦地那椰枣
+CORPS   : 您好 {{1}}，您的订单已准备就绪。请点击下方按钮进行确认。
+PIED    : 麦地那
+BOUTON  : [ 确认订单 ]
+
+────────────────────────────────────────────────────────────────────
+10) salam — ar (arabe) · ✅ APPROVED · MARKETING
+    id 1137920862416821
+────────────────────────────────────────────────────────────────────
+CORPS   : السّلام عليكم
+(pas d'en-tête, de pied ni de bouton — message d'ouverture simple)
+
+════════════════════════════════════════════════════════════════════
+ÉTAT AU 12/12/2026 (après-midi)
+  ✅ Approuvés : salam, en, tr, ur, ms ............ 5/10
+  ⏳ En examen  : fr, bn, id, zh_CN, ar ........... 5/10
+  (ar recréé sous le nom v2 le 12/12 — id 1167241782975745 ;
+   le nom « nakhla_commande_prete » reste bloqué par Meta)
+════════════════════════════════════════════════════════════════════
+
+MODÈLES QUE L'ON POURRAIT AJOUTER PLUS TARD (non créés)
+--------------------------------------------------------------------
+Aucun n'est nécessaire aujourd'hui : les échanges courants restent en
+messages libres. À créer seulement si un besoin métier apparaît.
+  • « commande expediee » (utilitaire) — numéro de suivi / livreur.
+  • « paiement en attente » (utilitaire) — rappel de paiement après 24 h.
+  • « avis client » (utilitaire) — demande d'avis après livraison.
+  • « offre saisonniere » (marketing) — campagnes (Ramadan, Aïd…).
+  • « panier abandonne » (marketing) — relance de devis non conclu.
+Chaque nouveau modèle = 1 demande d'approbation Meta PAR LANGUE.
+════════════════════════════════════════════════════════════════════

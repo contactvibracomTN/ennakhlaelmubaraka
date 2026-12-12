@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "format": "prettier --write \"src/**/*.{ts,tsx,css,json}\"",
     "check:images": "node scripts/check-content-images.mjs",
+    "test:wa": "node scripts/wa-test-battery.mjs",
     "check": "npm run lint && npm run typecheck && npm run check:images"
   },
   "dependencies": {
