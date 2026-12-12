@@ -777,6 +777,43 @@ bascule prod des numéros d'envoi, qualité traduction noms de variétés
 (« sukkari » → « sucre en rouleaux » chez Google Translate — envisager
 Gemini pour la traduction finale).
 
+### 9. Mise en production 🚀 (12/12/2026)
+
+Sur demande explicite du propriétaire : **push sur `main` + production**.
+
+- **Git** : commit `a33d2cd` (console + auto-send L2 + ingest + docs + guide)
+  rebasé sur origin/main (312 commits admin en ligne pris ; contenus
+  `gifts.json` / `ar.json` / `state.json` résolus **au profit du distant**) ;
+  push `225b389..a33d2cd main -> main` réussi.
+- **Vercel** : 5 variables ajoutées via l'API (production + preview) —
+  `CONSOLE_PIN_COMMERCIAL`, `CONSOLE_PIN_CONSEILLER`, `NAKHLA_WEBHOOK_URL`,
+  `NAKHLA_WEBHOOK_SECRET`, `WA_N8N_OWNER_URL` — puis redeploy production OK
+  (déploiement `8fats3uoq`).
+- **Console en ligne vérifiée** : `https://ennakhlaelmubaraka.com/admin/conseiller`
+  → écran PIN OK, login `commercial` OK (cookie), `/api/wa/conversations`
+  renvoie **6 conversations** depuis Neon.
+- **Ingest n8n** basculé sur `https://ennakhlaelmubaraka.com/api/wa/ingest`
+  (entrant ×2, sortant ×1) — le serveur de dev local (port 3100) est arrêté.
+- **Bascule WhatsApp prod** : `scripts/switch-wa-prod.mjs --apply
+  --advisor=21625924530` → les **4 nœuds d'envoi** pointent vers
+  `711380935382733` (+966 59 610 1097), version publiée vérifiée.
+- **Notification envoyée** au `+216 25 924 530` (rôle conseiller, via le
+  sortant = envoi depuis le numéro prod) : « Projet NakhlaSalesAutomation
+  est en prod 🌴 » + console + PINs. Envoi **OK** → le numéro prod envoie
+  bien malgré `code_verification_status: NOT_VERIFIED` (ce statut ne bloque
+  que l'affichage du nom vérifié ; qualité `GREEN`).
+- **Guide Drive** : importé dans le dossier partagé
+  `1-Zkfi94FzNGTSZtEM39rvfqKzzUQoAoM` (Google Doc mis en forme) ; le brouillon
+  de test à la racine du compte `dalicobeez@gmail.com` a été supprimé.
+- **Workflow utilitaire** `Nakhla — Console : import guide Drive`
+  (`7Rvl4OPN2RJQ8A04`) : webhook `upload-drive-guide` (secret) — modes
+  `upload` (HTML → Google Doc dans un dossier), `about`, `delete` ;
+  credential réutilisé : Google Sheets OAuth2 (scope `drive.file`).
+
+**À surveiller** : vérification du nom affiché du `+966…` dans le Gestionnaire
+WhatsApp (cosmétique mais recommandé) ; première vraie campagne Ads pour
+mesurer les réponses auto ; qualité de traduction des noms de variétés.
+
 ---
 
 *Journal tenu à partir du 10/12/2026 — les opérations antérieures sont tracées
